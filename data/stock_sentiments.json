@@ -1098,6 +1098,13 @@
           "price_target": 199,
           "price_level": 165,
           "closing_price": 165.05
+        },
+        {
+          "date": "2026-11-25",
+          "sentiment": "buy",
+          "segment": "caller_qa",
+          "note": "Cited as the textbook example of a high-growth company 'forging its own anchor' \u2014 looks expensive on forward estimates but proves cheap in hindsight since it keeps blowing past numbers, a pattern since 2012.",
+          "closing_price": 149.3
         }
       ],
       "sector": "Technology",
@@ -12796,6 +12803,13 @@
           "note": "Strong analyst meeting reset the growth narrative to a target near $200; take some profit after the run but buy on a pullback if you don't already own it.",
           "price_target": 200,
           "closing_price": 169.6
+        },
+        {
+          "date": "2026-11-25",
+          "sentiment": "wait_hold_neutral",
+          "segment": "in_depth_analysis",
+          "note": "Used as a confirmation-bias example \u2014 a rally can reflect defensive sector rotation into recession-resistant CPG stocks rather than validation of your specific fundamental thesis.",
+          "closing_price": 173.23
         }
       ],
       "sector": "Consumer Defensive",
@@ -27667,6 +27681,12 @@
           "sentiment": "buy",
           "segment": "lightning_round",
           "note": "Cramer disagrees with an equal-weight rating, says management is doing a terrific job; a Travel Trust holding."
+        },
+        {
+          "date": "2026-11-25",
+          "sentiment": "sell_avoid",
+          "segment": "in_depth_analysis",
+          "note": "Part of the 2021 EV SPAC wave that crashed over 90% from peak; its founder/CEO was later sentenced to prison for fraud."
         }
       ],
       "sector": "",
@@ -29976,6 +29996,13 @@
           "segment": "opening_commentary",
           "note": "Raised $1.2B selling 75M shares at $15.50, far below the $20 print \u2014 a deep-in-the-hole deal that signals supply strain.",
           "closing_price": 16.66
+        },
+        {
+          "date": "2026-11-25",
+          "sentiment": "wait_hold_neutral",
+          "segment": "in_depth_analysis",
+          "note": "Also tumbled with the 2021 EV SPAC/IPO cohort but was one of the few names that eventually recovered.",
+          "closing_price": 11.71
         }
       ],
       "sector": "Consumer Cyclical",
@@ -31437,6 +31464,13 @@
           "segment": "lightning_round",
           "note": "Episodic, one of hardest stocks to own; Cramer ick.",
           "closing_price": 49.24
+        },
+        {
+          "date": "2026-11-25",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Residential solar leader that soared in 2020-2021 on perceived green-energy demand, but the real driver was cheap financing; crashed in 2023 once elevated long-term rates made systems unaffordable.",
+          "closing_price": 20.86
         }
       ],
       "sector": "Technology",
@@ -48091,6 +48125,13 @@
           "segment": "closing_commentary",
           "note": "Cited as an example of speculative 'caveat emptor' merchandise that can't bounce back because insiders keep selling.",
           "closing_price": 13.43
+        },
+        {
+          "date": "2026-11-25",
+          "sentiment": "sell_avoid",
+          "segment": "in_depth_analysis",
+          "note": "SPAC-hyped EV battery developer spiked near $132 in Dec. 2020 on hype alone with no commercial product or revenue; collapsed to single digits by 2022 as the market lost patience with unprofitable speculative names.",
+          "closing_price": 2.94
         }
       ]
     },
