@@ -2392,6 +2392,13 @@
           "segment": "opening_commentary",
           "note": "Trades at just 4x forward earnings, about to be freed from CHIPS Act buyback restrictions, building a major new NY fab, and up 156% YTD; Cramer tells Club members to hold and buy more on weakness.",
           "closing_price": 731.58
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "Cramer would rather own Micron than SK Hynix \u2014 higher quality, better share base, and a Travel Trust holding.",
+          "closing_price": 719.51
         }
       ],
       "sector": "Technology",
@@ -4642,6 +4649,14 @@
           "segment": "in_depth_analysis",
           "note": "Up 43% YTD under a new CEO Cramer likes; buy some here and add more if it comes in.",
           "closing_price": 99.48
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "buy_on_pullback",
+          "segment": "opening_commentary",
+          "note": "Sees the $94 stock running into the 100s; would buy it for the Travel Trust on any dip, though it rarely pulls back.",
+          "price_level": 94,
+          "closing_price": 94.58
         }
       ],
       "sector": "Consumer Defensive",
@@ -5139,6 +5154,13 @@
           "segment": "opening_commentary",
           "note": "Expects the company to return to its old 'beat and raise' pattern when it reports.",
           "closing_price": 379.3
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "buy",
+          "segment": "opening_commentary",
+          "note": "Caller question; Cramer says the stock is breaking out and should be owned.",
+          "closing_price": 359.25
         }
       ],
       "sector": "Healthcare",
@@ -6746,6 +6768,13 @@
           "segment": "in_depth_analysis",
           "note": "Best-performing mega-cap tech this year by avoiding heavy AI capex, now the world's largest company at over $5T market cap.",
           "closing_price": 352.78
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "strong_buy",
+          "segment": "opening_commentary",
+          "note": "Berkshire's largest holding; Cramer still says own it, don't trade it, citing new CEO John Ternus and strong privacy/customer satisfaction.",
+          "closing_price": 350.95
         }
       ],
       "sector": "Technology",
@@ -7355,6 +7384,13 @@
           "segment": "in_depth_analysis",
           "note": "Larry Williams' technical and fundamental models both flag an attractive setup \u2014 cheap valuation plus heavy professional accumulation historically precedes rallies.",
           "closing_price": 272.66
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "buy",
+          "segment": "opening_commentary",
+          "note": "Historically cheap despite AI/Gemini doubts versus Claude and ChatGPT; the Investing Club has been buying.",
+          "closing_price": 291.63
         }
       ],
       "sector": "Communication Services",
@@ -9711,6 +9747,15 @@
           "segment": "caller_qa",
           "note": "Cheap, diversified AWS/retail winner positioned to prevail amid data-center siting pushback; Cramer says add to the position.",
           "closing_price": 252.29
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "mild_buy",
+          "segment": "in_depth_analysis",
+          "note": "Caller asked about re-buying near $238; Cramer says buy half now and hope for a pullback to ~$258 for the rest, citing Andy Jassy's dazzling AI/entertainment presentation.",
+          "price_target": 258,
+          "price_level": 262,
+          "closing_price": 262.47
         }
       ],
       "sector": "Consumer Cyclical",
@@ -13350,6 +13395,13 @@
           "segment": "interview",
           "note": "Zscaler acquisition is immediately accretive to free cash flow per share with minimal customer overlap and strong cross-sell potential via Falcon Flex; Cramer holds a big position in his charitable trust.",
           "closing_price": 208.97
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "buy",
+          "segment": "interview",
+          "note": "Best quarter in company history, expanding AI-agent protection with Nvidia, pending $44B Zscaler deal; Cramer reassured by robust demand.",
+          "closing_price": 239.25
         }
       ],
       "sector": "Technology",
@@ -16446,6 +16498,14 @@
           "segment": "opening_commentary",
           "note": "Cramer is in awe of Claude's reasoning power, believing it could spawn standalone profitable businesses; contrasts it favorably against dot-com era IPOs.",
           "closing_price": null
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "Bob Lang's favorite chart; holding above $112 resistance targets $130, with heavy call buying ahead of first earnings as a public company.",
+          "price_target": 130,
+          "price_level": 111.78
         }
       ],
       "sector": "Healthcare",
@@ -17093,6 +17153,14 @@
           "segment": "in_depth_analysis",
           "note": "Largest life-sciences arms dealer; delivered a beat-and-raise quarter with accelerating organic growth as the FDA speeds drug approvals.",
           "closing_price": 698.34
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "strong_buy",
+          "segment": "lightning_round",
+          "note": "Calls for a stock split and sees shares eventually hitting $1,000 given the strength of the business.",
+          "price_target": 1000,
+          "closing_price": 702.5
         }
       ],
       "sector": "Healthcare",
@@ -17269,6 +17337,13 @@
           "segment": "in_depth_analysis",
           "note": "Missed estimates, absorbed a $1.2B AML fine, and posted the 'worst in class' capital markets results per a Wells Fargo analyst, though core Main Street banking remains solid.",
           "closing_price": 51.39
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "buy",
+          "segment": "opening_commentary",
+          "note": "Under 10x forward earnings with a 2.6% yield; too cheap versus peers and the bank stock to own now.",
+          "closing_price": 48.5
         }
       ],
       "sector": "Financial Services",
@@ -18032,6 +18107,13 @@
           "segment": "interview",
           "note": "Stock up 185% off April lows as AI tools (Cortex, Co-work) accelerate revenue growth to a guided 38% in Q3.",
           "closing_price": 338.39
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "strong_buy",
+          "segment": "interview",
+          "note": "Product revenue grew 45% (fastest since 2023) with raised Q4/FY27 guidance and expanding margins; Cramer says the AI payoff is 'happening right now.'",
+          "closing_price": 298.75
         }
       ],
       "sector": "Technology",
@@ -26299,6 +26381,13 @@
           "segment": "opening_commentary",
           "note": "The Caremark pharmacy-benefit-management business is a drag; stock would likely rise if CVS could divest it.",
           "closing_price": 90.25
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "buy",
+          "segment": "opening_commentary",
+          "note": "Likes the stock here and believes in the company's reorganization plan.",
+          "closing_price": 84.2
         }
       ],
       "sector": "Healthcare",
@@ -31047,6 +31136,13 @@
           "segment": "caller_qa",
           "note": "Cramer doubts a 10% credit-card rate cap passes and likes AmEx's affluent, travel-driven customer base here.",
           "closing_price": 308.63
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "strong_buy",
+          "segment": "opening_commentary",
+          "note": "Trading at 16x forward earnings despite credit-card rate-cap fears; Cramer doesn't think the cap passes and calls it a buy now.",
+          "closing_price": 320.43
         }
       ],
       "sector": "Financial Services",
@@ -32735,6 +32831,13 @@
           "segment": "in_depth_analysis",
           "note": "November's best performer (+79%) on 55% revenue growth and a strong forecast after being one of the year's worst laggards.",
           "closing_price": 408.9
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "caution_concern",
+          "segment": "lightning_round",
+          "note": "Fast-growing with room to run, but too expensive to recommend right now.",
+          "closing_price": 422.37
         }
       ],
       "sector": "Communication Services",
@@ -33885,6 +33988,13 @@
           "segment": "opening_commentary",
           "note": "Improving beer industry numbers drove another 4% gain, amplified by lower rates.",
           "closing_price": 140.67
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "buy",
+          "segment": "opening_commentary",
+          "note": "Travel Trust has been buying on a turn in the beer business and strength in ready-to-drink products.",
+          "closing_price": 143.89
         }
       ],
       "sector": "Consumer Defensive",
@@ -39760,6 +39870,13 @@
           "segment": "lightning_round",
           "note": "Caller's long-held pancreatic cancer drug developer; Cramer says let the winner run given a more accommodating FDA.",
           "closing_price": 186.22
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "buy",
+          "segment": "lightning_round",
+          "note": "Pre-revenue but doing 'amazing things' in cancer treatment; worth owning despite being a loss-maker.",
+          "closing_price": 184.56
         }
       ],
       "sector": "Healthcare",
@@ -41106,6 +41223,15 @@
           "segment": "opening_commentary",
           "note": "Slide from its $225 high to ~$125 reflects institutional profit-taking, not broken fundamentals, as the business becomes more of an AI hyperscaler.",
           "closing_price": 125.81
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "mild_buy",
+          "segment": "in_depth_analysis",
+          "note": "Breaking out of a post-IPO downtrend with bullish MACD/RSI toward 160/170/210, but Cramer thinks it'll take longer than Lang expects and calls near-term calls a 'sucker bet.'",
+          "price_target": 210,
+          "price_level": 130,
+          "closing_price": 139.87
         }
       ],
       "sector": "Industrials",
@@ -44369,6 +44495,13 @@
           "segment": "caller_qa",
           "note": "Great company but expensive at 97 times earnings after jumping 27% on Marvell news; let it come in.",
           "closing_price": 389.8
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "caution_concern",
+          "segment": "lightning_round",
+          "note": "Hasn't missed a quarter, but its multiple is compressing on higher rates; Cramer won't chase expensive AI infrastructure names.",
+          "closing_price": 207.54
         }
       ],
       "sector": "Technology",
@@ -45375,6 +45508,15 @@
           "segment": "in_depth_analysis",
           "note": "Dominant HBM memory supplier with over 50% share; beat revenue estimates by ~6%, posted 85.7% gross margins, guided accelerating shipment growth, and is sold out through 2029 while trading at just 3x next year's earnings.",
           "closing_price": 164.7
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Cramer 'doesn't care for' the stock despite Lang's bullish breakout call toward its 50-day average near $150; prefers Micron instead.",
+          "price_target": 150,
+          "price_level": 100,
+          "closing_price": 131.38
         }
       ],
       "industry": "Semiconductors",
@@ -50122,6 +50264,13 @@
           "segment": "in_depth_analysis",
           "note": "All-time highs driven by Apple, Coca-Cola and Chevron gains plus a ~$378B cash pile that gives Berkshire optionality to buy aggressively in a downturn.",
           "closing_price": 592.85
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": "strong_buy",
+          "segment": "opening_commentary",
+          "note": "Of the five holdings discussed, Cramer's favorite is still Berkshire itself, citing new CEO Greg Abel and a $377.4B cash hoard.",
+          "closing_price": 575.96
         }
       ]
     },
