@@ -1,0 +1,7 @@
+{
+  "gmail_from": "you@example.com",
+  "gmail_to": "you@example.com",
+  "user_holdings": ["AAPL", "MSFT", "NVDA"],
+  "brother_to": "second-recipient@example.com",
+  "brother_tickers": ["TSLA", "AMD"]
+}

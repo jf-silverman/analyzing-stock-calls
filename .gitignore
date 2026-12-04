@@ -27,3 +27,6 @@ data/transcript_timing.csv
 # Archive
 _archive/
 data/upcoming_earnings.json
+
+# Personal config — holdings, email recipients, brother's tickers. Never commit.
+config/holdings.local.json

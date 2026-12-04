@@ -113,12 +113,45 @@ MAD_MONEY_RSS = "https://feeds.simplecast.com/TkQfZXMD"
 OVERCAST_PODCAST_URL = "https://overcast.fm/itunes147247199/"
 GITHUB_PAGES_BASE = "https://jf-silverman.github.io/analyzing-stock-calls"
 
-GMAIL_FROM = "joelfsilverman@gmail.com"
-GMAIL_TO = "joelfsilverman@gmail.com"
+# Personal config — email recipients, holdings, and the brother's ticker set — lives in a
+# gitignored file so none of it sits in this public repo. See config/holdings.example.json
+# for the shape; copy it to config/holdings.local.json and fill in real values. The file
+# must exist in each worktree that runs the pipeline (primary + the main/cron worktree).
+CONFIG_DIR = ROOT / "config"
+HOLDINGS_CONFIG = CONFIG_DIR / "holdings.local.json"
+
+
+def _load_holdings_config() -> dict:
+    """Read personal config from the gitignored holdings.local.json. Email addresses fall
+    back to the GMAIL_FROM/GMAIL_TO env vars; the lists fall back to empty — so a checkout
+    without the file still imports and runs, it just won't highlight holdings or email the
+    extra recipient."""
+    import os
+    cfg = {}
+    try:
+        cfg = json.loads(HOLDINGS_CONFIG.read_text())
+    except FileNotFoundError:
+        print(f"  ⚠ {HOLDINGS_CONFIG.name} not found — holdings/recipients empty. "
+              f"Copy config/holdings.example.json → config/holdings.local.json.")
+    except (json.JSONDecodeError, OSError) as e:
+        print(f"  ⚠ could not read {HOLDINGS_CONFIG}: {e}")
+    gmail_to = cfg.get("gmail_to") or os.environ.get("GMAIL_TO")
+    return {
+        "gmail_from": cfg.get("gmail_from") or os.environ.get("GMAIL_FROM") or gmail_to,
+        "gmail_to": gmail_to,
+        "user_holdings": set(cfg.get("user_holdings", [])),
+        "brother_to": cfg.get("brother_to"),
+        "brother_tickers": set(cfg.get("brother_tickers", [])),
+    }
+
+
+_HOLDINGS_CFG = _load_holdings_config()
+GMAIL_FROM = _HOLDINGS_CFG["gmail_from"]
+GMAIL_TO = _HOLDINGS_CFG["gmail_to"]
 GMAIL_SMTP = ("smtp.gmail.com", 587)
 
-BROTHER_TO = "riversdirect@hotmail.com"
-BROTHER_TICKERS = {"MU", "RVI", "UVXY", "WD", "AMD"}
+BROTHER_TO = _HOLDINGS_CFG["brother_to"]
+BROTHER_TICKERS = _HOLDINGS_CFG["brother_tickers"]
 
 # Companies that are private or recently IPO'd; skip Yahoo Finance price lookup
 # ipo_date = None means still private; otherwise price data exists from that date onward
@@ -147,14 +180,7 @@ def _ticker_display(ticker: str, date_str: str) -> str:
     """Wrap tickers with no public market yet in +...+, e.g. +ANTH+."""
     return f"+{ticker}+" if _is_private(ticker, date_str) else ticker
 
-USER_HOLDINGS = {
-    "ARM", "AEVA", "INTC", "CRWV", "BE", "AUR", "ABSI", "PWR", "RVMD", "LRCX",
-    "GNRC", "LIN", "NEE", "ABNB", "MP", "NUE", "GOOGL", "QUBT", "COST", "NET",
-    "MRNA", "ARKK", "CRSP", "MRVL", "MU", "AMZN", "CRWD", "TWLO", "QS",
-    "AAPL", "QBTS", "SHOP", "BEAM", "LLY", "SNOW", "RDDT", "LITE", "FPS", "VRT",
-    "FSLR", "GILT", "RVI", "ONDS", "HAWK", "IRDM", "AXP", "CAH", "HON", "OSCR",
-    "RKLB", "SKHY", "AMD", "ANT",
-}
+USER_HOLDINGS = _HOLDINGS_CFG["user_holdings"]
 
 SENTIMENT_COLORS = {
     "strong_buy":        "#1a7f37",
