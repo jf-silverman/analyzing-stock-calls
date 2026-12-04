@@ -50349,35 +50349,35 @@
           "sentiment": "caution_concern",
           "segment": "opening_commentary",
           "note": "Record IPO valued the AI lab at $2 trillion, but shares already fell from a $115 high to $97 on day one; Cramer thinks it's not done sliding.",
-          "closing_price": null
+          "closing_price": 97.17
         },
         {
           "date": "2026-11-24",
           "sentiment": "caution_concern",
           "segment": "opening_commentary",
           "note": "Poorly syndicated IPO (too much stock dumped by employees and VCs) produced a broken trading pattern that doesn't reflect the underlying business.",
-          "closing_price": null
+          "closing_price": 81.91
         },
         {
           "date": "2026-11-30",
           "sentiment": "strong_buy",
           "segment": "opening_commentary",
           "note": "Reversed an 'IPO disaster' narrative with back-to-back 11% and 16% gains to $116, proving AI buildout spend can mint real winners beyond Nvidia \u2014 now the key bellwether for the whole AI trade.",
-          "closing_price": null
+          "closing_price": 106.45
         },
         {
           "date": "2026-12-02",
           "sentiment": "strong_buy",
           "segment": "opening_commentary",
           "note": "Cramer is in awe of Claude's reasoning power, believing it could spawn standalone profitable businesses; contrasts it favorably against dot-com era IPOs.",
-          "closing_price": null
+          "closing_price": 111.78
         },
         {
           "date": "2026-12-03",
           "sentiment": "buy",
           "segment": "in_depth_analysis",
           "note": "Bob Lang's favorite chart; holding above $112 resistance targets $130, with heavy call buying ahead of first earnings as a public company.",
-          "closing_price": null
+          "closing_price": 121.04
         }
       ]
     }
