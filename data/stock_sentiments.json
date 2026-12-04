@@ -45157,7 +45157,13 @@
           "note": "Super-regional bank with strong recent earnings, low PE, 4% dividend yield. Cramer prefers KeyCorp (KEY) instead due to regional operations and execution track record. Passed over in lightning round.",
           "closing_price": 51.38
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "style": "blend",
+      "pe_ratio": 12.05,
+      "market_cap": 55010623488,
+      "market_cap_category": "large"
     },
     "ACHR": {
       "company": "Archer Aviation",
@@ -45190,11 +45196,17 @@
           "note": "Pure speculative eVTOL play; not a bad buy at the current $4 level even though Cramer doesn't personally believe in it.",
           "closing_price": 4.2
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 3193426688,
+      "market_cap_category": "mid"
     },
     "ANPA": {
       "company": "Rich Sparkle Holdings",
-      "sector": "",
+      "sector": "Industrials",
       "style": "",
       "mentions": [
         {
@@ -45204,12 +45216,16 @@
           "note": "Hong Kong financial services company soared $20s\u2192$180 on TikTocker deal; pure froth; now crashing (36% then 29% today); never should have spiked so much.",
           "closing_price": 71.09
         }
-      ]
+      ],
+      "industry": "Specialty Business Services",
+      "pe_ratio": null,
+      "market_cap": 18273124,
+      "market_cap_category": "nano"
     },
     "ARCC": {
       "company": "ARCC",
-      "sector": "",
-      "style": "",
+      "sector": "Financial Services",
+      "style": "blend",
       "mentions": [
         {
           "date": "2026-01-16",
@@ -45218,12 +45234,16 @@
           "note": "Unclear holdings; 9% yield is red flag for sustainability; remove from portfolios; prefer clearer healthcare exposure.",
           "closing_price": 20.9
         }
-      ]
+      ],
+      "industry": "Asset Management",
+      "pe_ratio": 15.63,
+      "market_cap": 13768646656,
+      "market_cap_category": "large"
     },
     "B": {
       "company": "Barrick Mining",
-      "sector": "",
-      "style": "",
+      "sector": "Basic Materials",
+      "style": "value",
       "mentions": [
         {
           "date": "2026-01-21",
@@ -45232,12 +45252,16 @@
           "note": "New management under Goldcorp; Cramer prefers Agnico Eagle; gold bug philosophy\u2014buy on weakness, don't trade.",
           "closing_price": 49.07
         }
-      ]
+      ],
+      "industry": "Gold",
+      "pe_ratio": 9.73,
+      "market_cap": 61977628672,
+      "market_cap_category": "large"
     },
     "BSP": {
       "company": "Bending Spoons",
-      "sector": "",
-      "style": "",
+      "sector": "Technology",
+      "style": "growth",
       "mentions": [
         {
           "date": "2026-07-13",
@@ -45246,12 +45270,16 @@
           "note": "Acquisition-driven digital-brand turnaround roll-up with strong numbers but heavy rising debt and super-voting founders; start small and leave room to buy lower.",
           "closing_price": 31.78
         }
-      ]
+      ],
+      "industry": "Software - Application",
+      "pe_ratio": 96.53,
+      "market_cap": 27259598848,
+      "market_cap_category": "large"
     },
     "CNQ": {
       "company": "CNQ",
-      "sector": "",
-      "style": "",
+      "sector": "Energy",
+      "style": "value",
       "mentions": [
         {
           "date": "2026-03-26",
@@ -45267,12 +45295,16 @@
           "note": "One of better oil/gas plays; positioned for Canadian LNG expansion and natural gas infrastructure buildout.",
           "closing_price": 50.68
         }
-      ]
+      ],
+      "industry": "Oil & Gas E&P",
+      "pe_ratio": 9.8,
+      "market_cap": 95895322624,
+      "market_cap_category": "large"
     },
     "CRCL": {
       "company": "CRCL",
-      "sector": "",
-      "style": "",
+      "sector": "Financial Services",
+      "style": "blend",
       "mentions": [
         {
           "date": "2025-10-24",
@@ -45288,11 +45320,15 @@
           "note": "Caller case study: flew too close to sun; crashed from $300 to $55; buying on way down did not work; sideways since November; don't want to own.",
           "closing_price": 55.05
         }
-      ]
+      ],
+      "industry": "Capital Markets",
+      "pe_ratio": 26.81,
+      "market_cap": 11416612864,
+      "market_cap_category": "large"
     },
     "DSGN": {
       "company": "Design Therapeutics",
-      "sector": "",
+      "sector": "Healthcare",
       "style": "",
       "mentions": [
         {
@@ -45302,12 +45338,16 @@
           "note": "Pure speculative play with binary outcomes; can lose everything or double; insufficient conviction to recommend without more data.",
           "closing_price": null
         }
-      ]
+      ],
+      "industry": "Biotechnology",
+      "pe_ratio": null,
+      "market_cap": 637160960,
+      "market_cap_category": "small"
     },
     "FIX": {
       "company": "Comfort Systems USA",
-      "sector": "",
-      "style": "",
+      "sector": "Industrials",
+      "style": "blend",
       "mentions": [
         {
           "date": "2026-01-27",
@@ -45323,11 +45363,15 @@
           "note": "HVAC with data center exposure at $1,854, nearly double YTD. Cramer: 'Not messing with that one'\u2014too extended.",
           "closing_price": 1854.43
         }
-      ]
+      ],
+      "industry": "Engineering & Construction",
+      "pe_ratio": 25.3,
+      "market_cap": 41219694592,
+      "market_cap_category": "large"
     },
     "JAN": {
       "company": "Janus Living",
-      "sector": "",
+      "sector": "Real Estate",
       "style": "",
       "mentions": [
         {
@@ -45337,12 +45381,16 @@
           "note": "Pure senior housing IPO (100% exposure, vs. Ventas 60%, Welltower 85%); company-operated not just landlord; 10,422 units, 34 communities; 69% FL/TX, 9% Philadelphia; 15 life-plan communities = longer resident tenure; 2.5% yield; Healthpeak retains control/management; smaller than Ventas/Welltower = faster growth potential; right in valuation middle (37x last year FFO); newer story = riskier but 'leap of faith I'd be comfortable making.'",
           "closing_price": 23.89
         }
-      ]
+      ],
+      "industry": "REIT - Residential",
+      "pe_ratio": null,
+      "market_cap": 11961138176,
+      "market_cap_category": "large"
     },
     "OBK": {
       "company": "Origin Bancorp",
-      "sector": "",
-      "style": "",
+      "sector": "Financial Services",
+      "style": "blend",
       "mentions": [
         {
           "date": "2026-01-15",
@@ -45372,12 +45420,16 @@
           "note": "Inexpensive Louisiana bank stock amid regional consolidation; Cramer encourages buying despite a modest yield.",
           "closing_price": 53.99
         }
-      ]
+      ],
+      "industry": "Banks - Regional",
+      "pe_ratio": 12.06,
+      "market_cap": 1516576000,
+      "market_cap_category": "small"
     },
     "OGN": {
       "company": "Organon",
-      "sector": "",
-      "style": "",
+      "sector": "Healthcare",
+      "style": "blend",
       "mentions": [
         {
           "date": "2025-10-15",
@@ -45393,12 +45445,16 @@
           "note": "Acquired by Indian company; watch for deal close. Takeover bid good news for shareholders.",
           "closing_price": 13.32
         }
-      ]
+      ],
+      "industry": "Drug Manufacturers - General",
+      "pe_ratio": 17.88,
+      "market_cap": 3662021632,
+      "market_cap_category": "mid"
     },
     "ON": {
       "company": "ON Semiconductor",
-      "sector": "",
-      "style": "",
+      "sector": "Technology",
+      "style": "growth",
       "mentions": [
         {
           "date": "2025-11-13",
@@ -45428,12 +45484,16 @@
           "note": "Renegotiated Synaptics deal removes the overhang; AI data center power business is growing rapidly and the stock is still well below June highs.",
           "closing_price": 86.31
         }
-      ]
+      ],
+      "industry": "Semiconductors",
+      "pe_ratio": 39.27,
+      "market_cap": 26144346112,
+      "market_cap_category": "large"
     },
     "ONON": {
       "company": "On Holding",
-      "sector": "",
-      "style": "",
+      "sector": "Consumer Cyclical",
+      "style": "blend",
       "mentions": [
         {
           "date": "2025-11-12",
@@ -45456,12 +45516,16 @@
           "note": "Athletic footwear category feels too crowded despite a market-multiple valuation; taking a pass.",
           "closing_price": 37.36
         }
-      ]
+      ],
+      "industry": "Footwear & Accessories",
+      "pe_ratio": 19.05,
+      "market_cap": 10448878592,
+      "market_cap_category": "large"
     },
     "ORI": {
       "company": "Old Republic International",
-      "sector": "",
-      "style": "",
+      "sector": "Financial Services",
+      "style": "value",
       "mentions": [
         {
           "date": "2026-01-26",
@@ -45470,11 +45534,15 @@
           "note": "Insurer held since 2021 at $18; up to $46 then hammered to $38 post-earnings. Cramer bullish long-term despite poor quarter \u2014 insurers broadly missing this cycle. Keep buying, reinvesting dividends; many good quarters ahead.",
           "closing_price": 38.74
         }
-      ]
+      ],
+      "industry": "Insurance - Property & Casualty",
+      "pe_ratio": 8.9,
+      "market_cap": 9454433280,
+      "market_cap_category": "mid"
     },
     "RXRX": {
       "company": "Recursion Pharmaceuticals",
-      "sector": "",
+      "sector": "Healthcare",
       "style": "",
       "mentions": [
         {
@@ -45505,7 +45573,11 @@
           "note": "CEO's story failed to deliver; business suffered after equity offering diluted shareholders; Cramer regrets recommending on air; avoid at all costs.",
           "closing_price": 3.31
         }
-      ]
+      ],
+      "industry": "Biotechnology",
+      "pe_ratio": null,
+      "market_cap": 2010361344,
+      "market_cap_category": "mid"
     },
     "VSCO": {
       "company": "Victoria's Secret",
@@ -45523,7 +45595,7 @@
     },
     "XE": {
       "company": "X-Energy",
-      "sector": "",
+      "sector": "Industrials",
       "style": "",
       "mentions": [
         {
@@ -45547,12 +45619,16 @@
           "note": "Avoid \u2014 the nuclear SMR fuel company is still losing too much money to recommend in this rising-rate environment.",
           "closing_price": 11.64
         }
-      ]
+      ],
+      "industry": "Specialty Industrial Machinery",
+      "pe_ratio": null,
+      "market_cap": 3464270848,
+      "market_cap_category": "mid"
     },
     "XYZ": {
       "company": "Block (Square)",
-      "sector": "",
-      "style": "",
+      "sector": "Technology",
+      "style": "growth",
       "mentions": [
         {
           "date": "2026-03-11",
@@ -45561,7 +45637,11 @@
           "note": "CEO Jack Dorsey announced 40% workforce cut (10K\u21926K) in favor of AI tools; stock rallied low 50s to high 60s; demonstrates AI productivity bet; may signal trend for big tech to adopt similar cost-cutting.",
           "closing_price": 64.63
         }
-      ]
+      ],
+      "industry": "Software - Infrastructure",
+      "pe_ratio": 100.34,
+      "market_cap": 46100848640,
+      "market_cap_category": "large"
     },
     "SEDG": {
       "company": "SolarEdge",
@@ -45573,7 +45653,13 @@
           "note": "Solar stocks weak amid higher rate environment; difficult to make money without earnings support and improving macro conditions.",
           "closing_price": 47.88
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Solar",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 1312585344,
+      "market_cap_category": "small"
     },
     "IONQ": {
       "company": "IonQ",
@@ -45627,7 +45713,13 @@
           "note": "No-earnings story stock that Cramer feels came public too early; only average down meaningfully if it falls toward 30.",
           "closing_price": 30.76
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "style": "blend",
+      "pe_ratio": 18.16,
+      "market_cap": 14539119616,
+      "market_cap_category": "large"
     },
     "INDB": {
       "company": "Independent Bank Group",
@@ -45639,11 +45731,17 @@
           "note": "Regional bank with strong Q2 earnings; Cramer bullish on regional bank sector as non-tech diversification; consolidation upside potential.",
           "closing_price": 85.29
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "style": "value",
+      "pe_ratio": 11.36,
+      "market_cap": 3574407168,
+      "market_cap_category": "mid"
     },
     "KEEL": {
       "company": "Keel Infrastructure",
-      "sector": "",
+      "sector": "Technology",
       "style": "",
       "mentions": [
         {
@@ -45660,11 +45758,15 @@
           "note": "Speculative data center play (formerly Bit Farms) with 650MW approved power, no hyperscaler customer yet; Situational Awareness hedge fund backing; could double to $8 per BTI research.",
           "closing_price": 4.69
         }
-      ]
+      ],
+      "industry": "Information Technology Services",
+      "pe_ratio": null,
+      "market_cap": 877395136,
+      "market_cap_category": "small"
     },
     "AVEX": {
       "company": "AEVEX Corp.",
-      "sector": "",
+      "sector": "Industrials",
       "style": "",
       "mentions": [
         {
@@ -45681,11 +45783,15 @@
           "note": "Defense tech stock (caller Randy). Sector under pressure: investors turned against defense due to budget concerns. Iran geopolitical spending likely to continue weighing on sector. Cramer disagrees with thesis but acknowledges headwinds.",
           "closing_price": 14.75
         }
-      ]
+      ],
+      "industry": "Aerospace & Defense",
+      "pe_ratio": null,
+      "market_cap": 1128612992,
+      "market_cap_category": "small"
     },
     "CRML": {
       "company": "Critical Metals Corp",
-      "sector": "",
+      "sector": "Basic Materials",
       "style": "",
       "mentions": [
         {
@@ -45709,11 +45815,15 @@
           "note": "Rare earth elements producer up 147% YTD in 3 weeks; 'you've got to be kidding' level of speculation.",
           "closing_price": 17.17
         }
-      ]
+      ],
+      "industry": "Other Industrial Metals & Mining",
+      "pe_ratio": null,
+      "market_cap": 591398784,
+      "market_cap_category": "small"
     },
     "UAMY": {
       "company": "U.S. Antimony Corporation",
-      "sector": "",
+      "sector": "Basic Materials",
       "style": "",
       "mentions": [
         {
@@ -45723,11 +45833,15 @@
           "note": "Antimony/critical minerals play up nearly 85% YTD; speculative froth with no near-term production catalysts.",
           "closing_price": 9.27
         }
-      ]
+      ],
+      "industry": "Other Industrial Metals & Mining",
+      "pe_ratio": null,
+      "market_cap": 354657408,
+      "market_cap_category": "small"
     },
     "DFTX": {
       "company": "Definium Therapeutics",
-      "sector": "",
+      "sector": "Healthcare",
       "style": "",
       "mentions": [
         {
@@ -45737,12 +45851,16 @@
           "note": "LSD-based anxiety/depression treatment in Phase 3; single-dose efficacy with 50% remission rate; Trump executive order accelerates approval by 4\u20136 months; up 73% YTD, 300% over 12 months.",
           "closing_price": 23.18
         }
-      ]
+      ],
+      "industry": "Biotechnology",
+      "pe_ratio": null,
+      "market_cap": 4932504576,
+      "market_cap_category": "mid"
     },
     "Q": {
       "company": "Qnity Electronics",
-      "sector": "",
-      "style": "",
+      "sector": "Technology",
+      "style": "growth",
       "mentions": [
         {
           "date": "2025-10-10",
@@ -45765,11 +45883,15 @@
           "note": "DuPont spinoff and pure-play semiconductor-materials supplier beat estimates again; Cramer, who owns it for the Charitable Trust, says numbers keep getting better despite being caught in today's data-center-driven selloff.",
           "closing_price": 110.04
         }
-      ]
+      ],
+      "industry": "Semiconductor Equipment & Materials",
+      "pe_ratio": 43.21,
+      "market_cap": 24029534208,
+      "market_cap_category": "large"
     },
     "QNT": {
       "company": "Quantinuum Inc.",
-      "sector": "",
+      "sector": "Technology",
       "style": "",
       "mentions": [
         {
@@ -45779,7 +45901,11 @@
           "note": "IPO upsized twice on massive speculative demand, but company is years from profitability with $515.6M annual loss on $30.9M revenue. Valued at $15B+ on pure speculation; only risk capital you can afford to lose entirely.",
           "closing_price": 60.38
         }
-      ]
+      ],
+      "industry": "Software - Application",
+      "pe_ratio": null,
+      "market_cap": 14452893696,
+      "market_cap_category": "large"
     },
     "CRH": {
       "company": "CRH",
@@ -45805,12 +45931,18 @@
           "note": "Cramer visited quarry yesterday; largest aggregates producer in North America; valuation compressed to 17x earnings vs peers (Vulcan 32x, Martin 31x); diversified end-markets (data centers, roads, bridges); put on shopping list to buy into weakness.",
           "closing_price": 103.4
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Building Materials",
+      "style": "blend",
+      "pe_ratio": 18.1,
+      "market_cap": 63938650112,
+      "market_cap_category": "large"
     },
     "HONA": {
       "company": "Honeywell Aerospace Inc.",
-      "sector": "",
-      "style": "",
+      "sector": "Industrials",
+      "style": "growth",
       "mentions": [
         {
           "date": "2026-07-27",
@@ -45819,11 +45951,15 @@
           "note": "Crown jewel of breakup; massive installed base on commercial aircraft, defense/space upside, trades at discount to RTX/LMT; incredible buying opportunity on pullback.",
           "closing_price": 210.83
         }
-      ]
+      ],
+      "industry": "Aerospace & Defense",
+      "pe_ratio": 46.84,
+      "market_cap": 52422004736,
+      "market_cap_category": "large"
     },
     "KMPR": {
       "company": "Kemper Corporation",
-      "sector": "",
+      "sector": "Financial Services",
       "style": "",
       "mentions": [
         {
@@ -45833,11 +45969,15 @@
           "note": "Not a stock Cramer wants to own; 4% yield with no growth profile insufficient for current environment; need growth, not dividend traps.",
           "closing_price": 29.46
         }
-      ]
+      ],
+      "industry": "Insurance - Property & Casualty",
+      "pe_ratio": null,
+      "market_cap": 1798654848,
+      "market_cap_category": "small"
     },
     "MNKD": {
       "company": "MannKind Corporation",
-      "sector": "",
+      "sector": "Healthcare",
       "style": "",
       "mentions": [
         {
@@ -45847,7 +45987,11 @@
           "note": "100% speculation on recent regulatory approval; only appropriate as small speculative allocation, not as core portfolio holding or primary position.",
           "closing_price": 3.52
         }
-      ]
+      ],
+      "industry": "Biotechnology",
+      "pe_ratio": null,
+      "market_cap": 1382119808,
+      "market_cap_category": "small"
     },
     "VMC": {
       "company": "Vulcan Materials",
@@ -45866,7 +46010,13 @@
           "note": "Nation's largest U.S. construction aggregates producer; not cheap at 32x earnings but executing flawlessly; reports tomorrow before open. Cramer's favorite in aggregates group. Historical long-term compounder ($1 invested 1925 \u2192 $393k by 2023); wants to 'swoop in' on weakness.",
           "closing_price": 288.42
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Building Materials",
+      "style": "growth",
+      "pe_ratio": 34.53,
+      "market_cap": 37447049216,
+      "market_cap_category": "large"
     },
     "MLM": {
       "company": "Martin Marietta Materials",
@@ -45892,7 +46042,13 @@
           "note": "Cramer's preferred materials play, suggested in place of Knife River.",
           "closing_price": 510.0
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Building Materials",
+      "style": "growth",
+      "pe_ratio": 41.96,
+      "market_cap": 39689093120,
+      "market_cap_category": "large"
     },
     "BOOT": {
       "company": "Boot Barn",
@@ -45904,7 +46060,13 @@
           "note": "Caller Betsy notes CEO Jim Conroy departure caused collapse; down 92.7% YTD ('in the toilet'). Management matters in retail; poor performance and leadership departure signal deterioration, not opportunity.",
           "closing_price": 158.62
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Retail",
+      "style": "blend",
+      "pe_ratio": 16.37,
+      "market_cap": 4112763392,
+      "market_cap_category": "mid"
     },
     "MMYT": {
       "company": "MakeMyTrip",
@@ -45923,7 +46085,13 @@
           "note": "India's Expedia trading 33x earnings vs Booking 20x, Expedia 15x; expensive for play on AI-resistant OTA thesis. Good numbers but valuation uncompelling vs US peers. Better ways to bet on OTA survival.",
           "closing_price": 59.7
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "style": "growth",
+      "pe_ratio": 189.15,
+      "market_cap": 4803575808,
+      "market_cap_category": "mid"
     },
     "MJAK": {
       "company": "Jersey Mike Subs",
@@ -45961,7 +46129,13 @@
           "note": "Likes the company itself but won't recommend anything aerospace-adjacent right now given ongoing Boeing struggles in his trust.",
           "closing_price": 307.11
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "style": "growth",
+      "pe_ratio": 61.3,
+      "market_cap": 51401379840,
+      "market_cap_category": "large"
     },
     "FBA": {
       "company": "Bending Spoons",
@@ -45999,7 +46173,13 @@
           "note": "The attractive $3 share price doesn't offset a heavy debt load; this stock should be sold.",
           "closing_price": 3.08
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 2883380736,
+      "market_cap_category": "mid"
     },
     "CTSH": {
       "company": "Cognizant",
@@ -46011,7 +46191,13 @@
           "note": "Up 43% in July after AI displacement thesis reversed; expanded Anthropic partnership; stocks cheap if fundamentals stabilize. Want to see better numbers before pounding table.",
           "closing_price": 55.17
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "style": "blend",
+      "pe_ratio": 12.07,
+      "market_cap": 29575534592,
+      "market_cap_category": "large"
     },
     "PBI": {
       "company": "Pitney Bowes",
@@ -46023,7 +46209,13 @@
           "note": "CEO Kurt Wolf executing turnaround: balance sheet fixed (BB- Fitch, 2029 maturity), $50M buyback, multiple growth avenues (shipping software, SMB banking). CEO buying shares; tremendous runway.",
           "closing_price": 18.07
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Integrated Freight & Logistics",
+      "style": "value",
+      "pe_ratio": 11.85,
+      "market_cap": 2040095872,
+      "market_cap_category": "mid"
     },
     "NVEC": {
       "company": "NVEC",
@@ -46035,7 +46227,13 @@
           "note": "Energy-efficient data transmission; stock had big move already; Cramer needs to know company better before recommending. Skip and do homework first.",
           "closing_price": 122.92
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "style": "blend",
+      "pe_ratio": 22.2,
+      "market_cap": 396802720,
+      "market_cap_category": "small"
     },
     "SMMT": {
       "company": "Summit Therapeutics",
@@ -46047,7 +46245,13 @@
           "note": "Speculative opportunity: co-CEO bought $50M stock June 6, senior mgmt $5M+; trial results better than competitor; FDA approval expected Nov-Dec. Can be your spec.",
           "closing_price": 13.05
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 22657310720,
+      "market_cap_category": "large"
     },
     "JHG": {
       "company": "Janus Henderson",
@@ -46085,7 +46289,13 @@
           "note": "Positioned to benefit from potential tariff relief and lower interest rates alongside Home Depot's strength.",
           "closing_price": 116.44
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Tools & Accessories",
+      "style": "blend",
+      "pe_ratio": 19.54,
+      "market_cap": 16209375232,
+      "market_cap_category": "large"
     },
     "LW": {
       "company": "Lamb Weston",
@@ -46104,7 +46314,13 @@
           "note": "Booted from S&P 500; down 55% in 2yr; frozen potato dominance eroded by GLP-1 weight loss drugs and restaurant industry weakness. Activist Starboard pushing cost cuts.",
           "closing_price": 45.75
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "style": "blend",
+      "pe_ratio": 28.61,
+      "market_cap": 7214184448,
+      "market_cap_category": "mid"
     },
     "PTEN": {
       "company": "Patterson-UTI Energy",
@@ -46116,7 +46332,13 @@
           "note": "Flat-out no on this show; oil and gas drilling not recommended; policy to avoid for very long time.",
           "closing_price": 5.89
         }
-      ]
+      ],
+      "sector": "Energy",
+      "industry": "Oil & Gas Drilling",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 4217239808,
+      "market_cap_category": "mid"
     },
     "FUBO": {
       "company": "Fubo TV",
@@ -46135,12 +46357,18 @@
           "note": "Had big run; no need to pile on at current price; too high; Disney acquisition changed business but valuation stretched.",
           "closing_price": 31.8
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Broadcasting",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 169425344,
+      "market_cap_category": "micro"
     },
     "DX": {
       "company": "Dynex Capital, Inc.",
-      "sector": "",
-      "style": "",
+      "sector": "Real Estate",
+      "style": "growth",
       "mentions": [
         {
           "date": "2025-12-22",
@@ -46149,12 +46377,16 @@
           "note": "REIT with decent dividend; Cramer doesn't follow all REITs; needs to do more research before recommendation.",
           "closing_price": 13.93
         }
-      ]
+      ],
+      "industry": "REIT - Mortgage",
+      "pe_ratio": 35.19,
+      "market_cap": 2558105856,
+      "market_cap_category": "mid"
     },
     "UNF": {
       "company": "UniFirst Corporation",
-      "sector": "",
-      "style": "",
+      "sector": "Industrials",
+      "style": "growth",
       "mentions": [
         {
           "date": "2025-12-22",
@@ -46163,7 +46395,11 @@
           "note": "Cintas acquisition at $275/share (64% premium); public company always for sale at right price; consolidation play in uniform rental.",
           "closing_price": 197.64
         }
-      ]
+      ],
+      "industry": "Specialty Business Services",
+      "pe_ratio": 33.36,
+      "market_cap": 3632444672,
+      "market_cap_category": "mid"
     },
     "PINS": {
       "company": "Pinterest",
@@ -46182,7 +46418,13 @@
           "note": "12th straight quarter of record users; AI-driven shopping assistant; 18% revenue growth, 26% margins; open-source AI cost advantage; market overreacting to inline guidance.",
           "closing_price": 25.58
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "style": "growth",
+      "pe_ratio": 87.71,
+      "market_cap": 12072339456,
+      "market_cap_category": "large"
     },
     "NWE": {
       "company": "NorthWestern Energy",
@@ -46194,7 +46436,13 @@
           "note": "Utility with long-term holding appeal; recent weakness presents entry opportunity for value-oriented investors.",
           "closing_price": 69.86
         }
-      ]
+      ],
+      "sector": "Utilities",
+      "industry": "Utilities - Regulated Electric",
+      "style": "growth",
+      "pe_ratio": 32.04,
+      "market_cap": 5223963648,
+      "market_cap_category": "mid"
     },
     "ALGN": {
       "company": "Align Technology",
@@ -46213,7 +46461,13 @@
           "note": "Loved when it was only game in town; increased competition erodes Invisalign moat; take a pass.",
           "closing_price": 157.69
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Medical Instruments & Supplies",
+      "style": "blend",
+      "pe_ratio": 22.52,
+      "market_cap": 10888487936,
+      "market_cap_category": "large"
     },
     "KURA": {
       "company": "Kura Oncology",
@@ -46225,7 +46479,13 @@
           "note": "Speculative biotech; FDA-approved Kimsiqti generating revenue; $745M cash vs. $500M market cap (franchise essentially free); $5\u201310B potential market if expanded indication approved.",
           "closing_price": 9.84
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 767187136,
+      "market_cap_category": "small"
     },
     "SLG": {
       "company": "SL Green",
@@ -46237,7 +46497,13 @@
           "note": "NYC REIT bounced back from dead; consider replacing with Federal Realty for better diversification.",
           "closing_price": 44.33
         }
-      ]
+      ],
+      "sector": "Real Estate",
+      "industry": "REIT - Office",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 3715707904,
+      "market_cap_category": "mid"
     },
     "OOK": {
       "company": "One Oak",
@@ -46289,7 +46555,13 @@
           "note": "Large new contract with Anthropic (up to $20.6B total) and insider buying by the CFO support pulling the trigger despite the stock's recent pullback.",
           "closing_price": 91.7
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "style": "growth",
+      "pe_ratio": 42.61,
+      "market_cap": 15793093632,
+      "market_cap_category": "large"
     },
     "AMP": {
       "company": "Ameriprise Financial",
@@ -46301,7 +46573,13 @@
           "note": "Always cheap, fantastic stock at 52-week high; strong advisory business; Cramer's consistent recommendation for financial services exposure.",
           "closing_price": 559.82
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "style": "value",
+      "pe_ratio": 11.24,
+      "market_cap": 43362828288,
+      "market_cap_category": "large"
     },
     "ATAI": {
       "company": "ATAI Life Sciences",
@@ -46313,7 +46591,13 @@
           "note": "Played out despite Eli Lilly interest; prefer Eli Lilly or J&J for biotech/healthcare exposure. Cramer says done and played out; don't buy.",
           "closing_price": 7.18
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 2725855232,
+      "market_cap_category": "mid"
     },
     "CIFR": {
       "company": "Cipher Digital",
@@ -46332,7 +46616,13 @@
           "note": "Losing too much money \u2014 the stock's decline reflects warranted fundamentals, not irrationality.",
           "closing_price": 9.94
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 3240192256,
+      "market_cap_category": "mid"
     },
     "CME": {
       "company": "CME Group",
@@ -46344,7 +46634,13 @@
           "note": "Trading platform duopoly (CME and SIBO) provides pricing power and monopolistic advantage on exchange services; attractive for long-term holdings.",
           "closing_price": 264.78
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Financial Data & Stock Exchanges",
+      "style": "blend",
+      "pe_ratio": 26.15,
+      "market_cap": 114170175488,
+      "market_cap_category": "large"
     },
     "AA": {
       "company": "Alcoa",
@@ -46356,7 +46652,13 @@
           "note": "Commodity play showing improvement but remains structurally challenged; not a compelling buy despite recent strength relative to historical lows.",
           "closing_price": 47.69
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Aluminum",
+      "style": "value",
+      "pe_ratio": 6.48,
+      "market_cap": 9840796672,
+      "market_cap_category": "mid"
     },
     "CBS": {
       "company": "CBS",
@@ -46387,7 +46689,13 @@
           "note": "Limited, legacy-firewall-only offering fell 20% on a disappointing quarter and is losing share to more complete platforms \u2014 a share donor, sell.",
           "closing_price": 139.1
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "style": "growth",
+      "pe_ratio": 58.07,
+      "market_cap": 130543222784,
+      "market_cap_category": "large"
     },
     "HUB": {
       "company": "Hubbell Incorporated",
@@ -46411,7 +46719,13 @@
           "note": "Cramer likes Moody's as much as Hubbell; both are quality American companies worthy of holding through market cycles.",
           "closing_price": 483.98
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Financial Data & Stock Exchanges",
+      "style": "blend",
+      "pe_ratio": 29.91,
+      "market_cap": 84525735936,
+      "market_cap_category": "large"
     },
     "LSR": {
       "company": "Endlight",
@@ -46435,7 +46749,13 @@
           "note": "Gross margins down 500+ bps, operating earnings down 52%, EPS down 50% YoY; affordability crisis persists with no margin recovery inflection visible.",
           "closing_price": 4.95
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Other Industrial Metals & Mining",
+      "style": "blend",
+      "pe_ratio": 25.93,
+      "market_cap": 596046016,
+      "market_cap_category": "small"
     },
     "HUS": {
       "company": "Anywhere Real Estate",
@@ -46483,7 +46803,13 @@
           "note": "Beat Q, raised outlook; residential HVAC +11%, commercial mechanical +15%, industrial +18%. Data center buildout multi-year tailwind. Recently added to S&P 500. Pullback is gift.",
           "closing_price": 251.51
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Industrial Distribution",
+      "style": "blend",
+      "pe_ratio": 24.45,
+      "market_cap": 50194685952,
+      "market_cap_category": "large"
     },
     "ROKU": {
       "company": "Roku",
@@ -46495,7 +46821,13 @@
           "note": "Streaming platform with positive advertising momentum; advertisers want to be there; going up on solid chatter about numbers.",
           "closing_price": 107.69
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "style": "growth",
+      "pe_ratio": 46.26,
+      "market_cap": 23933745152,
+      "market_cap_category": "large"
     },
     "BK": {
       "company": "BNY Mellon",
@@ -46538,7 +46870,13 @@
           "note": "Surprisingly inexpensive at 12x earnings; would buy tomorrow morning; nothing not to like; small-cap bank at reasonable valuation with solid fundamentals.",
           "closing_price": 206.12
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "style": "value",
+      "pe_ratio": 10.78,
+      "market_cap": 29590523904,
+      "market_cap_category": "large"
     },
     "LUMN": {
       "company": "Lumentum",
@@ -46550,7 +46888,13 @@
           "note": "Stock run too much; $8 price does not mean no risk; be careful on entry or hold if already positioned.",
           "closing_price": 8.1
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 4000445696,
+      "market_cap_category": "mid"
     },
     "FSLY": {
       "company": "Fastly",
@@ -46569,7 +46913,13 @@
           "note": "Pivoting from CDN turnaround story to edge cloud play, helped by Meta's Muse platform, but the one Cramer trusts least \u2014 wait for a dip.",
           "closing_price": 26.39
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 3127279872,
+      "market_cap_category": "mid"
     },
     "TCBI": {
       "company": "Texas Capital Bancshares",
@@ -46605,7 +46955,13 @@
           "note": "Wild trader that never interested Cramer; commodity exposure and volatility not attractive; Walmart is the real winner in food retail.",
           "closing_price": 86.15
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Farm Products",
+      "style": "growth",
+      "pe_ratio": 55.45,
+      "market_cap": 3185939456,
+      "market_cap_category": "mid"
     },
     "TLRY": {
       "company": "Tilray",
@@ -46617,7 +46973,13 @@
           "note": "Sell half immediately; sell other half if stock improves further; main deficit is lack of earnings despite price recovery; valuation unsustainable.",
           "closing_price": 13.94
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 311092736,
+      "market_cap_category": "small"
     },
     "SQ": {
       "company": "Block (formerly Square)",
@@ -46655,7 +47017,13 @@
           "note": "Value trap with no proprietary competitive advantages or real momentum; don't own; portfolio would benefit from rotation to stronger names.",
           "closing_price": 11.2
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "style": "blend",
+      "pe_ratio": 21.84,
+      "market_cap": 2444776448,
+      "market_cap_category": "mid"
     },
     "UI": {
       "company": "Ubiquiti",
@@ -46674,7 +47042,13 @@
           "note": "Roared $100\u2192$1,100 on data center boom, cratered to $600 after 'heinous' Q1 and Russian military usage controversy (Hunterbrook reporting). Too much headline risk, operational drama. Cisco cleaner network-equipment bet for data center exposure.",
           "closing_price": 583.67
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "style": "growth",
+      "pe_ratio": 42.46,
+      "market_cap": 45482991616,
+      "market_cap_category": "large"
     },
     "ADAV": {
       "company": "AeroVironment",
@@ -46698,7 +47072,13 @@
           "note": "7% dividend yield with history of quarterly dividend increases; Chevron customer relationship secure post-acquisition; strong midstream fundamentals; consider as income play.",
           "closing_price": 39.78
         }
-      ]
+      ],
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "style": "value",
+      "pe_ratio": 10.31,
+      "market_cap": 6209288192,
+      "market_cap_category": "mid"
     },
     "ZETA": {
       "company": "Zeta Global",
@@ -46710,7 +47090,13 @@
           "note": "Cloud-driven marketing platform; too many similar cloud platforms in market to distinguish Zeta; can't provide considered opinion; wait for clearer differentiation.",
           "closing_price": 29.62
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "style": "growth",
+      "pe_ratio": 221.75,
+      "market_cap": 9063684096,
+      "market_cap_category": "mid"
     },
     "SENS": {
       "company": "Senseonics Holdings",
@@ -46722,7 +47108,13 @@
           "note": "Glucose monitoring space very competitive (Dexcom, Abbott Labs crowding space), but acceptable for speculators willing to take risks; not for conservative portfolios.",
           "closing_price": 7.73
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 482616288,
+      "market_cap_category": "small"
     },
     "ULS": {
       "company": "UL Solutions",
@@ -46734,7 +47126,13 @@
           "note": "Underwriter Labs; good company with difficult-to-understand corporate structure; stock down but had good year; possible buying opportunity; might be a buy if fundamentals hold.",
           "closing_price": 76.81
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Specialty Business Services",
+      "style": "growth",
+      "pe_ratio": 32.44,
+      "market_cap": 16505565184,
+      "market_cap_category": "large"
     },
     "CPNG": {
       "company": "Coupang",
@@ -46746,7 +47144,13 @@
           "note": "Cramer doesn't care for Coupang; prefer Amazon or Marta Libre; unlikely to get back to IPO prices in near term; avoid.",
           "closing_price": 16.29
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 29133795328,
+      "market_cap_category": "large"
     },
     "PERM": {
       "company": "Perpetua Resource Corporation",
@@ -46770,7 +47174,13 @@
           "note": "Small-scale nuclear reactor play; stock $17 (was $57); down 3% YTD despite mounting losses and lofty valuation. Speculative; GE Vernova is better-established alternative with actual construction progress.",
           "closing_price": 38.22
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Staffing & Employment Services",
+      "style": "growth",
+      "pe_ratio": 733.86,
+      "market_cap": 1956996864,
+      "market_cap_category": "small"
     },
     "ESTA": {
       "company": "Establishment Labs",
@@ -46789,7 +47199,13 @@
           "note": "Medical device (breast augmentation) still unprofitable 8 years post-IPO despite 27-28% revenue growth. Down 17% in August. Cramer won't recommend unprofitable comps at market peak. Too risky.",
           "closing_price": 76.62
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 2105238656,
+      "market_cap_category": "mid"
     },
     "NVE": {
       "company": "NVE Corporation",
@@ -46825,7 +47241,13 @@
           "note": "Caller bought at $175 post-IPO bell-ring. Cramer says 'fine'\u2014notes neurological drugs are hard for most companies but Neurocrine does good work. Neutral acceptance; hold position if owned.",
           "closing_price": 154.49
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "style": "blend",
+      "pe_ratio": 25.96,
+      "market_cap": 17713262592,
+      "market_cap_category": "large"
     },
     "GWH": {
       "company": "Global Wafers",
@@ -46837,7 +47259,13 @@
           "note": "Texas-based wafer supplier serving TSMC fab in Apple's US semiconductor supply chain expansion.",
           "closing_price": 0.62
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Electrical Equipment & Parts",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 6310959,
+      "market_cap_category": "nano"
     },
     "CTAS": {
       "company": "Cintas",
@@ -46863,7 +47291,13 @@
           "note": "Terrific, well-run company but had a big run; wants to buy if it comes in.",
           "closing_price": 212.3
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Specialty Business Services",
+      "style": "growth",
+      "pe_ratio": 44.09,
+      "market_cap": 88067284992,
+      "market_cap_category": "large"
     },
     "BBW": {
       "company": "Build-A-Bear Workshop",
@@ -46875,7 +47309,13 @@
           "note": "Tariff and earnings concerns overblown; fundamentals intact despite stock crash to $52 from $75. Right place for Christmas.",
           "closing_price": 52.74
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Specialty Retail",
+      "style": "value",
+      "pe_ratio": 4.68,
+      "market_cap": 232835424,
+      "market_cap_category": "micro"
     },
     "BLDR": {
       "company": "Builders First Source",
@@ -46908,7 +47348,13 @@
           "note": "Not yet time to buy the dip; Home Depot is the better rate-cut-levered housing play.",
           "closing_price": 53.68
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Building Products & Equipment",
+      "style": "growth",
+      "pe_ratio": 155.12,
+      "market_cap": 6342854656,
+      "market_cap_category": "mid"
     },
     "CQP": {
       "company": "Cheniere Energy Partners LP",
@@ -46920,7 +47366,13 @@
           "note": "6.27% yield; solid energy infrastructure with natural gas liquids export growth. Recommended by Matt Horwin.",
           "closing_price": 52.94
         }
-      ]
+      ],
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "style": "value",
+      "pe_ratio": 10.76,
+      "market_cap": 29786490880,
+      "market_cap_category": "large"
     },
     "LIT": {
       "company": "Lithium ETF",
@@ -46936,8 +47388,8 @@
     },
     "TBPH": {
       "company": "Theravance Biopharma",
-      "sector": "",
-      "style": "",
+      "sector": "Healthcare",
+      "style": "blend",
       "mentions": [
         {
           "date": "2025-12-17",
@@ -46946,11 +47398,15 @@
           "note": "Haven't looked at in couple of years; caller deserves better due diligence; will come back to it; pass for now due to lack of current analysis.",
           "closing_price": 17.91
         }
-      ]
+      ],
+      "industry": "Biotechnology",
+      "pe_ratio": 16.38,
+      "market_cap": 884176384,
+      "market_cap_category": "small"
     },
     "VOYG": {
       "company": "Voyager Technologies",
-      "sector": "",
+      "sector": "Industrials",
       "style": "",
       "mentions": [
         {
@@ -46960,7 +47416,11 @@
           "note": "Operates at intersection of national security, space economy, defense; backlog up 22% sequentially; Golden Dome missile defense contracts; lunar commercialization underway.",
           "closing_price": 33.49
         }
-      ]
+      ],
+      "industry": "Aerospace & Defense",
+      "pe_ratio": null,
+      "market_cap": 1331389440,
+      "market_cap_category": "small"
     },
     "UMC": {
       "company": "United Micro Electronics",
@@ -46972,7 +47432,13 @@
           "note": "Up 135% with no visible catalyst at current prices; wait for clearer technical or fundamental setup before buying.",
           "closing_price": 18.48
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "style": "blend",
+      "pe_ratio": 13.07,
+      "market_cap": 34734452736,
+      "market_cap_category": "large"
     },
     "ALT": {
       "company": "Altimmune",
@@ -46984,7 +47450,13 @@
           "note": "Fatty liver disease drug candidate at $2 price attracts interest; GLP competitors likely superior for indication; major risk\u2014biotech stocks can go to zero.",
           "closing_price": 2.97
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 337612704,
+      "market_cap_category": "small"
     },
     "ODFL": {
       "company": "Old Dominion Freight Line",
@@ -46996,7 +47468,13 @@
           "note": "LTL freight business; benefits from tariff strike-down potential (market pricing 75% chance) and freight volume increases.",
           "closing_price": 158.92
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Trucking",
+      "style": "growth",
+      "pe_ratio": 32.67,
+      "market_cap": 37491019776,
+      "market_cap_category": "large"
     },
     "EXPE": {
       "company": "Expedia",
@@ -47022,7 +47500,13 @@
           "note": "Already partnered with Muse to help users plan vacations, making it less at risk than peers despite a modest 3% dip.",
           "closing_price": 266.33
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "style": "blend",
+      "pe_ratio": 15.1,
+      "market_cap": 30543554560,
+      "market_cap_category": "large"
     },
     "MICC": {
       "company": "Magnum Ice Cream Company",
@@ -47034,7 +47518,13 @@
           "note": "Pure-play ice cream stock (21% global share); owns Walls, Magnum, Ben & Jerry's, Cornetto. Volume growth +1.1%, H1 2025 sales +5.8%. GLP-1 impact limited (0.5% per 12% penetration). Valuation 12-13x reasonable. Targeting 3-5% organic growth.",
           "closing_price": 15.6
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "style": "growth",
+      "pe_ratio": 40.54,
+      "market_cap": 11994638336,
+      "market_cap_category": "large"
     },
     "BNS": {
       "company": "Bank of Nova Scotia",
@@ -47046,7 +47536,13 @@
           "note": "Cramer liked since Caribbean visit; dominates region. Yields 4%; very good company and strong regional player.",
           "closing_price": 72.92
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Banks - Diversified",
+      "style": "blend",
+      "pe_ratio": 14.26,
+      "market_cap": 101101109248,
+      "market_cap_category": "large"
     },
     "SPMR": {
       "company": "Space Mobile",
@@ -47077,7 +47573,13 @@
           "note": "Caller Q&A: Cramer says he's been right to avoid this one and reiterates staying away.",
           "closing_price": 96.93
         }
-      ]
+      ],
+      "sector": "Utilities",
+      "industry": "Utilities - Independent Power Producers",
+      "style": "blend",
+      "pe_ratio": 17.44,
+      "market_cap": 20948572160,
+      "market_cap_category": "large"
     },
     "SVC": {
       "company": "Service Titan",
@@ -47089,7 +47591,13 @@
           "note": "Operating system for skilled trades (plumbing, HVAC, electrical) transforming small businesses; customers double/triple/5x revenue within years; AI dispatch system and voice agents solving labor bottlenecks",
           "closing_price": 9.45
         }
-      ]
+      ],
+      "sector": "Real Estate",
+      "industry": "REIT - Hotel & Motel",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 674383232,
+      "market_cap_category": "small"
     },
     "HXL": {
       "company": "Hexcel",
@@ -47101,7 +47609,13 @@
           "note": "Very good company (lightweight aerospace materials supplier) but has run up too high alongside Helmet; wait for better entry point",
           "closing_price": 76.42
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "style": "growth",
+      "pe_ratio": 34.96,
+      "market_cap": 5927460352,
+      "market_cap_category": "mid"
     },
     "AES": {
       "company": "AES Corporation",
@@ -47113,7 +47627,13 @@
           "note": "Buying opportunity in power generation; data center demand for electricity exploding as AI infrastructure expands",
           "closing_price": 13.8
         }
-      ]
+      ],
+      "sector": "Utilities",
+      "industry": "Utilities - Diversified",
+      "style": "value",
+      "pe_ratio": 6.04,
+      "market_cap": 10732012544,
+      "market_cap_category": "large"
     },
     "ACI": {
       "company": "Albertsons",
@@ -47125,7 +47645,13 @@
           "note": "Q2 earnings miss (EPS $0.42 vs $0.54 expected); full-year guidance slashed; three-decade secular trend of consumers eating out more; failed Kroger merger left isolated versus Walmart and Costco; consolidation critical for survival.",
           "closing_price": 11.98
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Grocery Stores",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 5761057280,
+      "market_cap_category": "mid"
     },
     "ARLO": {
       "company": "Arlo Technologies",
@@ -47137,7 +47663,13 @@
           "note": "Profitable company with growing subscriber base and profitability; valuation attractive after 30% correction; Cramer avoided higher entry points.",
           "closing_price": 13.04
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Building Products & Equipment",
+      "style": "growth",
+      "pe_ratio": 64.14,
+      "market_cap": 1517265024,
+      "market_cap_category": "small"
     },
     "VEEV": {
       "company": "Veeva Systems",
@@ -47184,7 +47716,13 @@
           "note": "Caller's five-year hold had a monster quarter; Cramer expects more good news at the January JPM Healthcare Conference.",
           "closing_price": 310.63
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Health Information Services",
+      "style": "growth",
+      "pe_ratio": 42.13,
+      "market_cap": 44205973504,
+      "market_cap_category": "large"
     },
     "AVX": {
       "company": "AEX Corp",
@@ -47196,7 +47734,13 @@
           "note": "Military drone and autonomous systems company; 9000+ systems deployed in Ukraine; Black Sea acquisition expands into unmanned maritime/subsurface; Cramer: 'I'm a believer... I don't see anything wrong.'",
           "closing_price": 3.69
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "style": "value",
+      "pe_ratio": 0.01,
+      "market_cap": 31192450,
+      "market_cap_category": "nano"
     },
     "WMB": {
       "company": "Williams",
@@ -47208,7 +47752,13 @@
           "note": "Natural gas pipeline MLP; forward PE 28, high gross margin; 10% pullback provides entry; Cramer: 'Oh boy, I love Williams'\u2014strong conviction call.",
           "closing_price": 70.97
         }
-      ]
+      ],
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "style": "blend",
+      "pe_ratio": 28.22,
+      "market_cap": 91364802560,
+      "market_cap_category": "large"
     },
     "GRAB": {
       "company": "Grab Holdings",
@@ -47234,7 +47784,13 @@
           "note": "No clear catalyst to turn the stock around; at $3, Cramer warns common stocks can still go to zero.",
           "closing_price": 3.12
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "style": "blend",
+      "pe_ratio": 27.75,
+      "market_cap": 11202675712,
+      "market_cap_category": "large"
     },
     "SUNL": {
       "company": "Sunbelt Rentals",
@@ -47258,7 +47814,13 @@
           "note": "Commodity product, inexpensive at 8x earnings with 5.6% yield. Cramer: downside protected, upside potential; unlikely to lose money, could make some.",
           "closing_price": 22.06
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "style": "value",
+      "pe_ratio": 8.23,
+      "market_cap": 7549161984,
+      "market_cap_category": "mid"
     },
     "M": {
       "company": "Macy's",
@@ -47284,7 +47846,13 @@
           "note": "Beat expectations despite Wall Street expecting dismal report; benefiting from strategic store closures and CEO operational improvements.",
           "closing_price": 22.46
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Department Stores",
+      "style": "value",
+      "pe_ratio": 7.39,
+      "market_cap": 5283939840,
+      "market_cap_category": "mid"
     },
     "AEO": {
       "company": "American Eagle Outfitters",
@@ -47296,7 +47864,13 @@
           "note": "Reported terrific numbers; last quarter's beat wasn't a flash in the pan.",
           "closing_price": 23.97
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Retail",
+      "style": "value",
+      "pe_ratio": 11.17,
+      "market_cap": 3482173952,
+      "market_cap_category": "mid"
     },
     "URBN": {
       "company": "Urban Outfitters",
@@ -47315,7 +47889,13 @@
           "note": "Performed sharply better than expected in broad retail beat.",
           "closing_price": 79.19
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Retail",
+      "style": "value",
+      "pe_ratio": 10.5,
+      "market_cap": 5991133696,
+      "market_cap_category": "mid"
     },
     "ARCB": {
       "company": "ArcBest",
@@ -47334,7 +47914,13 @@
           "note": "Supply-driven freight recovery, record managed-solutions revenue, and tech/driver-retention edge support an 85% YTD rally.",
           "closing_price": 139.29
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Trucking",
+      "style": "growth",
+      "pe_ratio": 104.14,
+      "market_cap": 3031635200,
+      "market_cap_category": "mid"
     },
     "MSCI": {
       "company": "MSCI",
@@ -47346,7 +47932,13 @@
           "note": "One of Cramer's absolute favorite stocks; complete winner for years under CEO Henry Fernandez; down 9% YTD = great opportunity.",
           "closing_price": 545.56
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Financial Data & Stock Exchanges",
+      "style": "growth",
+      "pe_ratio": 34.98,
+      "market_cap": 47289745408,
+      "market_cap_category": "large"
     },
     "DBRG": {
       "company": "Digital Bridge Group",
@@ -47358,7 +47950,13 @@
           "note": "Data center and cell tower play; not the right stock for this moment; pass for now.",
           "closing_price": 9.86
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "style": "value",
+      "pe_ratio": 10.06,
+      "market_cap": 2999924480,
+      "market_cap_category": "mid"
     },
     "ANF": {
       "company": "Abercrombie & Fitch",
@@ -47391,7 +47989,13 @@
           "note": "6% comp beat (Hollister +5%) and a huge EPS beat drove a ~20% pop and raised guidance; Cramer says the rally isn't done.",
           "closing_price": 168.1
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Retail",
+      "style": "blend",
+      "pe_ratio": 14.01,
+      "market_cap": 7739181568,
+      "market_cap_category": "mid"
     },
     "VALE": {
       "company": "Vale S.A.",
@@ -47410,7 +48014,13 @@
           "note": "Likes the copper/iron-ore exposure.",
           "closing_price": 13.11
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Other Industrial Metals & Mining",
+      "style": "growth",
+      "pe_ratio": 60.06,
+      "market_cap": 43450068992,
+      "market_cap_category": "large"
     },
     "EROC": {
       "company": "E-Rock Inc",
@@ -47422,7 +48032,13 @@
           "note": "Too speculative compared to Nvidia; avoid\u2014Core is maximum acceptable threshold for semiconductor sector speculation.",
           "closing_price": 13.23
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "style": "value",
+      "pe_ratio": 10.05,
+      "market_cap": 2027873280,
+      "market_cap_category": "mid"
     },
     "AQR": {
       "company": "Arcosa Inc.",
@@ -47446,7 +48062,13 @@
           "note": "Networking equipment provider for AI infrastructure buildout; benefits from hyperscaler Gemini 3 competition dynamics and sustained data center expansion spending.",
           "closing_price": 67.9
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Electronic Components",
+      "style": "blend",
+      "pe_ratio": 25.77,
+      "market_cap": 6924751872,
+      "market_cap_category": "mid"
     },
     "SFTBY": {
       "company": "SoftBank Group",
@@ -47465,7 +48087,13 @@
           "note": "Japanese investment firm with OpenAI exposure and balance sheet concerns; ability to support continued aggressive AI infrastructure investment from portfolio companies limited.",
           "closing_price": 13.25
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "style": "blend",
+      "pe_ratio": 13.26,
+      "market_cap": 108856754176,
+      "market_cap_category": "large"
     },
     "RVTY": {
       "company": "Revvity",
@@ -47484,7 +48112,13 @@
           "note": "Post-Perkin Elmer breakup rebound now up 69% year-to-date after another beat-and-raise quarter.",
           "closing_price": 163.48
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "style": "growth",
+      "pe_ratio": 69.85,
+      "market_cap": 17467000832,
+      "market_cap_category": "large"
     },
     "ETSY": {
       "company": "Etsy",
@@ -47496,7 +48130,13 @@
           "note": "Depop parent; not performing well but at least profitable; relatively cheap valuation at 14x earnings versus unprofitable resale peers; better alternative to ThredUP if forced to play commerce theme.",
           "closing_price": 54.81
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "style": "blend",
+      "pe_ratio": 21.15,
+      "market_cap": 6855091712,
+      "market_cap_category": "mid"
     },
     "PLAY": {
       "company": "Dave & Buster's Entertainment",
@@ -47515,7 +48155,13 @@
           "note": "Entertainment venue operator struggling through third straight year of negative same-store sales; new CEO from Yum Brands implementing turnarounds (ads, menu, promotions); too early to call bottom; balance sheet weak.",
           "closing_price": 17.53
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Leisure",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 208287248,
+      "market_cap_category": "micro"
     },
     "ENS": {
       "company": "EnerSys",
@@ -47527,7 +48173,13 @@
           "note": "Industrial battery manufacturer winning from AI data center buildout; battery storage critical for data center power infrastructure; beaten expectations 16 consecutive quarters; up 54% YTD at 14x earnings; comfortable chasing.",
           "closing_price": 142.52
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Electrical Equipment & Parts",
+      "style": "blend",
+      "pe_ratio": 13.69,
+      "market_cap": 4858300416,
+      "market_cap_category": "mid"
     },
     "HL": {
       "company": "Hecla Mining",
@@ -47539,7 +48191,13 @@
           "note": "Silver mining play; Cramer suggesting stick with the shiny metal broadly; neutral stance though company appeared down couple bucks on day of call.",
           "closing_price": 17.1
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Silver",
+      "style": "blend",
+      "pe_ratio": 15.5,
+      "market_cap": 8745869312,
+      "market_cap_category": "mid"
     },
     "DDD": {
       "company": "3D Systems",
@@ -47551,7 +48209,13 @@
           "note": "52% revenue growth, positive EBITDA guidance H2 2026, deep ties to SpaceX and major defense primes; need a few more solid quarters of proof before committing full position; can buy quarter position as speculation.",
           "closing_price": 3.29
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 233860048,
+      "market_cap_category": "micro"
     },
     "EIX": {
       "company": "Edison International",
@@ -47570,7 +48234,13 @@
           "note": "Down 26% in a month after California killed wildfire-liability protection for utilities; too risky no matter the yield.",
           "closing_price": 51.47
         }
-      ]
+      ],
+      "sector": "Utilities",
+      "industry": "Utilities - Regulated Electric",
+      "style": "value",
+      "pe_ratio": 6.86,
+      "market_cap": 24830318592,
+      "market_cap_category": "large"
     },
     "APTV": {
       "company": "Aptiv",
@@ -47582,7 +48252,13 @@
           "note": "Advanced automotive safety/EV technology down 29% August after cutting guidance; company missed on fundamentals across multiple metrics; avoid.",
           "closing_price": 44.76
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "style": "value",
+      "pe_ratio": 10.42,
+      "market_cap": 7656918016,
+      "market_cap_category": "mid"
     },
     "HUD": {
       "company": "Hudbay Minerals",
@@ -47606,7 +48282,13 @@
           "note": "Safety science Q2: record revenue, 6.6% organic growth, free cash flow +20%; CEO affirmed 27% margins, no pressure; data center opportunity (cables, cooling, thermal); tariff resilient; Japan expansion strong.",
           "closing_price": 64.85
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Household & Personal Products",
+      "style": "blend",
+      "pe_ratio": 13.47,
+      "market_cap": 143629631488,
+      "market_cap_category": "large"
     },
     "AAX": {
       "company": "Applied Aerospace",
@@ -47630,7 +48312,13 @@
           "note": "Owns 52% of Butterball, up 88% YTD with zero analyst coverage; intriguing but complex business (pork, commodity trading, shipping, fuel, power)\u2014needs deeper analysis.",
           "closing_price": 4581.82
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Conglomerates",
+      "style": "value",
+      "pe_ratio": 6.28,
+      "market_cap": 3449977600,
+      "market_cap_category": "mid"
     },
     "JBSS": {
       "company": "JBS S.A.",
@@ -47642,7 +48330,13 @@
           "note": "Brazilian parent company; pass per Cramer's philosophy on avoiding foreign-dominated structures.",
           "closing_price": 72.35
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "style": "blend",
+      "pe_ratio": 12.44,
+      "market_cap": 695177472,
+      "market_cap_category": "small"
     },
     "PPC": {
       "company": "Pilgrim's Pride",
@@ -47654,7 +48348,13 @@
           "note": "Majority-owned by Brazilian JBS; limited turkey exposure and foreign ownership structure disqualify from consideration.",
           "closing_price": 37.41
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "style": "blend",
+      "pe_ratio": 22.16,
+      "market_cap": 7176695808,
+      "market_cap_category": "mid"
     },
     "IESC": {
       "company": "IESC",
@@ -47666,7 +48366,13 @@
           "note": "Positioned for AI data center power generation buildout; strong CEO Jeffrey Gandelle; secular tailwind from compute infrastructure expansion.",
           "closing_price": 407.5
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
+      "style": "blend",
+      "pe_ratio": 14.73,
+      "market_cap": 7781230592,
+      "market_cap_category": "mid"
     },
     "MDB": {
       "company": "MongoDB",
@@ -47678,7 +48384,13 @@
           "note": "Trading 58x earnings in rising-yield environment; stock down 13.5% day of episode after decent quarter; too expensive in this market.",
           "closing_price": 375.4
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "style": "growth",
+      "pe_ratio": 171.37,
+      "market_cap": 20556752896,
+      "market_cap_category": "large"
     },
     "KDP": {
       "company": "Keurig Dr Pepper",
@@ -47697,7 +48409,13 @@
           "note": "Long-forgotten name jumped 18% in October, but no fresh investment thesis was offered beyond the bounce.",
           "closing_price": 35.84
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Beverages - Non-Alcoholic",
+      "style": "growth",
+      "pe_ratio": 31.7,
+      "market_cap": 50230636544,
+      "market_cap_category": "large"
     },
     "JSI": {
       "company": "Jacobs Solutions",
@@ -47721,7 +48439,13 @@
           "note": "John (DC caller): hurt badly by DOGE concerns; now trading at incredibly low multiple; Cramer contrarian: take other side of sellers and recommend; DOGE impact overblown; defense/intelligence business resilient.",
           "closing_price": 80.76
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Consulting Services",
+      "style": "blend",
+      "pe_ratio": 14.31,
+      "market_cap": 12172188672,
+      "market_cap_category": "large"
     },
     "IMCR": {
       "company": "Immunocare",
@@ -47733,7 +48457,13 @@
           "note": "Nathan (TX caller): just had one of biggest moves; Cramer needs research before opining; too much uncertainty on recent move; wait for analysis and clarity on catalysts.",
           "closing_price": 38.69
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 1678869504,
+      "market_cap_category": "small"
     },
     "NTRA": {
       "company": "Natera",
@@ -47745,7 +48475,13 @@
           "note": "Place on watch list; strong precision medicine story (cancer screening $20\u201330B TAM, prenatal, transplant monitoring) but valued at 16x sales while unprofitable; wait for pullback then accumulate; Stanley Druckenmiller 20% portfolio position.",
           "closing_price": 327.67
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 43961024512,
+      "market_cap_category": "large"
     },
     "NUV": {
       "company": "Neuvation Bio",
@@ -47757,7 +48493,13 @@
           "note": "Pure speculation play (cancer drug company, unprofitable); okay to hold one spec in portfolio but accept risk that it could go to zero; don't add here.",
           "closing_price": 8.88
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "style": "blend",
+      "pe_ratio": 15.89,
+      "market_cap": 1702172928,
+      "market_cap_category": "small"
     },
     "ADI": {
       "company": "Analog Devices",
@@ -47783,7 +48525,13 @@
           "note": "17% post-earnings plunge despite solid results is a 'total overreaction,' suggesting the sell-off is overdone.",
           "closing_price": 312.95
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "style": "growth",
+      "pe_ratio": 34.78,
+      "market_cap": 171398397952,
+      "market_cap_category": "large"
     },
     "ODTY": {
       "company": "Oddity Tech",
@@ -47807,7 +48555,13 @@
           "note": "Poorly covered but very good company; overlooked by Wall Street despite quality.",
           "closing_price": 1452.35
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "style": "growth",
+      "pe_ratio": 37.04,
+      "market_cap": 33945063424,
+      "market_cap_category": "large"
     },
     "SRMG": {
       "company": "Super Group",
@@ -47881,7 +48635,13 @@
           "note": "Price was depressed by RFK Jr.'s unproven Tylenol-autism claims, letting Kimberly-Clark acquire it at what Cramer calls a bargain.",
           "closing_price": null
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Household & Personal Products",
+      "style": "blend",
+      "pe_ratio": 21.94,
+      "market_cap": 37109346304,
+      "market_cap_category": "large"
     },
     "HLMN": {
       "company": "Hamilton Lane",
@@ -47893,7 +48653,13 @@
           "note": "Solutions-provider model managing $1T AUM; only down 15% vs. peer group; uncorrelated to rates and economy; sticky outsourced business driving stable growth.",
           "closing_price": 8.06
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Tools & Accessories",
+      "style": "growth",
+      "pe_ratio": 69.5,
+      "market_cap": 1619122688,
+      "market_cap_category": "small"
     },
     "MIKE": {
       "company": "Jersey Mike Subs",
@@ -47917,7 +48683,13 @@
           "note": "Strategically surrendered e-commerce delivery to third parties (Door Dash, Instacart, Uber); took 2.6B impairment but market overreacted; management refocusing on core business is smart long-term move.",
           "closing_price": 67.38
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Grocery Stores",
+      "style": "blend",
+      "pe_ratio": 14.23,
+      "market_cap": 40885788672,
+      "market_cap_category": "large"
     },
     "SEC": {
       "company": "SEC Limited",
@@ -47960,7 +48732,13 @@
           "note": "Diversified telecom/cable operator offering better profile than pure cable peers; not expensive; well-managed; Canadian domicile avoids U.S.-specific regulatory and economic headwinds.",
           "closing_price": 38.52
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "style": "growth",
+      "pe_ratio": 31.39,
+      "market_cap": 19669602304,
+      "market_cap_category": "large"
     },
     "SENA": {
       "company": "Seneca Foods Corporation",
@@ -47998,7 +48776,13 @@
           "note": "Margin doubling and raised EPS guidance validate the AI server thesis; trades below 15x forward earnings, a discount to its growth rate.",
           "closing_price": 68.36
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "style": "blend",
+      "pe_ratio": 15.02,
+      "market_cap": 60687343616,
+      "market_cap_category": "large"
     },
     "SPHR": {
       "company": "Sphere Entertainment",
@@ -48010,7 +48794,13 @@
           "note": "Cramer calls the stock 'amazing' and tells the caller to keep his big winner.",
           "closing_price": 143.5
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 5123956224,
+      "market_cap_category": "mid"
     },
     "AFL": {
       "company": "AFLAC",
@@ -48022,7 +48812,13 @@
           "note": "Inexpensive with modest growth and limited downside risk here; not great, not bad.",
           "closing_price": 115.28
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Insurance - Life",
+      "style": "blend",
+      "pe_ratio": 18.0,
+      "market_cap": 60980105216,
+      "market_cap_category": "large"
     },
     "KMX": {
       "company": "CarMax",
@@ -48041,7 +48837,13 @@
           "note": "Down but not out after a rough start to the year; trends have turned up over the last three months, a counterintuitive call.",
           "closing_price": 34.43
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Auto & Truck Dealerships",
+      "style": "blend",
+      "pe_ratio": 23.86,
+      "market_cap": 7009844736,
+      "market_cap_category": "mid"
     },
     "BLLN": {
       "company": "Billion to One",
@@ -48053,7 +48855,13 @@
           "note": "Molecular diagnostics IPO with 167% revenue CAGR and emerging profitability; start small now and add on weakness, especially near the May lockup expiration.",
           "closing_price": 90.0
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "style": "growth",
+      "pe_ratio": 112.22,
+      "market_cap": 4986021888,
+      "market_cap_category": "mid"
     },
     "CRNC": {
       "company": "Cerence",
@@ -48065,7 +48873,13 @@
           "note": "Cramer is giving this enterprise software name 'the hand' \u2014 not touching it.",
           "closing_price": 8.36
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 360844160,
+      "market_cap_category": "small"
     },
     "QS": {
       "company": "QuantumScape",
@@ -48077,7 +48891,13 @@
           "note": "Cited as an example of speculative 'caveat emptor' merchandise that can't bounce back because insiders keep selling.",
           "closing_price": 13.43
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 2037242624,
+      "market_cap_category": "mid"
     },
     "RGTI": {
       "company": "Rigetti Computing",
@@ -48131,7 +48951,13 @@
           "note": "Quantum computing stock; eviscerated in bubble burst; only IBM and Google offer commercial quantum computing",
           "closing_price": 26.12
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 3775755008,
+      "market_cap_category": "mid"
     },
     "BTDR": {
       "company": "Bitdeer Technologies",
@@ -48150,7 +48976,13 @@
           "note": "Cited as an example of speculative 'caveat emptor' merchandise that can't bounce back because insiders keep selling.",
           "closing_price": 10.52
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 890728256,
+      "market_cap_category": "small"
     },
     "S": {
       "company": "SentinelOne",
@@ -48162,7 +48994,13 @@
           "note": "Cramer says both Palo Alto Networks and CrowdStrike, which his trust already owns, are superior holdings.",
           "closing_price": 22.61
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 11231545344,
+      "market_cap_category": "large"
     },
     "GEMI": {
       "company": "Gemini Space Station",
@@ -48174,7 +49012,13 @@
           "note": "Winklevoss-founded crypto play trading well below caller's cost basis; keep as a speculative position.",
           "closing_price": 4.81
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "style": "value",
+      "pe_ratio": 0.06,
+      "market_cap": 184091024,
+      "market_cap_category": "micro"
     },
     "AVAH": {
       "company": "Aveanna Healthcare",
@@ -48186,7 +49030,13 @@
           "note": "Good, discreet business model following a strong earnings report; hold the position.",
           "closing_price": 14.38
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Medical Care Facilities",
+      "style": "value",
+      "pe_ratio": 9.07,
+      "market_cap": 2774893824,
+      "market_cap_category": "mid"
     },
     "REF": {
       "company": "Reformation Clothing",
@@ -48198,7 +49048,13 @@
           "note": "Recent IPO with strong quarterly results should trade higher, but weak overall apparel sector warrants caution before a full recommendation.",
           "closing_price": 14.51
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Retail",
+      "style": "growth",
+      "pe_ratio": 198.89,
+      "market_cap": 1057519808,
+      "market_cap_category": "small"
     },
     "TKO": {
       "company": "TKO Group Holdings",
@@ -48217,7 +49073,13 @@
           "note": "Durable, high-margin, diversified live-sports and media cash flows (UFC, WWE, boxing) with a growing capital return program; Cramer highlights it as an alternative to speculative AI bets.",
           "closing_price": 182.64
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "style": "growth",
+      "pe_ratio": 55.68,
+      "market_cap": 39166320640,
+      "market_cap_category": "large"
     },
     "LYV": {
       "company": "Live Nation Entertainment",
@@ -48229,7 +49091,13 @@
           "note": "Stock plunged over 10% after a rare miss driven by weaker concerts business and softer Ticketmaster profitability.",
           "closing_price": 136.82
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 45287911424,
+      "market_cap_category": "large"
     },
     "STUB": {
       "company": "StubHub Holdings",
@@ -48241,7 +49109,13 @@
           "note": "Down more than 20% from its IPO price and falling further after a disappointing first earnings report as a public company; Cramer had warned investors away at the IPO.",
           "closing_price": 18.82
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 1872048128,
+      "market_cap_category": "small"
     },
     "HTZ": {
       "company": "Hertz Global Holdings",
@@ -48260,7 +49134,13 @@
           "note": "Speculative turnaround name; caller's $8 exit target may be optimistic, but Cramer says think big if you're going to speculate.",
           "closing_price": 6.07
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Rental & Leasing Services",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 362827776,
+      "market_cap_category": "small"
     },
     "GAP": {
       "company": "Gap Inc.",
@@ -48321,7 +49201,13 @@
           "note": "Likes the Old Navy recovery and new Athleta leadership, but wants to give the turnaround a couple of months before recommending the stock.",
           "closing_price": 18.79
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Retail",
+      "style": "value",
+      "pe_ratio": 5.87,
+      "market_cap": 7529356800,
+      "market_cap_category": "mid"
     },
     "DOCS": {
       "company": "Doximity",
@@ -48333,7 +49219,13 @@
           "note": "Still too expensive and quarter wasn't as strong as perceived \u2014 wait rather than buy here.",
           "closing_price": 50.96
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Health Information Services",
+      "style": "growth",
+      "pe_ratio": 40.28,
+      "market_cap": 5173874176,
+      "market_cap_category": "mid"
     },
     "BCC": {
       "company": "Boise Cascade",
@@ -48345,7 +49237,13 @@
           "note": "Too levered to a narrow part of the connected-housing food chain; prefers major big-box home retailers if the Fed cuts rates.",
           "closing_price": 70.28
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Lumber & Wood Production",
+      "style": "blend",
+      "pe_ratio": 18.92,
+      "market_cap": 2238688768,
+      "market_cap_category": "mid"
     },
     "SHIP": {
       "company": "Seanergy Maritime Holdings",
@@ -48357,7 +49255,13 @@
           "note": "Bulk shipping demand is strong, the stock isn't expensive, and the dividend yield looks safe.",
           "closing_price": 18.28
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Marine Shipping",
+      "style": "value",
+      "pe_ratio": 5.75,
+      "market_cap": 357733696,
+      "market_cap_category": "small"
     },
     "HUBG": {
       "company": "Hub Group",
@@ -48369,7 +49273,13 @@
           "note": "Trucking sector faces rough near-term conditions after JB Hunt's weak numbers; wait for oil prices to calm down.",
           "closing_price": 33.12
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Integrated Freight & Logistics",
+      "style": "value",
+      "pe_ratio": 11.83,
+      "market_cap": 1316635136,
+      "market_cap_category": "small"
     },
     "GSIT": {
       "company": "GSI Technology",
@@ -48388,7 +49298,13 @@
           "note": "Tiny, unprofitable memory-chip maker riding a single Cornell research paper; a post-spike secondary offering and lack of real customer traction make it too speculative.",
           "closing_price": 7.99
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 111646680,
+      "market_cap_category": "micro"
     },
     "ATKR": {
       "company": "Atkore",
@@ -48400,7 +49316,13 @@
           "note": "Still not expensive relative to its growth rate; stay in this cable/conduit play.",
           "closing_price": 65.11
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Electrical Equipment & Parts",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 3207090176,
+      "market_cap_category": "mid"
     },
     "GME": {
       "company": "GameStop",
@@ -48412,7 +49334,13 @@
           "note": "Profitable turnaround story with a strong cash position and a solid recent quarter.",
           "closing_price": 22.77
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Specialty Retail",
+      "style": "blend",
+      "pe_ratio": 17.05,
+      "market_cap": 12728559616,
+      "market_cap_category": "large"
     },
     "BIDU": {
       "company": "Baidu",
@@ -48424,7 +49352,13 @@
           "note": "Up 56% and constructive, but Alibaba is the preferred Chinese stock to own first.",
           "closing_price": 132.32
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "style": "blend",
+      "pe_ratio": 19.19,
+      "market_cap": 21268584448,
+      "market_cap_category": "large"
     },
     "SIEGY": {
       "company": "Siemens AG",
@@ -48436,7 +49370,13 @@
           "note": "Europe's biggest industrial is a leader in industrial AI, automation and electrification for data centers. Its fast-growing US business is about a quarter of sales.",
           "closing_price": 151.92
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "style": "blend",
+      "pe_ratio": 23.2,
+      "market_cap": 220919201792,
+      "market_cap_category": "mega"
     },
     "HLN": {
       "company": "Haleion",
@@ -48448,7 +49388,13 @@
           "note": "Stock has pulled back from north of $11 to about $9 despite solid 3.4% organic growth and strong Latin America/India/Europe momentum; Cramer likes buying known, cash-generative consumer brands on weakness.",
           "closing_price": 9.41
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "style": "blend",
+      "pe_ratio": 19.64,
+      "market_cap": 42095579136,
+      "market_cap_category": "large"
     },
     "HSIC": {
       "company": "Henry Schein",
@@ -48460,7 +49406,13 @@
           "note": "Very good last quarter; private equity involvement (KKR stake) should help discipline, and Cramer thinks it's a good stock.",
           "closing_price": 72.01
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Medical Distribution",
+      "style": "blend",
+      "pe_ratio": 23.19,
+      "market_cap": 9355429888,
+      "market_cap_category": "mid"
     },
     "TYL": {
       "company": "Tyler Technologies",
@@ -48479,7 +49431,13 @@
           "note": "Public sector software provider down 19% as part of enterprise software multiple compression (54x\u219229x); no specific company catalyst mentioned.",
           "closing_price": 362.88
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "style": "growth",
+      "pe_ratio": 53.46,
+      "market_cap": 17025425408,
+      "market_cap_category": "large"
     },
     "AGCO": {
       "company": "AGCO Corporation",
@@ -48491,7 +49449,13 @@
           "note": "Cramer sticks with the trough-year thesis. The US-China soybean deal, $300M in cost cuts and a $1B buyback commitment set it up for a sharp cycle rebound.",
           "closing_price": 104.69
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Farm & Heavy Construction Machinery",
+      "style": "blend",
+      "pe_ratio": 26.53,
+      "market_cap": 7353330688,
+      "market_cap_category": "mid"
     },
     "VKTX": {
       "company": "Viking Therapeutics",
@@ -48503,7 +49467,13 @@
           "note": "Cramer doubts a takeover bid is coming and steers the caller to Eli Lilly instead.",
           "closing_price": 34.63
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 4412905472,
+      "market_cap_category": "mid"
     },
     "ACDC": {
       "company": "ProFrac Holding",
@@ -48515,7 +49485,13 @@
           "note": "Cramer is anti-oil and fracking, expects the group to go lower and won't touch it.",
           "closing_price": 5.12
         }
-      ]
+      ],
+      "sector": "Energy",
+      "industry": "Oil & Gas Equipment & Services",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 667479936,
+      "market_cap_category": "small"
     },
     "PII": {
       "company": "Polaris",
@@ -48527,7 +49503,13 @@
           "note": "High ~5.2% yield is a warning sign, not an opportunity; Cramer wants no part of it amid the Canada trade dispute.",
           "closing_price": 52.3
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Recreational Vehicles",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 3523717632,
+      "market_cap_category": "mid"
     },
     "GT": {
       "company": "Goodyear Tire & Rubber",
@@ -48539,7 +49521,13 @@
           "note": "Cramer has disliked the stock since 1984 regardless of who runs it \u2014 a structurally hard business to own.",
           "closing_price": 6.91
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 980478208,
+      "market_cap_category": "small"
     },
     "LOGI": {
       "company": "Logitech International",
@@ -48558,7 +49546,13 @@
           "note": "Resilient business growing share in gaming and video-conferencing hardware even as PC units decline 20%, with record margins.",
           "closing_price": 99.26
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "style": "blend",
+      "pe_ratio": 17.78,
+      "market_cap": 13996072960,
+      "market_cap_category": "large"
     },
     "PLNT": {
       "company": "Planet Fitness",
@@ -48570,7 +49564,13 @@
           "note": "Down 18% since Muse's launch; its cheaper, less-engaged membership base is more exposed to AI-driven subscription cancellations than upscale peers.",
           "closing_price": 40.74
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Leisure",
+      "style": "blend",
+      "pe_ratio": 18.93,
+      "market_cap": 4148997632,
+      "market_cap_category": "mid"
     },
     "LTH": {
       "company": "Life Time Group Holdings",
@@ -48582,7 +49582,13 @@
           "note": "Upscale, highly engaged membership base makes it far less vulnerable to Muse-driven subscription cancellation than Planet Fitness.",
           "closing_price": 40.08
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Leisure",
+      "style": "blend",
+      "pe_ratio": 26.05,
+      "market_cap": 11059476480,
+      "market_cap_category": "large"
     },
     "LAES": {
       "company": "SEALSQ Corp",
@@ -48594,7 +49600,13 @@
           "note": "Small post-quantum security name; Cramer admits he doesn't know enough to opine and deferred to a colleague.",
           "closing_price": 6.31
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 768606080,
+      "market_cap_category": "small"
     },
     "GRAL": {
       "company": "Grail",
@@ -48627,7 +49639,13 @@
           "note": "FDA approval would be a big catalyst, but the stock has run hard; start small and build on weakness.",
           "closing_price": 137.28
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 4853891584,
+      "market_cap_category": "mid"
     },
     "SARO": {
       "company": "Standard Aero",
@@ -48639,7 +49657,13 @@
           "note": "Aerospace supplier; Cramer says to accept a likely near-term pullback first, then buy.",
           "closing_price": 21.35
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "style": "blend",
+      "pe_ratio": 28.25,
+      "market_cap": 9736985600,
+      "market_cap_category": "mid"
     },
     "VFC": {
       "company": "VF Corp",
@@ -48679,7 +49703,13 @@
           "note": "Vans resurgence story; Cramer sees the stock running from 24 to 28 under Bracken Darrell.",
           "closing_price": 20.35
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Manufacturing",
+      "style": "blend",
+      "pe_ratio": 21.14,
+      "market_cap": 7654311424,
+      "market_cap_category": "mid"
     },
     "SFM": {
       "company": "Sprouts Farmers Market",
@@ -48691,7 +49721,13 @@
           "note": "Quality grocer at just 11x earnings after a big pullback; Cramer calls it a winner.",
           "closing_price": 64.48
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Grocery Stores",
+      "style": "value",
+      "pe_ratio": 9.49,
+      "market_cap": 4666049024,
+      "market_cap_category": "mid"
     },
     "XLV": {
       "company": "Health Care Select Sector SPDR Fund",
@@ -48715,7 +49751,13 @@
           "note": "Lacks conviction here despite heavy 31% short interest that could squeeze; prefers owning Bitcoin directly.",
           "closing_price": 13.64
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 5579427840,
+      "market_cap_category": "mid"
     },
     "NTSK": {
       "company": "Netskope",
@@ -48734,7 +49776,13 @@
           "note": "Cramer sees no need for another cloud security platform when CrowdStrike and Palo Alto Networks already dominate the space.",
           "closing_price": 22.37
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 15244697600,
+      "market_cap_category": "large"
     },
     "TDUP": {
       "company": "ThredUp",
@@ -48753,7 +49801,13 @@
           "note": "Online resale/consignment platform up 300% in past year but still unprofitable through 2028; tariff trade thesis overcrowded; structural platform challenges remain; prefer profitable Etsy if forced into space.",
           "closing_price": 7.41
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 177032608,
+      "market_cap_category": "micro"
     },
     "NTR": {
       "company": "Nutrien",
@@ -48765,7 +49819,13 @@
           "note": "Fertilizer trade has already run; too catalyst-driven for Cramer's taste.",
           "closing_price": 70.06
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Agricultural Inputs",
+      "style": "blend",
+      "pe_ratio": 15.03,
+      "market_cap": 32648638464,
+      "market_cap_category": "large"
     },
     "VOR": {
       "company": "Valor (Corteva seed spin-off)",
@@ -48777,7 +49837,13 @@
           "note": "Pure-play genetically modified seed company with duopoly economics; Morgan Stanley $85 target; Cramer would build gradually.",
           "closing_price": 18.69
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "value",
+      "pe_ratio": 0.08,
+      "market_cap": 1414218624,
+      "market_cap_category": "small"
     },
     "DUK": {
       "company": "Duke Energy",
@@ -48789,7 +49855,13 @@
           "note": "Would buy near a 4% yield; 5-year Treasury at 5% is pressuring the stock.",
           "closing_price": 114.13
         }
-      ]
+      ],
+      "sector": "Utilities",
+      "industry": "Utilities - Regulated Electric",
+      "style": "blend",
+      "pe_ratio": 19.35,
+      "market_cap": 102898106368,
+      "market_cap_category": "large"
     },
     "GLOB": {
       "company": "Globant",
@@ -48808,7 +49880,13 @@
           "note": "AI is eroding its custom software business; repeated guidance cuts, near-zero growth, and a value trap despite sub-10x earnings.",
           "closing_price": 59.78
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "style": "blend",
+      "pe_ratio": 22.1,
+      "market_cap": 2051892480,
+      "market_cap_category": "mid"
     },
     "MAIN": {
       "company": "Main Street Capital",
@@ -48820,7 +49898,13 @@
           "note": "Unclear what it owns; avoid until a slowdown is clearer.",
           "closing_price": 57.45
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "style": "blend",
+      "pe_ratio": 12.03,
+      "market_cap": 5475010560,
+      "market_cap_category": "mid"
     },
     "NFG": {
       "company": "National Fuel Gas",
@@ -48832,7 +49916,13 @@
           "note": "Consistent and stable; preferred for investors seeking consistency over Devon.",
           "closing_price": 81.68
         }
-      ]
+      ],
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "style": "value",
+      "pe_ratio": 10.5,
+      "market_cap": 7010946048,
+      "market_cap_category": "mid"
     },
     "VNDA": {
       "company": "Vanda Pharmaceuticals",
@@ -48844,7 +49934,13 @@
           "note": "Blessed as an acceptable speculative holding; sponsoring sports teams suggests money to spend.",
           "closing_price": 5.5
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 262144768,
+      "market_cap_category": "micro"
     },
     "CB": {
       "company": "Chubb",
@@ -48856,7 +49952,13 @@
           "note": "Cramer is a Chubb guy and sees the stock reaching $300.",
           "closing_price": 281.94
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Insurance - Property & Casualty",
+      "style": "blend",
+      "pe_ratio": 13.18,
+      "market_cap": 143677079552,
+      "market_cap_category": "large"
     },
     "KIOXF": {
       "company": "Kioxia",
@@ -48887,7 +49989,13 @@
           "note": "New ~8%-yield bonds got clobbered despite an attractive rate, reflecting discretionary media's full exposure to economic and credit cycles.",
           "closing_price": 8.89
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 10992190464,
+      "market_cap_category": "large"
     },
     "AVY": {
       "company": "Avery Dennison",
@@ -48899,7 +50007,13 @@
           "note": "Traditional growth at a reasonable multiple of 16 to 17x, and Cramer agreed with the caller's small- and midsize business thesis.",
           "closing_price": 170.0
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Packaging & Containers",
+      "style": "blend",
+      "pe_ratio": 20.16,
+      "market_cap": 14067781632,
+      "market_cap_category": "large"
     },
     "FCFS": {
       "company": "FirstCash Holdings",
@@ -48911,7 +50025,13 @@
           "note": "Cramer does not understand the pawn-shop business model well enough to give an opinion, so he passed.",
           "closing_price": 211.33
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "style": "blend",
+      "pe_ratio": 19.42,
+      "market_cap": 7697050624,
+      "market_cap_category": "mid"
     },
     "ING": {
       "company": "ING Group",
@@ -48923,7 +50043,13 @@
           "note": "European bank that Cramer thinks is fine despite concerns about France; the caller's double-banger should keep running.",
           "closing_price": 34.77
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Banks - Diversified",
+      "style": "value",
+      "pe_ratio": 10.91,
+      "market_cap": 83903406080,
+      "market_cap_category": "large"
     },
     "SRPT": {
       "company": "Sarepta Therapeutics",
@@ -48935,7 +50061,13 @@
           "note": "Controversial stock; Cramer hopes the therapy helps patients but says he cannot opine on it.",
           "closing_price": 17.49
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "growth",
+      "pe_ratio": 762.98,
+      "market_cap": 1636376064,
+      "market_cap_category": "small"
     },
     "QFIN": {
       "company": "Qifu Technology",
@@ -48947,7 +50079,13 @@
           "note": "Cramer says China financials are not for him.",
           "closing_price": 26.51
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "style": "value",
+      "pe_ratio": 1.29,
+      "market_cap": 658287168,
+      "market_cap_category": "small"
     },
     "AGX": {
       "company": "Argan",
@@ -48973,7 +50111,13 @@
           "note": "Likes the natural-gas power-plant builder's strong ROIC/ROE and secular power-demand growth, but calls the chart 'the worst I've ever seen,' so not yet a buy.",
           "closing_price": 352.69
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
+      "style": "blend",
+      "pe_ratio": 21.37,
+      "market_cap": 4442409472,
+      "market_cap_category": "mid"
     },
     "MTZ": {
       "company": "MasTec",
@@ -48992,7 +50136,13 @@
           "note": "Stock cut in half, but Cramer initiates a new personal buy call, seeing it as having bottomed.",
           "closing_price": 206.12
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
+      "style": "blend",
+      "pe_ratio": 29.44,
+      "market_cap": 14494239744,
+      "market_cap_category": "large"
     },
     "ITW": {
       "company": "Intuitive Surgical",
@@ -49004,7 +50154,13 @@
           "note": "Best performer of the day; procedure growth reaccelerated on after-hours use, with greater fixed-cost leverage.",
           "closing_price": 252.96
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "style": "blend",
+      "pe_ratio": 25.74,
+      "market_cap": 82015854592,
+      "market_cap_category": "large"
     },
     "MVST": {
       "company": "Microvast Holdings",
@@ -49016,7 +50172,13 @@
           "note": "Strong free cash flow and real earnings, unlike speculative names; Cramer still likes it.",
           "closing_price": 5.35
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 166984928,
+      "market_cap_category": "micro"
     },
     "BILL": {
       "company": "Bill Holdings",
@@ -49028,7 +50190,13 @@
           "note": "Starboard activist involvement with four new directors makes Cramer recommend buying.",
           "closing_price": 50.71
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "style": "growth",
+      "pe_ratio": 119.17,
+      "market_cap": 5332376576,
+      "market_cap_category": "mid"
     },
     "TGB": {
       "company": "Taseko Mines",
@@ -49040,7 +50208,13 @@
           "note": "Up 345% for the year with no sales in five years and steady losses; a sell into any bounce.",
           "closing_price": 3.88
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Copper",
+      "style": "growth",
+      "pe_ratio": 42.17,
+      "market_cap": 2319856128,
+      "market_cap_category": "mid"
     },
     "TECK": {
       "company": "TechCom",
@@ -49052,7 +50226,13 @@
           "note": "Speculative cogeneration name with no profits; Cramer prefers Vertiv as a higher-quality alternative.",
           "closing_price": 42.17
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Copper",
+      "style": "value",
+      "pe_ratio": 10.18,
+      "market_cap": 27903504384,
+      "market_cap_category": "large"
     },
     "ARO": {
       "company": "Aurora Innovation",
@@ -49090,7 +50270,13 @@
           "note": "Q3 beat with improving underlying credit quality despite a one-off $50M charge tied to alleged borrower fraud; stock has mostly recovered its post-disclosure drop.",
           "closing_price": 52.7
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "style": "value",
+      "pe_ratio": 7.3,
+      "market_cap": 8622110720,
+      "market_cap_category": "mid"
     },
     "WAL": {
       "company": "Western Alliance Bancorporation",
@@ -49109,7 +50295,13 @@
           "note": "Credit disclosure tied to the same fraudulent borrower as Zions, but Q3 results and guidance came in better than feared.",
           "closing_price": 76.25
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "style": "value",
+      "pe_ratio": 7.53,
+      "market_cap": 7047756800,
+      "market_cap_category": "mid"
     },
     "TQQQ": {
       "company": "ProShares UltraPro QQQ",
@@ -49133,7 +50325,13 @@
           "note": "Natural-gas generation letter of intent with Vertiv is intriguing, but the company is unprofitable and the stock already ran up in anticipation \u2014 Cramer is passing.",
           "closing_price": 8.89
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Electrical Equipment & Parts",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 70639504,
+      "market_cap_category": "micro"
     },
     "INOD": {
       "company": "Innodata",
@@ -49145,7 +50343,13 @@
           "note": "Cramer likes this AI data-services company despite its high stock price and lack of current profitability, calling it a legitimately real business.",
           "closing_price": 77.03
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "style": "blend",
+      "pe_ratio": 22.95,
+      "market_cap": 1089849984,
+      "market_cap_category": "small"
     },
     "KLIC": {
       "company": "Kulicke & Soffa Industries",
@@ -49157,7 +50361,13 @@
           "note": "Terrific nuts-and-bolts semiconductor bonding company; the pullback is a good opportunity, though Cramer still prefers Lam Research and Applied Materials.",
           "closing_price": 90.92
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "style": "blend",
+      "pe_ratio": 17.18,
+      "market_cap": 3207335680,
+      "market_cap_category": "mid"
     },
     "FLG": {
       "company": "Flagstar Financial",
@@ -49169,7 +50379,13 @@
           "note": "Regional bank exposed to deposits moving into higher-yielding money market funds; Cramer says the trend is too powerful to fight \u2014 time to move on.",
           "closing_price": 11.35
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "style": "growth",
+      "pe_ratio": 66.77,
+      "market_cap": 3988235264,
+      "market_cap_category": "mid"
     },
     "HUT": {
       "company": "Hut 8",
@@ -49188,7 +50404,13 @@
           "note": "Neocloud/data-center miner cut more than in half from its 52-week high during last week's selloff.",
           "closing_price": 68.17
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 7231062528,
+      "market_cap_category": "mid"
     },
     "UTZ": {
       "company": "Utz Brands",
@@ -49200,7 +50422,13 @@
           "note": "Tough snack business but profitable; too low to sell here.",
           "closing_price": 12.52
         }
-      ]
+      ],
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 1266282880,
+      "market_cap_category": "small"
     },
     "ONTO": {
       "company": "Onto Innovation",
@@ -49219,7 +50447,13 @@
           "note": "Good company at a 47x PE that's going lower because the Fed fighting inflation is compressing expensive growth multiples.",
           "closing_price": 195.93
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "style": "growth",
+      "pe_ratio": 62.68,
+      "market_cap": 9353264128,
+      "market_cap_category": "mid"
     },
     "APLE": {
       "company": "Apple Hospitality REIT",
@@ -49231,7 +50465,13 @@
           "note": "Rate-sensitive REIT that Cramer can't own given his view that long rates could climb to 6%.",
           "closing_price": 16.31
         }
-      ]
+      ],
+      "sector": "Real Estate",
+      "industry": "REIT - Hotel & Motel",
+      "style": "blend",
+      "pe_ratio": 25.35,
+      "market_cap": 4727954944,
+      "market_cap_category": "mid"
     },
     "JAZZ": {
       "company": "Jazz Pharmaceuticals",
@@ -49243,7 +50483,13 @@
           "note": "A profitable, more speculative biotech name Cramer likes heading into the JPMorgan healthcare conference.",
           "closing_price": 218.42
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "growth",
+      "pe_ratio": 75.38,
+      "market_cap": 16644862976,
+      "market_cap_category": "large"
     },
     "AI": {
       "company": "C3.ai",
@@ -49255,7 +50501,13 @@
           "note": "Garbled, non-committal response after the stock's ~40% August drop; no clear directional call given.",
           "closing_price": 17.71
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 1103753728,
+      "market_cap_category": "small"
     },
     "VG": {
       "company": "Venture Global",
@@ -49267,7 +50519,13 @@
           "note": "Stock remains stuck around $13 after souring investors with unpopular contract decisions; Cramer sees limited upside toward $20.",
           "closing_price": 13.13
         }
-      ]
+      ],
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "style": "value",
+      "pe_ratio": 5.95,
+      "market_cap": 31030026240,
+      "market_cap_category": "large"
     },
     "AMRC": {
       "company": "Ameresco",
@@ -49279,7 +50537,13 @@
           "note": "Another data-center-adjacent construction/engineering name keeps getting sold with no clear bottom in sight; Cramer won't recommend it here.",
           "closing_price": 20.89
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
+      "style": "growth",
+      "pe_ratio": 33.18,
+      "market_cap": 1215985024,
+      "market_cap_category": "small"
     },
     "AMBA": {
       "company": "Ambarella",
@@ -49291,7 +50555,13 @@
           "note": "In a rising-rate environment, Cramer isn't comfortable with this AI-vision chipmaker's fundamentals or stock price.",
           "closing_price": 64.81
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 1576357888,
+      "market_cap_category": "small"
     },
     "BLD": {
       "company": "TopBuild",
@@ -49315,7 +50585,13 @@
           "note": "Cramer prefers Waste Management as the better-run company despite WCN's insider buying and inflation-linked contracts.",
           "closing_price": 153.67
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Waste Management",
+      "style": "growth",
+      "pe_ratio": 40.51,
+      "market_cap": 45199212544,
+      "market_cap_category": "large"
     },
     "PENG": {
       "company": "Penguin Solutions",
@@ -49334,7 +50610,13 @@
           "note": "Low valuation multiple provides downside protection versus other data-center-linked tech names.",
           "closing_price": 58.99
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "style": "blend",
+      "pe_ratio": 16.87,
+      "market_cap": 2658039552,
+      "market_cap_category": "mid"
     },
     "VPG": {
       "company": "Vishay Precision Group",
@@ -49346,7 +50628,13 @@
           "note": "Good balance sheet and low debt but valued too richly right now; wait for roughly a 10% pullback before buying.",
           "closing_price": 63.58
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Scientific & Technical Instruments",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 681872768,
+      "market_cap_category": "small"
     },
     "UBS": {
       "company": "UBS Group",
@@ -49358,7 +50646,13 @@
           "note": "Intrigued by the post-Credit Suisse pivot toward wealth management, but hasn't done the work yet.",
           "closing_price": 47.78
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Banks - Diversified",
+      "style": "blend",
+      "pe_ratio": 14.6,
+      "market_cap": 134088818688,
+      "market_cap_category": "large"
     },
     "KTB": {
       "company": "Kontoor Brands",
@@ -49377,7 +50671,13 @@
           "note": "Selling the Lee brand for up to $1B funds a large buyback; Wrangler plays denim strength and Helly Hansen is an underappreciated growth driver \u2014 cheap at 15x earnings with a ~3% yield.",
           "closing_price": 77.3
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Manufacturing",
+      "style": "blend",
+      "pe_ratio": 29.04,
+      "market_cap": 4487467520,
+      "market_cap_category": "mid"
     },
     "FWRG": {
       "company": "First Watch Restaurant Group",
@@ -49389,7 +50689,13 @@
           "note": "Confident in CEO Charlie Morrison and an improving restaurant tape; recommends adding before the Oct. 28 earnings report.",
           "closing_price": 12.36
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Restaurants",
+      "style": "growth",
+      "pe_ratio": 44.21,
+      "market_cap": 845962112,
+      "market_cap_category": "small"
     },
     "SITM": {
       "company": "SiTime",
@@ -49401,7 +50707,13 @@
           "note": "Well-run, but too expensive to support given a high multiple in a rising-rate environment.",
           "closing_price": 501.59
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "style": "growth",
+      "pe_ratio": 436.16,
+      "market_cap": 13176276992,
+      "market_cap_category": "large"
     },
     "METC": {
       "company": "Ramaco Resources",
@@ -49413,7 +50725,13 @@
           "note": "Gained 11% as rare-earth/critical-minerals speculation intensified; Cramer had profiled it just 10 days earlier.",
           "closing_price": 52.42
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Coking Coal",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 415851008,
+      "market_cap_category": "small"
     },
     "SO": {
       "company": "Southern Company",
@@ -49425,7 +50743,13 @@
           "note": "Caller sitting on a five-year gain; Cramer says take some profits off the table since it's a slow-moving utility stock.",
           "closing_price": 98.08
         }
-      ]
+      ],
+      "sector": "Utilities",
+      "industry": "Utilities - Regulated Electric",
+      "style": "blend",
+      "pe_ratio": 21.86,
+      "market_cap": 111489638400,
+      "market_cap_category": "large"
     },
     "MFA": {
       "company": "MFA Financial",
@@ -49437,7 +50761,13 @@
           "note": "Residential mortgage REITs have been horrendous; avoid regardless of how low the price looks.",
           "closing_price": 6.41
         }
-      ]
+      ],
+      "sector": "Real Estate",
+      "industry": "REIT - Mortgage",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 628027008,
+      "market_cap_category": "small"
     },
     "TWLO": {
       "company": "Twilio",
@@ -49449,7 +50779,13 @@
           "note": "Views the stock as fairly valued with no clear catalyst for upside or downside despite its AI-agent communications positioning.",
           "closing_price": 257.29
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "style": "blend",
+      "pe_ratio": 22.92,
+      "market_cap": 29219973120,
+      "market_cap_category": "large"
     },
     "CMPS": {
       "company": "Compass Pathways",
@@ -49461,12 +50797,18 @@
           "note": "Going up against J&J in the space is too tough; brain/psychiatric drug approvals are especially difficult.",
           "closing_price": 11.11
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Medical Care Facilities",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 1380258816,
+      "market_cap_category": "small"
     },
     "NAVI": {
       "company": "Navient",
-      "sector": "",
-      "style": "",
+      "sector": "Financial Services",
+      "style": "value",
       "mentions": [
         {
           "date": "2026-04-06",
@@ -49475,12 +50817,16 @@
           "note": "Winning lots of orders; no longer too speculative; respected company with good execution. CoreWeave preferred but Navient solid.",
           "closing_price": 8.35
         }
-      ]
+      ],
+      "industry": "Credit Services",
+      "pe_ratio": 10.91,
+      "market_cap": 536008736,
+      "market_cap_category": "small"
     },
     "RIO": {
       "company": "Rio Tinto",
-      "sector": "",
-      "style": "",
+      "sector": "Basic Materials",
+      "style": "value",
       "mentions": [
         {
           "date": "2026-01-29",
@@ -49489,12 +50835,16 @@
           "note": "Long-time Kramer favorite; great hedge against world chaos; own it.",
           "closing_price": 95.13
         }
-      ]
+      ],
+      "industry": "Other Industrial Metals & Mining",
+      "pe_ratio": 10.88,
+      "market_cap": 130545631232,
+      "market_cap_category": "large"
     },
     "SONY": {
       "company": "SONY",
-      "sector": "",
-      "style": "",
+      "sector": "Technology",
+      "style": "blend",
       "mentions": [
         {
           "date": "2026-04-10",
@@ -49503,12 +50853,16 @@
           "note": "Jennifer's portfolio; movies/entertainment; Cramer considered swapping for GE Vernova (data center energy) but ultimately kept Sony for entertainment exposure.",
           "closing_price": 21.05
         }
-      ]
+      ],
+      "industry": "Consumer Electronics",
+      "pe_ratio": 19.65,
+      "market_cap": 153102581760,
+      "market_cap_category": "large"
     },
     "SYF": {
       "company": "Synchrony Financial",
-      "sector": "",
-      "style": "",
+      "sector": "Financial Services",
+      "style": "value",
       "mentions": [
         {
           "date": "2026-04-20",
@@ -49517,12 +50871,16 @@
           "note": "Implied as consumer discretionary beneficiary of lower rates and reduced geopolitical uncertainty.",
           "closing_price": 78.58
         }
-      ]
+      ],
+      "industry": "Credit Services",
+      "pe_ratio": 6.85,
+      "market_cap": 20425043968,
+      "market_cap_category": "large"
     },
     "VICR": {
       "company": "Vicor",
-      "sector": "",
-      "style": "",
+      "sector": "Technology",
+      "style": "growth",
       "mentions": [
         {
           "date": "2026-05-11",
@@ -49538,7 +50896,11 @@
           "note": "Confirmed 'still a winner' despite a recent slide, which Cramer attributes to multiple contraction on its 52x earnings valuation rather than weaker fundamentals.",
           "closing_price": 216.65
         }
-      ]
+      ],
+      "industry": "Electronic Components",
+      "pe_ratio": 37.0,
+      "market_cap": 6539487232,
+      "market_cap_category": "mid"
     },
     "QUBT": {
       "company": "Quantum Computing Inc",
@@ -49550,7 +50912,13 @@
           "note": "An 'also-ran' speculative quantum name that just did a dilutive equity offering \u2014 emblematic of the froth Cramer wants to see burn off.",
           "closing_price": 20.82
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 1296915072,
+      "market_cap_category": "small"
     },
     "ARKK": {
       "company": "ARK Innovation ETF",
@@ -49574,7 +50942,13 @@
           "note": "Big run-up \u2014 take out your cost basis and let the remaining position ride.",
           "closing_price": 8.76
         }
-      ]
+      ],
+      "sector": "Energy",
+      "industry": "Uranium",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 5072536064,
+      "market_cap_category": "mid"
     },
     "CART": {
       "company": "Instacart (Maplebear Inc.)",
@@ -49586,7 +50960,13 @@
           "note": "DoorDash's expanded Kroger grocery partnership is seen as encroaching on Instacart's core business; Cramer doesn't think the model works.",
           "closing_price": 38.99
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "style": "blend",
+      "pe_ratio": 29.67,
+      "market_cap": 13337655296,
+      "market_cap_category": "large"
     },
     "PRME": {
       "company": "Prime Medicine",
@@ -49598,7 +50978,13 @@
           "note": "Cramer said he doesn't know this one well enough to opine.",
           "closing_price": 5.87
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 1064790784,
+      "market_cap_category": "small"
     },
     "CCI": {
       "company": "Crown Castle",
@@ -49610,7 +50996,13 @@
           "note": "Yield isn't as attractive as perceived and its urban tower buildout isn't working; business model not sound.",
           "closing_price": 95.14
         }
-      ]
+      ],
+      "sector": "Real Estate",
+      "industry": "REIT - Specialty",
+      "style": "growth",
+      "pe_ratio": 34.33,
+      "market_cap": 36365877248,
+      "market_cap_category": "large"
     },
     "D": {
       "company": "Dominion Energy",
@@ -49622,7 +51014,13 @@
           "note": "Simplified balance sheet after asset sales; cheap at 18x earnings with a 4.3% dividend yield and growing Northern Virginia data-center load.",
           "closing_price": 61.5
         }
-      ]
+      ],
+      "sector": "Utilities",
+      "industry": "Utilities - Regulated Electric",
+      "style": "blend",
+      "pe_ratio": 22.79,
+      "market_cap": 60734042112,
+      "market_cap_category": "large"
     },
     "EE": {
       "company": "Excelerate Energy",
@@ -49634,7 +51032,13 @@
           "note": "Cramer isn't excited about the LNG terminal story given recent negative research and sector positioning.",
           "closing_price": 25.99
         }
-      ]
+      ],
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "style": "blend",
+      "pe_ratio": 26.25,
+      "market_cap": 4323292672,
+      "market_cap_category": "mid"
     },
     "RELY": {
       "company": "Remitly Global",
@@ -49646,7 +51050,13 @@
           "note": "Remittance business serves a challenged immigrant customer base right now; prefers traditional banks.",
           "closing_price": 15.72
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "style": "blend",
+      "pe_ratio": 14.65,
+      "market_cap": 5174823936,
+      "market_cap_category": "mid"
     },
     "UPBD": {
       "company": "Upbound Group",
@@ -49658,7 +51068,13 @@
           "note": "Rent-to-own, lease-to-own model is unproven; Cramer doesn't like it.",
           "closing_price": 22.03
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "style": "blend",
+      "pe_ratio": 16.01,
+      "market_cap": 1772975360,
+      "market_cap_category": "small"
     },
     "GBCI": {
       "company": "Glacier Bancorp",
@@ -49670,7 +51086,13 @@
           "note": "Premium regional bank with a 4% net interest margin and strong insider buying in a fast-growing Montana market; could retrace to 45 without concern.",
           "closing_price": 49.0
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "style": "blend",
+      "pe_ratio": 16.4,
+      "market_cap": 5680346112,
+      "market_cap_category": "mid"
     },
     "SE": {
       "company": "Sea Limited",
@@ -49682,7 +51104,13 @@
           "note": "Cramer has been negative on this Singapore company 'forever' and stays negative even near multi-month lows.",
           "closing_price": 75.18
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "style": "blend",
+      "pe_ratio": 24.11,
+      "market_cap": 42383929344,
+      "market_cap_category": "large"
     },
     "BETA": {
       "company": "Beta Technologies",
@@ -49694,7 +51122,13 @@
           "note": "Whole aerospace complex is looking weak right now; Cramer won't put a caller into that 'lion's den' yet.",
           "closing_price": 19.98
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 4344467456,
+      "market_cap_category": "mid"
     },
     "KNF": {
       "company": "Knife River Corporation",
@@ -49706,7 +51140,13 @@
           "note": "Cramer steers the caller toward Martin Marietta Materials instead of recommending Knife River directly.",
           "closing_price": 54.25
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Building Materials",
+      "style": "blend",
+      "pe_ratio": 22.5,
+      "market_cap": 3026115584,
+      "market_cap_category": "mid"
     },
     "HIG": {
       "company": "Hartford Insurance Group",
@@ -49718,7 +51158,13 @@
           "note": "Steady PNC insurer growing twice the market rate with a smooth leadership transition underway; Cramer likes insurers for their lower volatility.",
           "closing_price": 132.06
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Insurance - Diversified",
+      "style": "value",
+      "pe_ratio": 8.99,
+      "market_cap": 35906932736,
+      "market_cap_category": "large"
     },
     "RAF": {
       "company": "Reformation",
@@ -49742,7 +51188,13 @@
           "note": "Purely speculative cancer biotech that's worked so far; okay to hold as a single spec position but don't add more speculative names.",
           "closing_price": 20.65
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 2518846720,
+      "market_cap_category": "mid"
     },
     "PRLB": {
       "company": "Proto Labs",
@@ -49761,7 +51213,13 @@
           "note": "Profitable, debt-free digital manufacturer serving aerospace/defense/drone customers; Cramer recommends a small position at ~30x earnings now and a bigger buy a few points lower.",
           "closing_price": 67.93
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Metal Fabrication",
+      "style": "growth",
+      "pe_ratio": 47.42,
+      "market_cap": 1629971712,
+      "market_cap_category": "small"
     },
     "FTAI": {
       "company": "FTAI Aviation",
@@ -49773,7 +51231,13 @@
           "note": "Likes the aerospace aftermarket parts story, though prefers Howmet in the same space.",
           "closing_price": 179.58
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "style": "growth",
+      "pe_ratio": 36.46,
+      "market_cap": 18382532608,
+      "market_cap_category": "large"
     },
     "XYL": {
       "company": "Xylem",
@@ -49785,7 +51249,13 @@
           "note": "Cramer prefers DuPont's water-purification business over Xylem.",
           "closing_price": 100.05
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "style": "blend",
+      "pe_ratio": 21.87,
+      "market_cap": 23120367616,
+      "market_cap_category": "large"
     },
     "PZZA": {
       "company": "Papa John's",
@@ -49797,7 +51267,13 @@
           "note": "Turnaround plan modeled on the successful UK operational overhaul looks credible, and the stock isn't expensive in a category that isn't destroyed.",
           "closing_price": 19.73
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Restaurants",
+      "style": "blend",
+      "pe_ratio": 24.89,
+      "market_cap": 623123328,
+      "market_cap_category": "small"
     },
     "TRIN": {
       "company": "Trinity Capital",
@@ -49809,7 +51285,13 @@
           "note": "An 11.5% yield makes Cramer nervous and he doesn't know the underlying holdings well enough to recommend it.",
           "closing_price": 17.8
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "style": "value",
+      "pe_ratio": 9.17,
+      "market_cap": 1694696704,
+      "market_cap_category": "small"
     },
     "PRM": {
       "company": "Perimeter Solutions",
@@ -49828,7 +51310,13 @@
           "note": "Sole US Forest Service aerial-retardant supplier through 2030 with sticky base-readiness fees; Q3 beat on sales and EBITDA, with a growing military fire-alarm business adding upside.",
           "closing_price": 29.43
         }
-      ]
+      ],
+      "sector": "Basic Materials",
+      "industry": "Specialty Chemicals",
+      "style": "growth",
+      "pe_ratio": 141.36,
+      "market_cap": 5094861824,
+      "market_cap_category": "mid"
     },
     "RRX": {
       "company": "Regal Rexnord",
@@ -49840,7 +51328,13 @@
           "note": "A basic American industrial company Cramer says is worth far more than its current price.",
           "closing_price": 179.96
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "style": "growth",
+      "pe_ratio": 47.51,
+      "market_cap": 10978219008,
+      "market_cap_category": "large"
     },
     "LNW": {
       "company": "Light & Wonder",
@@ -49864,7 +51358,13 @@
           "note": "Cramer liked the CEO's case for the data-recovery stock despite its big run.",
           "closing_price": 166.16
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "style": "growth",
+      "pe_ratio": 88.3,
+      "market_cap": 7297579008,
+      "market_cap_category": "mid"
     },
     "BFAM": {
       "company": "Bright Horizons",
@@ -49876,7 +51376,13 @@
           "note": "Cheap valuation likely reflects coming earnings weakness; Cramer says don't mess with it.",
           "closing_price": 52.79
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Personal Services",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 2343348224,
+      "market_cap_category": "mid"
     },
     "BRK-B": {
       "company": "Berkshire Hathaway",
@@ -49895,7 +51401,13 @@
           "note": "Of the five holdings discussed, Cramer's favorite is still Berkshire itself, citing new CEO Greg Abel and a $377.4B cash hoard.",
           "closing_price": 575.96
         }
-      ]
+      ],
+      "sector": "Financial Services",
+      "industry": "Insurance - Diversified",
+      "style": "blend",
+      "pe_ratio": 16.21,
+      "market_cap": 1230542864384,
+      "market_cap_category": "mega"
     },
     "TH": {
       "company": "Target Hospitality",
@@ -49907,7 +51419,13 @@
           "note": "Company isn't profitable despite a favorable data-center demand backdrop; Cramer takes a pass.",
           "closing_price": 12.14
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Specialty Business Services",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 1253521152,
+      "market_cap_category": "small"
     },
     "BATRA": {
       "company": "Atlanta Braves Holdings",
@@ -49919,7 +51437,13 @@
           "note": "Not Cramer's preferred type of growth stock, but he concedes it's performed fine and should continue to do okay.",
           "closing_price": 56.33
         }
-      ]
+      ],
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 3685796352,
+      "market_cap_category": "mid"
     },
     "CDRE": {
       "company": "Cadre Holdings",
@@ -49931,7 +51455,13 @@
           "note": "So cheap he can't go against it; likes the defense/mission-critical positioning despite recent selling.",
           "closing_price": 30.56
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "style": "growth",
+      "pe_ratio": 35.01,
+      "market_cap": 1412525184,
+      "market_cap_category": "small"
     },
     "NEO": {
       "company": "NeoGenomics",
@@ -49943,7 +51473,13 @@
           "note": "A $2 stock the caller is underwater on; Cramer says it's fine to hold only if you can stomach losing it all since it can't go below zero.",
           "closing_price": 15.09
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 2293428224,
+      "market_cap_category": "mid"
     },
     "ALNY": {
       "company": "Alnylam Pharmaceuticals",
@@ -49955,7 +51491,13 @@
           "note": "Cheap at ~7.6x earnings with strong trial data, but Cramer admits he doesn't fully get the story and prefers peers.",
           "closing_price": 147.82
         }
-      ]
+      ],
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "style": "value",
+      "pe_ratio": 8.99,
+      "market_cap": 23848925184,
+      "market_cap_category": "large"
     },
     "VERO": {
       "company": "Veradermics",
@@ -49991,7 +51533,13 @@
           "note": "Vegas rebounded in October and MGM China posted record revenue, funding a roughly $200M special dividend to the parent.",
           "closing_price": 34.74
         }
-      ]
+      ],
+      "sector": "Consumer Cyclical",
+      "industry": "Resorts & Casinos",
+      "style": "blend",
+      "pe_ratio": 12.6,
+      "market_cap": 8286095360,
+      "market_cap_category": "mid"
     },
     "FIS": {
       "company": "Fidelity National Information Services",
@@ -50003,7 +51551,13 @@
           "note": "Cut full-year guidance and lost its CFO on the same morning, sending shares down nearly 24% in one session.",
           "closing_price": 27.6
         }
-      ]
+      ],
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "style": "value",
+      "pe_ratio": 3.91,
+      "market_cap": 13488619520,
+      "market_cap_category": "large"
     },
     "GFL": {
       "company": "GFL Environmental",
@@ -50015,11 +51569,17 @@
           "note": "Rejected a $52/share take-private bid as inadequate versus its $55-60 ask and now trades in the low 40s; Cramer likes it, comparing it to Waste Management.",
           "closing_price": 42.57
         }
-      ]
+      ],
+      "sector": "Industrials",
+      "industry": "Waste Management",
+      "style": "",
+      "pe_ratio": null,
+      "market_cap": 19033862144,
+      "market_cap_category": "large"
     },
     "ANT": {
       "company": "Anthropic",
-      "sector": "",
+      "sector": "Technology",
       "style": "",
       "mentions": [
         {
@@ -50379,7 +51939,11 @@
           "note": "Bob Lang's favorite chart; holding above $112 resistance targets $130, with heavy call buying ahead of first earnings as a public company.",
           "closing_price": 121.04
         }
-      ]
+      ],
+      "industry": "Software - Application",
+      "pe_ratio": null,
+      "market_cap": 1640822210560,
+      "market_cap_category": "mega"
     }
   }
 }
