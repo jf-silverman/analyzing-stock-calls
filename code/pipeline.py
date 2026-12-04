@@ -156,7 +156,7 @@ BROTHER_TICKERS = _HOLDINGS_CFG["brother_tickers"]
 # Companies that are private or recently IPO'd; skip Yahoo Finance price lookup
 # ipo_date = None means still private; otherwise price data exists from that date onward
 PRIVATE_COMPANIES: dict[str, dict] = {
-    "ANTH": {"name": "Anthropic", "ipo_date": None},
+    "ANT":  {"name": "Anthropic", "ipo_date": "2026-11-19"},
     "OPAI": {"name": "OpenAI",    "ipo_date": None},
     "SPCX": {"name": "SpaceX",   "ipo_date": "2026-06-12"},
     # Public in Korea long before this, but no US listing until the Nasdaq ADR
@@ -177,7 +177,7 @@ def _is_private(ticker: str, date_str: str) -> bool:
 
 
 def _ticker_display(ticker: str, date_str: str) -> str:
-    """Wrap tickers with no public market yet in +...+, e.g. +ANTH+."""
+    """Wrap tickers with no public market yet in +...+, e.g. +OPAI+."""
     return f"+{ticker}+" if _is_private(ticker, date_str) else ticker
 
 USER_HOLDINGS = _HOLDINGS_CFG["user_holdings"]

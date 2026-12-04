@@ -194,7 +194,7 @@ Always use these exact ticker symbols regardless of what Cramer says:
 | Company | Ticker | Notes |
 |---------|--------|-------|
 | SpaceX | SPCX | IPO'd 2026-06-12; no closing price available for mentions before that date |
-| Anthropic | ANTH | Pre-IPO / private; no price data |
+| Anthropic | ANT | IPO'd 2026-11-19 (Nasdaq); no US price for mentions before that date |
 | OpenAI | OPAI | Pre-IPO / private; no price data |
 | SK Hynix | SKHY | Korea-listed for years, but the US Nasdaq ADR began 2026-07-10; mentions before that have no US price. Never `SK`, `SKHX` or `HYNX` — `SK` is a different company. |
 
