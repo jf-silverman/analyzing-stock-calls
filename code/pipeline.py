@@ -150,10 +150,10 @@ def _ticker_display(ticker: str, date_str: str) -> str:
 USER_HOLDINGS = {
     "ARM", "AEVA", "INTC", "CRWV", "BE", "AUR", "ABSI", "PWR", "RVMD", "LRCX",
     "GNRC", "LIN", "NEE", "ABNB", "MP", "NUE", "GOOGL", "QUBT", "COST", "NET",
-    "MRNA", "ARKK", "CRSP", "NVDA", "MRVL", "MU", "AMZN", "CRWD", "TWLO", "QS",
+    "MRNA", "ARKK", "CRSP", "MRVL", "MU", "AMZN", "CRWD", "TWLO", "QS",
     "AAPL", "QBTS", "SHOP", "BEAM", "LLY", "SNOW", "RDDT", "LITE", "FPS", "VRT",
     "FSLR", "GILT", "RVI", "ONDS", "HAWK", "IRDM", "AXP", "CAH", "HON", "OSCR",
-    "RKLB", "SKHY",
+    "RKLB", "SKHY", "AMD", "ANT",
 }
 
 SENTIMENT_COLORS = {
