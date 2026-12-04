@@ -2067,12 +2067,14 @@ function renderAnalytics(d) {
               when he downgrades and it drops to <strong>${fmtPct(bt.exit.mean)}</strong>. He wasn't wrong
               about what to own; he was wrong about how far it would go.` : ''}</li>
           </ul>
-          <div class="bop-caveat" style="margin-top:10px"><strong>Big caveat:</strong> this is a single
-            six-month stretch (Jan–Jul 2026) of an unusually strong, AI-driven bull market. In that regime
+          <div class="bop-caveat" style="margin-top:10px"><strong>Big caveat:</strong> most of this data
+            comes from the Jan–Oct 2026 AI-driven bull market — an unusually strong one. In that regime
             "the stock he was cautious on kept climbing" is nearly a tautology for the <em>leading</em>
-            sector — the AI complex was <em>the</em> melt-up. Every cautious call that looks foolish here
-            would look prescient in a drawdown, and one hot sector in one bull market is a sample of one.
-            Read this as a verdict on this regime, not on his process.</div>
+            sector — the AI complex was <em>the</em> melt-up. That regime has since turned: the AI trade
+            peaked in early October 2026 (semiconductors rolled over earlier, in late June) and reversed
+            into a sharp AI-led correction/bear market through late 2026, so the cautious calls that look
+            foolish here could read very differently against the drawdown that followed. One hot sector in
+            one bull market is a sample of one — read this as a verdict on that regime, not on his process.</div>
         </div>
 
         <div style="font-size:12px;font-weight:600;color:#57606a;text-transform:uppercase;letter-spacing:.5px;margin:14px 0 8px">
@@ -2367,7 +2369,9 @@ function renderAnalytics(d) {
               <span class="bop-caveat"><strong>Caveat that cuts either way:</strong> everything on this panel sits
               inside one six-month AI-led melt-up (Jan–Jul 2026) — the S&amp;P 500 rose 9.9%, the average pullback
               call returned +21% over 60 days, and dips were rare. "Momentum keeps running and never gives you a
-              dip" describes the <em>regime</em> as much as any individual stock.</span></li>
+              dip" describes the <em>regime</em> as much as any individual stock. That melt-up has since ended: the
+              AI complex peaked in early October 2026 and fell into a bear market, so "the dip never comes" no
+              longer describes the tape — exactly the regime flip this model couldn't have predicted.</span></li>
           </ul>
         </div>
         ${bopCardsHtml}
@@ -2501,7 +2505,7 @@ function renderAnalytics(d) {
           <p style="margin:0 0 6px">A high win rate can still lose money if the losers are bigger than the winners. This panel connects the two. Each call is treated as a trade in the direction Cramer called it — a <strong>win</strong> is the stock moving his way (up for buy calls, down for caution/sell calls) over the next 30 or 90 days.</p>
           <p style="margin:0 0 6px"><strong>Avg Win / Avg Loss</strong> — the mean size of the winning and losing trades (means, not medians, because breakeven is an expectancy calculation). <strong>Breakeven WR</strong> is the win rate you'd need just to break even given that payoff ratio: |avg&nbsp;loss| ÷ (avg&nbsp;win + |avg&nbsp;loss|). <strong>Actual WR</strong> is his real direction-adjusted win rate.</p>
           <p style="margin:0 0 6px"><strong>Edge</strong> = Actual WR − Breakeven WR, in percentage points. Positive (green) means mechanically following that call type made money over the window; negative (red) means it didn't, even when the raw win rate looked fine.</p>
-          <p style="margin:0 0 6px"><em>Everything here sits inside one ~6-month AI-driven bull market (Jan–Jul 2026)</em>, which flatters buy calls and penalizes caution. Buckets under 30 trades are tagged.</p>
+          <p style="margin:0 0 6px"><em>Most of this data was generated during the Jan–Oct 2026 AI-driven bull market</em>, which flatters buy calls and penalizes caution. That regime peaked in early October 2026 and reversed into a sharp AI-led correction/bear market, so the most recent calls sit in a very different tape. Buckets under 30 trades are tagged.</p>
           <p style="margin:0"><strong>Buy on Pullback is excluded</strong>, as in the Calibration Curve: "mechanically following" it means waiting for a dip to buy, so a breakeven built from the call-day close would describe a buy-now strategy it never was. Its dedicated <em>Buy on Pullback</em> panel measures the dip entry properly.</p>
         </div>
       </div>
