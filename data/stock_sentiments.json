@@ -33804,6 +33804,13 @@
           "segment": "opening_commentary",
           "note": "~6% yield on Canadian oil pipeline exposure; risk is mainly political given tensions with Canada.",
           "closing_price": 46.97
+        },
+        {
+          "date": "2026-12-04",
+          "sentiment": "buy",
+          "segment": "caller_qa",
+          "note": "Recommended as a dividend-growth alternative to short-term Treasuries for long-term income and capital appreciation.",
+          "closing_price": 48.47
         }
       ],
       "sector": "Energy",
@@ -34034,6 +34041,13 @@
           "segment": "interview",
           "note": "Pipeline operator positioned for LNG growth to 30 BCF by 2030 (+12 BCF/day); Bakken has 5,000 wells to drill; expected crude exports 14\u201315M barrels/day (vs. prior 3.5M); strong capital allocation (dividends, debt paydown, buybacks); 4.85% yield.",
           "closing_price": 88.3
+        },
+        {
+          "date": "2026-12-04",
+          "sentiment": "buy",
+          "segment": "caller_qa",
+          "note": "Cited alongside Enbridge as a growth-plus-dividend stock preferable to locking money into short-term Treasury yields.",
+          "closing_price": 90.63
         }
       ],
       "sector": "Energy",
