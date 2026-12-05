@@ -1119,6 +1119,13 @@
           "segment": "opening_commentary",
           "note": "Despite the CEO facing Washington scrutiny, Cramer says Nvidia still makes the best AI products ever made and remains cheap relative to growth.",
           "closing_price": 156.67
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "One of six Magnificent Seven names Cramer's trust already owned before the term 'Magnificent Seven' was even coined.",
+          "closing_price": 138.81
         }
       ],
       "sector": "Technology",
@@ -6774,6 +6781,13 @@
           "segment": "opening_commentary",
           "note": "Berkshire's largest holding; Cramer still says own it, don't trade it, citing new CEO John Ternus and strong privacy/customer satisfaction.",
           "closing_price": 350.95
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "strong_buy",
+          "segment": "in_depth_analysis",
+          "note": "Added to FANG to make 'FAANG'; $1,000 invested grew to $17,994 by 2024, reinforcing the obvious-growth-leader thesis.",
+          "closing_price": 345.87
         }
       ],
       "sector": "Technology",
@@ -7390,6 +7404,13 @@
           "segment": "opening_commentary",
           "note": "Historically cheap despite AI/Gemini doubts versus Claude and ChatGPT; the Investing Club has been buying.",
           "closing_price": 291.63
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "strong_buy",
+          "segment": "in_depth_analysis",
+          "note": "Original 2013 FANG pick (the 'G'); later became part of the Magnificent Seven under the Alphabet name.",
+          "closing_price": 285.39
         }
       ],
       "sector": "Communication Services",
@@ -8012,6 +8033,13 @@
           "segment": "caller_qa",
           "note": "No longer expensive at 17x earnings, but rising competition from Amazon and others leaves less time for Netflix to regain its former growth pace.",
           "closing_price": 61.02
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "strong_buy",
+          "segment": "in_depth_analysis",
+          "note": "Original 2013 FANG pick highlighted as an obvious, in-your-face growth leader that compounded for years.",
+          "closing_price": 57.98
         }
       ],
       "sector": "Communication Services",
@@ -8881,6 +8909,13 @@
           "segment": "caller_qa",
           "note": "Caller bought ahead of earnings and got burned; Cramer likes Meta long-term but would wait for a cheaper entry given how large the stock is.",
           "closing_price": 628.77
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "strong_buy",
+          "segment": "in_depth_analysis",
+          "note": "Original 2013 FANG pick; $1,000 split across the four FANG names grew to $82,655 by 2024 versus ~$19,400 for an equal S&P 500 investment, Cramer's proof that obvious growth leaders beat indexing.",
+          "closing_price": 625.7
         }
       ],
       "sector": "Communication Services",
@@ -9753,6 +9788,13 @@
           "segment": "in_depth_analysis",
           "note": "Caller asked about re-buying near $238; Cramer says buy half now and hope for a pullback to ~$258 for the rest, citing Andy Jassy's dazzling AI/entertainment presentation.",
           "closing_price": 262.47
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "strong_buy",
+          "segment": "in_depth_analysis",
+          "note": "Original 2013 FANG pick; cited as a company that borrowed heavily early on but justified it with a massive growth opportunity ahead.",
+          "closing_price": 254.52
         }
       ],
       "sector": "Consumer Cyclical",
@@ -10268,6 +10310,13 @@
           "segment": "interview",
           "note": "Azure's $100B+ run rate and 48% growth confirm the AI buildout thesis; Cramer calls Microsoft his charitable trust's largest position.",
           "closing_price": 508.29
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "One of six Magnificent Seven names Cramer's trust already owned before the term 'Magnificent Seven' was even coined.",
+          "closing_price": 450.0
         }
       ],
       "sector": "Technology",
@@ -20763,6 +20812,13 @@
           "segment": "in_depth_analysis",
           "note": "A potential all-stock merger with SpaceX would be complicated and could undercut SpaceX's valuation case since Tesla trades at ~125x 2028 earnings versus SpaceX's ~16x.",
           "closing_price": 358.22
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "The one Magnificent Seven stock Cramer's trust didn't already own when the term was coined; cited alongside Amazon as a heavy early borrower justified by a huge growth opportunity.",
+          "closing_price": 410.65
         }
       ],
       "sector": "Consumer Cyclical",
@@ -21933,6 +21989,13 @@
           "segment": "lightning_round",
           "note": "Named alongside Vertex and Amgen as one of the three major biotechs Cramer favors.",
           "closing_price": 942.24
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "strong_buy",
+          "segment": "in_depth_analysis",
+          "note": "Cramer's favorite 'scale' example \u2014 championed the stock under $5 in a 2005 interview with CEO Len Schleifer, before its macular-degeneration drug grew to nearly $10 billion in peak annual sales.",
+          "closing_price": 1018.84
         }
       ],
       "sector": "Healthcare",
@@ -27509,6 +27572,24 @@
           "segment": "interview",
           "note": "Discussion centered on NYSE's new 23-hour, 5-day electronic trading launch and investor protections, with no explicit buy/sell call on the stock itself.",
           "closing_price": null
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "strong_buy",
+          "segment": "in_depth_analysis",
+          "note": "Cramer's early winning trade, bought after learning the fastener maker was hiring; later acquired by Precision Castparts and then Berkshire Hathaway \u2014 he says in retrospect he should have held it."
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "sell_avoid",
+          "segment": "in_depth_analysis",
+          "note": "Cramer's first-ever stock buy, an orange-grove company picked solely off a magazine tip with no real edge; wiped out almost immediately by a Florida flash frost."
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "sell_avoid",
+          "segment": "in_depth_analysis",
+          "note": "A women's apparel stock Cramer bought on a 'revenge trade' with zero knowledge of the business; went to bankruptcy shortly after."
         }
       ],
       "sector": "",
@@ -46172,6 +46253,13 @@
           "segment": "lightning_round",
           "note": "The attractive $3 share price doesn't offset a heavy debt load; this stock should be sold.",
           "closing_price": 3.08
+        },
+        {
+          "date": "2026-12-05",
+          "sentiment": "sell_avoid",
+          "segment": "in_depth_analysis",
+          "note": "Cited as a cautionary example: meme-stock 'turnaround' with a heinous balance sheet that had to borrow just to stay afloat, giving it a limited shelf life versus rate hikes.",
+          "closing_price": 3.29
         }
       ],
       "sector": "Communication Services",
