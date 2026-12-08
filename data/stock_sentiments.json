@@ -6866,6 +6866,13 @@
           "segment": "in_depth_analysis",
           "note": "Up 127% since end-2023 but trading like speculative asset not hedge; failed protection in March inflation crisis (\u221214% while S&P \u22128%); take profits; seasonal/cycle analysis warns of 2-3 month pullback.",
           "closing_price": 429.89
+        },
+        {
+          "date": "2026-12-08",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "Cited as a rare ETF exception Cramer likes as a simple way to get exposure to gold, unlike most trading-oriented ETFs.",
+          "closing_price": 346.38
         }
       ],
       "sector": "",
@@ -14623,6 +14630,13 @@
           "segment": "caller_qa",
           "note": "Advised buying a quarter position now and pyramiding into further weakness rather than committing all capital at once.",
           "closing_price": 1409.38
+        },
+        {
+          "date": "2026-12-08",
+          "sentiment": "buy",
+          "segment": "closing_commentary",
+          "note": "Used as an example of a high-growth pharma name where Cramer is comfortable paying a higher P/E than slower-growing peers like Bristol Myers.",
+          "closing_price": 1428.54
         }
       ],
       "sector": "Healthcare",
