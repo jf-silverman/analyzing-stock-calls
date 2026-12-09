@@ -1126,6 +1126,13 @@
           "segment": "in_depth_analysis",
           "note": "One of six Magnificent Seven names Cramer's trust already owned before the term 'Magnificent Seven' was even coined.",
           "closing_price": 138.81
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "caution_concern",
+          "segment": "closing_commentary",
+          "note": "Stock keeps falling amid unresolved questions over chips allegedly diverted to China and CEO Jensen Huang's scandal; Cramer says only a full apology can restore credibility.",
+          "closing_price": 129.86
         }
       ],
       "sector": "Technology",
@@ -6161,6 +6168,13 @@
           "segment": "opening_commentary",
           "note": "Shares rose after CFO Hillary Maxon's bullish data-center build-out commentary, reinforcing confidence in the AI infrastructure trade.",
           "closing_price": 128.38
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Stock has been annihilated on investor worry about returns from aggressive data-center buildout spending.",
+          "closing_price": 97.18
         }
       ],
       "sector": "Technology",
@@ -14637,6 +14651,13 @@
           "segment": "closing_commentary",
           "note": "Used as an example of a high-growth pharma name where Cramer is comfortable paying a higher P/E than slower-growing peers like Bristol Myers.",
           "closing_price": 1428.54
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "buy",
+          "segment": "opening_commentary",
+          "note": "Cramer prefers Lilly over Novo Nordisk in the GLP-1 space.",
+          "closing_price": 1424.1
         }
       ],
       "sector": "Healthcare",
@@ -15233,6 +15254,14 @@
           "segment": "in_depth_analysis",
           "note": "Fell on its own Lumentum acquisition announcement and kept sliding, amplifying losses for Lumentum holders being paid in Marvell stock.",
           "closing_price": 144.93
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "strong_buy",
+          "segment": "interview",
+          "note": "Repeatedly raised AI revenue guidance and a merger with Lumentum create the cheapest proprietary chip multiple in the data-center space; Cramer says take management's track record as gospel.",
+          "price_level": 146,
+          "closing_price": 146.79
         }
       ],
       "sector": "Technology",
@@ -15398,6 +15427,14 @@
           "segment": "closing_commentary",
           "note": "Rounds out the consumer-staples rally on lower raw-material and transport costs.",
           "closing_price": 110.76
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "buy",
+          "segment": "opening_commentary",
+          "note": "Yield is unnaturally high (~4.7%) because the stock price is unnaturally low; Cramer says it's worth adding even if it breaks cost basis.",
+          "price_level": 4.73,
+          "closing_price": 108.21
         }
       ],
       "sector": "Consumer Defensive",
@@ -21122,6 +21159,13 @@
           "segment": "opening_commentary",
           "note": "Down just 0.35% YTD since ~25% of buyers pay cash, insulating the 'rich man's homebuilder' from rate sensitivity.",
           "closing_price": 134.75
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Fourth-quarter net signed contracts fell 15-16% as higher mortgage rates and economic uncertainty are pricing out even wealthy luxury-home buyers.",
+          "closing_price": 136.71
         }
       ],
       "sector": "Consumer Cyclical",
@@ -25292,6 +25336,13 @@
           "segment": "caller_qa",
           "note": "Cramer's preferred fintech name heading into its upcoming earnings report.",
           "closing_price": 63.02
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "buy",
+          "segment": "interview",
+          "note": "Holiday BNPL volume growth accelerated past guidance with low delinquencies, and only a fraction of its ~30 million users carry its card, leaving organic growth room.",
+          "closing_price": 63.46
         }
       ],
       "sector": "Financial Services",
@@ -26962,6 +27013,13 @@
           "segment": "caller_qa",
           "note": "Reported a bad quarter, with shares sliding to $36.",
           "closing_price": 43.99
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "caution_concern",
+          "segment": "lightning_round",
+          "note": "Down 40% on the year but still trades at 40x earnings; Cramer avoids high-multiple stocks as rates rise.",
+          "closing_price": 36.82
         }
       ],
       "sector": "Consumer Cyclical",
@@ -27604,6 +27662,13 @@
           "sentiment": "sell_avoid",
           "segment": "in_depth_analysis",
           "note": "A women's apparel stock Cramer bought on a 'revenge trade' with zero knowledge of the business; went to bankruptcy shortly after."
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "wait_hold_neutral",
+          "segment": "lightning_round",
+          "note": "Cramer gives a noncommittal, joking non-answer on the $3 stock, signaling little conviction either way.",
+          "price_level": 3
         }
       ],
       "sector": "",
@@ -28865,6 +28930,13 @@
           "segment": "lightning_round",
           "note": "New CEO trying hard, but Cramer sees Lilly as the stronger multi-year GLP-1 bet.",
           "closing_price": 37.4
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "sell_avoid",
+          "segment": "opening_commentary",
+          "note": "Down ~20% YTD versus Lilly's +33%; Cramer doesn't think Novo turns around anytime soon despite management's efforts.",
+          "closing_price": 40.74
         }
       ],
       "sector": "Healthcare",
@@ -31223,6 +31295,13 @@
           "segment": "lightning_round",
           "note": "16-year bullish call reaffirmed on the salvage-vehicle processing business.",
           "closing_price": 32.35
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "buy",
+          "segment": "lightning_round",
+          "note": "A long-time winner that's down on its luck; Cramer calls the current price a good entry point.",
+          "closing_price": 29.68
         }
       ],
       "sector": "Industrials",
@@ -32444,6 +32523,13 @@
           "segment": "in_depth_analysis",
           "note": "Down 34% as its all-stock sale to Marvell got diluted by Marvell's own selloff, erasing the deal's intended downside protection.",
           "closing_price": 550.74
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "mild_buy",
+          "segment": "interview",
+          "note": "Pending merger with Marvell is projected to generate $11B in revenue synergies and over $5/share of incremental earnings by 2030.",
+          "closing_price": 557.22
         }
       ],
       "sector": "Technology",
@@ -36922,6 +37008,13 @@
           "segment": "lightning_round",
           "note": "Regional bank outperforming despite skeptical analyst commentary; stock rallying suggests market recognizing value and resilience.",
           "closing_price": 23.11
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "strong_buy",
+          "segment": "interview",
+          "note": "Raised its 2027 return-on-tangible-equity target to 17-19%, is rate-neutral heading into more Fed hikes, and shows resilient consumer spending; a long-time Cramer favorite.",
+          "closing_price": 19.27
         }
       ],
       "sector": "Financial Services",
@@ -40178,6 +40271,14 @@
           "segment": "lightning_round",
           "note": "Down-and-out energy name around $5; Cramer calls it a decent speculation given its backlog, but says to size it small.",
           "closing_price": 5.64
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "mild_buy",
+          "segment": "lightning_round",
+          "note": "Power-generation equipment maker trading around $4; Cramer calls it a decent speculative position.",
+          "price_level": 4,
+          "closing_price": 4.03
         }
       ],
       "sector": "Industrials",
@@ -46820,6 +46921,13 @@
           "segment": "lightning_round",
           "note": "Cramer likes Moody's as much as Hubbell; both are quality American companies worthy of holding through market cycles.",
           "closing_price": 483.98
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "wait_hold_neutral",
+          "segment": "lightning_round",
+          "note": "Flat for two years, but Cramer won't recommend selling a stock Warren Buffett held.",
+          "closing_price": 503.53
         }
       ],
       "sector": "Financial Services",
@@ -47191,6 +47299,13 @@
           "segment": "lightning_round",
           "note": "Cloud-driven marketing platform; too many similar cloud platforms in market to distinguish Zeta; can't provide considered opinion; wait for clearer differentiation.",
           "closing_price": 29.62
+        },
+        {
+          "date": "2026-12-09",
+          "sentiment": "wait_hold_neutral",
+          "segment": "lightning_round",
+          "note": "Cramer doesn't know the name well enough to judge valuation and says he'll research it further.",
+          "closing_price": 35.13
         }
       ],
       "sector": "Technology",
@@ -52046,6 +52161,18 @@
       "pe_ratio": null,
       "market_cap": 1640822210560,
       "market_cap_category": "mega"
+    },
+    "DGX": {
+      "company": "Quest Diagnostics",
+      "mentions": [
+        {
+          "date": "2026-12-09",
+          "sentiment": "buy",
+          "segment": "lightning_round",
+          "note": "One of the best performers since the show began; inexpensive and remains a good stock in this environment.",
+          "closing_price": 271.62
+        }
+      ]
     }
   }
 }
