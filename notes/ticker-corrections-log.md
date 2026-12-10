@@ -6,10 +6,13 @@ GENERATED — rebuilt from the `ticker_reviews` table on every pipeline run. Do 
 - **Held (no match)** — not a real ticker and no confident match found; stored as `????` for review.
 - **Flagged (wrong company)** — the symbol is a *different* real company; held as `????` (never auto-remapped, since the company name could be the wrong half).
 
-_98 correction(s) recorded._
+_101 correction(s) recorded._
 
 | Episode | Model said | Company | Action | Result | Reported? |
 |---------|-----------|---------|--------|--------|-----------|
+| 2026-12-10 | `BRK.B` | Berkshire Hathaway | Remapped | → `BRK-B` | yes |
+| 2026-12-10 | `ERIE` | Erie Insurance | Flagged (wrong company) | is Erie Indemnity Company | yes |
+| 2026-12-10 | `PHM` | Pulte | Flagged (wrong company) | is PulteGroup, Inc. | yes |
 | 2026-12-09 | `WE` | WeWork | Held (no match) | held `????` | yes |
 | 2026-12-03 | `BRK.B` | Berkshire Hathaway | Remapped | → `BRK-B` | yes |
 | 2026-12-02 | `ICE` | NYSE Group | Flagged (wrong company) | is Intercontinental Exchange, Inc. | yes |
