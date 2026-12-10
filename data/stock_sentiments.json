@@ -4830,6 +4830,13 @@
           "segment": "caller_qa",
           "note": "Amazing company built by the late David Simon; a solid REIT diversifier.",
           "closing_price": 199.42
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "buy",
+          "segment": "interview",
+          "note": "Mall traffic accelerating into the holidays, Gen Z driving foot traffic, FFO beat and raised guidance with another dividend hike; stock already up 25%+ this year.",
+          "closing_price": 231.85
         }
       ],
       "sector": "Real Estate",
@@ -11748,6 +11755,13 @@
           "segment": "opening_commentary",
           "note": "Homebuilder stock down ~20% YTD as mortgage rates near 7.3% freeze buyer demand.",
           "closing_price": 81.59
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "mild_buy",
+          "segment": "opening_commentary",
+          "note": "Homebuilders rallied 4.4% on hopes today's hike paves the way for future cuts that unfreeze the housing market.",
+          "closing_price": 79.22
         }
       ],
       "sector": "Consumer Cyclical",
@@ -20490,6 +20504,13 @@
           "segment": "opening_commentary",
           "note": "If numbers are good and guidance raised, shouldn't be kept down; consumer showing strength in retail despite housing weakness.",
           "closing_price": 152.48
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "buy",
+          "segment": "lightning_round",
+          "note": "Cramer's preferred growth name over Expand Energy.",
+          "closing_price": 171.77
         }
       ],
       "sector": "Consumer Defensive",
@@ -21166,6 +21187,13 @@
           "segment": "opening_commentary",
           "note": "Fourth-quarter net signed contracts fell 15-16% as higher mortgage rates and economic uncertainty are pricing out even wealthy luxury-home buyers.",
           "closing_price": 136.71
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "mild_buy",
+          "segment": "opening_commentary",
+          "note": "Part of the homebuilder rally betting on eventual rate relief once inflation is tamed.",
+          "closing_price": 142.69
         }
       ],
       "sector": "Consumer Cyclical",
@@ -21209,6 +21237,13 @@
           "segment": "lightning_round",
           "note": "Caller Joe up 100%+ already; Cramer likes execution and sees room for another 50% gain; electronics manufacturing leader has upside potential.",
           "closing_price": 143.24
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "buy",
+          "segment": "lightning_round",
+          "note": "Splitting into two companies in Q1; stock makes sense near the low end of its range given data-center exposure.",
+          "closing_price": 71.66
         }
       ],
       "sector": "Technology",
@@ -22268,6 +22303,13 @@
           "segment": "opening_commentary",
           "note": "Up a couple bucks but still 'a rabid dog' \u2014 not meaningfully benefiting from rotation into non-data-center names.",
           "closing_price": 171.02
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Down 30%; Cramer admits he mishandled risk control on this position and will do a full review at tomorrow's Investing Club meeting.",
+          "closing_price": 162.4
         }
       ],
       "sector": "Industrials",
@@ -23489,6 +23531,14 @@
           "segment": "opening_commentary",
           "note": "CEO Michael Intrador says compute demand is 10x oversubscribed through 2027-2028, debt risk has eased via customer-prepayment financing, and older Nvidia GPUs are being recontracted at 20-50% premiums as leases roll off; stock jumped 25% on the news.",
           "closing_price": 60.77
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "buy",
+          "segment": "lightning_round",
+          "note": "Financing is complete and CEO Michael Intrator is 'ready to roll'; Cramer sees the stock trading back toward 60.",
+          "price_target": 60,
+          "closing_price": 46.94
         }
       ],
       "sector": "Technology",
@@ -25079,6 +25129,13 @@
           "segment": "in_depth_analysis",
           "note": "Cramer's favorite semiconductor-capital-equipment name; believes the pullback has created a good entry point given its best-in-class IP position.",
           "closing_price": 233.78
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "mild_buy",
+          "segment": "lightning_round",
+          "note": "Fabulous company that's become a DRAM-driven trading vehicle; caller is catching it at the low end of its range.",
+          "closing_price": 191.72
         }
       ],
       "sector": "Technology",
@@ -27669,6 +27726,24 @@
           "segment": "lightning_round",
           "note": "Cramer gives a noncommittal, joking non-answer on the $3 stock, signaling little conviction either way.",
           "price_level": 3
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "mild_buy",
+          "segment": "opening_commentary",
+          "note": "Part of the homebuilder rally betting on eventual rate relief once inflation is tamed."
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "sell_avoid",
+          "segment": "lightning_round",
+          "note": "A.M. Best rating cut two years ago and CEO forced out early; Cramer has no interest in touching it."
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "sell_avoid",
+          "segment": "lightning_round",
+          "note": "Cramer says the stock keeps going up as a fintech favored over banks, but he personally doesn't want to own it."
         }
       ],
       "sector": "",
@@ -28267,6 +28342,15 @@
           "segment": "in_depth_analysis",
           "note": "Backup power supplier to hyperscale data centers; $700M in supply deals for 2027. Trim to $290, nibble at current, wait for 25-point pullback before loading.",
           "closing_price": 201.78
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Caller's $300 target is fair per Cramer, but the stock has become a trading vehicle and he advises trimming the position to play with house money.",
+          "price_target": 300,
+          "price_level": 200,
+          "closing_price": 221.83
         }
       ],
       "sector": "Industrials",
@@ -30125,6 +30209,13 @@
           "segment": "in_depth_analysis",
           "note": "Mixed quarter but forward momentum strong: net orders up 11% (beat), backlog up 17-19%, management upbeat on demand; stock up 6% on resilient order flow; contingent on rate cuts from new Fed Chief.",
           "closing_price": 161.18
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "mild_buy",
+          "segment": "opening_commentary",
+          "note": "Part of the homebuilder rally betting on eventual rate relief once inflation is tamed.",
+          "closing_price": 148.31
         }
       ],
       "sector": "Consumer Cyclical",
@@ -31870,6 +31961,15 @@
           "segment": "lightning_round",
           "note": "Alopecia treatment (long-acting oral minoxidil), IPO'd Feb; never-solved condition = double-or-nothing risk; could be worth 2x if product works, very risky.",
           "closing_price": 71.36
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "mild_buy",
+          "segment": "in_depth_analysis",
+          "note": "Clinical-stage oral extended-release minoxidil developer, up over 600% from its $17 IPO price with no revenue yet; all seven covering analysts rate it a buy with a $188 average target, and Cramer blesses it as a speculative position.",
+          "price_target": 188,
+          "price_level": 129,
+          "closing_price": 129.7
         }
       ],
       "sector": "Healthcare",
@@ -32706,6 +32806,13 @@
           "segment": "in_depth_analysis",
           "note": "Likes the core Coach accessible-luxury story despite a 20%+ drop since last quarter's in-line guidance; hopes Thursday's report starts a comeback.",
           "closing_price": 120.76
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "buy",
+          "segment": "interview",
+          "note": "Coach keeps comping on top of high comps via its 'first luxury bag' strategy; Kate Spade turning under new creative director; last quarter's post-earnings drop was the wrong reaction to a strong beat-and-raise.",
+          "closing_price": 126.37
         }
       ],
       "sector": "Consumer Cyclical",
@@ -33842,6 +33949,13 @@
           "segment": "interview",
           "note": "Pipeline operator positioned for LNG growth to 30 BCF by 2030 (+12 BCF/day); Bakken has 5,000 wells to drill; expected crude exports 14\u201315M barrels/day (vs. prior 3.5M); strong capital allocation (dividends, debt paydown, buybacks); 4.85% yield.",
           "closing_price": 88.3
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "buy",
+          "segment": "lightning_round",
+          "note": "Cramer's preferred yield name over Expand Energy.",
+          "closing_price": 93.21
         }
       ],
       "sector": "Energy",
@@ -34821,6 +34935,13 @@
           "segment": "lightning_round",
           "note": "Natural gas processor; okay but secondary to Cheniere; natural gas and LNG industry is hot.",
           "closing_price": 111.05
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "sell_avoid",
+          "segment": "lightning_round",
+          "note": "Cramer passes, preferring Target for growth and ONEOK for yield instead.",
+          "closing_price": 84.79
         }
       ],
       "sector": "Energy",
@@ -41610,6 +41731,12 @@
           "segment": "closing_commentary",
           "note": "Referenced as a potential future mega-IPO alongside Anthropic and SpaceX, underscoring unequal access to early-stage wealth creation.",
           "closing_price": null
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Along with Anthropic, its advanced models may be able to crack P-256 encryption, prompting NSA guidance to move to post-quantum cryptography."
         }
       ],
       "sector": "",
@@ -45391,6 +45518,13 @@
           "segment": "lightning_round",
           "note": "Pure speculative eVTOL play; not a bad buy at the current $4 level even though Cramer doesn't personally believe in it.",
           "closing_price": 4.2
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "sell_avoid",
+          "segment": "lightning_round",
+          "note": "'A $3 stock which you can expect to lose $3 in' \u2014 flatly dismissed.",
+          "closing_price": 3.21
         }
       ],
       "sector": "Industrials",
@@ -51617,6 +51751,13 @@
           "segment": "opening_commentary",
           "note": "Of the five holdings discussed, Cramer's favorite is still Berkshire itself, citing new CEO Greg Abel and a $377.4B cash hoard.",
           "closing_price": 575.96
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "buy",
+          "segment": "lightning_round",
+          "note": "Cramer's preferred cheap way to own insurance exposure instead of Erie.",
+          "closing_price": 571.49
         }
       ],
       "sector": "Financial Services",
@@ -52155,6 +52296,13 @@
           "segment": "in_depth_analysis",
           "note": "Bob Lang's favorite chart; holding above $112 resistance targets $130, with heavy call buying ahead of first earnings as a public company.",
           "closing_price": 121.04
+        },
+        {
+          "date": "2026-12-10",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Updated its safeguards after advanced Claude models showed capability to break widely-used P-256 cryptography, a systemic security risk Cramer wants explained plainly.",
+          "closing_price": 118.47
         }
       ],
       "industry": "Software - Application",
