@@ -1603,6 +1603,13 @@
           "segment": "caller_qa",
           "note": "Hold through the pullback from near $1,000; the quarter was better than poorly-communicated headlines suggested, with ~150 more points of upside expected.",
           "closing_price": 584.57
+        },
+        {
+          "date": "2026-12-11",
+          "sentiment": "wait_hold_neutral",
+          "segment": "in_depth_analysis",
+          "note": "Historical anecdote about buying 50,000 shares all at once early in his career as a position-sizing lesson, not a current stock call.",
+          "closing_price": 530.0
         }
       ],
       "sector": "Industrials",
@@ -9823,6 +9830,13 @@
           "segment": "in_depth_analysis",
           "note": "Original 2013 FANG pick; cited as a company that borrowed heavily early on but justified it with a massive growth opportunity ahead.",
           "closing_price": 254.52
+        },
+        {
+          "date": "2026-12-11",
+          "sentiment": "buy",
+          "segment": "opening_commentary",
+          "note": "Historical anecdote illustrating the 'pig' rule: Cramer sold too early on discipline, missed another 50% gain, but got back in later when the stock was bashed politically.",
+          "closing_price": 252.39
         }
       ],
       "sector": "Consumer Cyclical",
@@ -25386,6 +25400,13 @@
           "segment": "interview",
           "note": "Holiday BNPL volume growth accelerated past guidance with low delinquencies, and only a fraction of its ~30 million users carry its card, leaving organic growth room.",
           "closing_price": 63.46
+        },
+        {
+          "date": "2026-12-11",
+          "sentiment": "mild_buy",
+          "segment": "in_depth_analysis",
+          "note": "Called 'one of the better' buy-now-pay-later names, surviving the Fed-driven sector wipeout better than peers like Upstart.",
+          "closing_price": 66.17
         }
       ],
       "sector": "Financial Services",
@@ -27712,6 +27733,18 @@
           "segment": "lightning_round",
           "note": "Cramer gives a noncommittal, joking non-answer on the $3 stock, signaling little conviction either way.",
           "price_level": 3
+        },
+        {
+          "date": "2026-12-11",
+          "sentiment": "sell_avoid",
+          "segment": "in_depth_analysis",
+          "note": "Cited as a genuinely damaged company \u2014 collapsed from $588 to the mid-$70s once pandemic demand faded and Microsoft, Google, and Cisco caught up."
+        },
+        {
+          "date": "2026-12-11",
+          "sentiment": "sell_avoid",
+          "segment": "in_depth_analysis",
+          "note": "Dot-com era buy-and-hold cautionary example \u2014 investors held expecting a return to prior highs, and the stock went to zero."
         }
       ],
       "sector": "",
@@ -48163,6 +48196,13 @@
           "segment": "opening_commentary",
           "note": "Beat expectations despite Wall Street expecting dismal report; benefiting from strategic store closures and CEO operational improvements.",
           "closing_price": 22.46
+        },
+        {
+          "date": "2026-12-11",
+          "sentiment": "sell_avoid",
+          "segment": "opening_commentary",
+          "note": "Cautionary tale on tax aversion \u2014 investors who refused to sell to avoid capital gains taxes watched the stock get cut in half.",
+          "closing_price": 18.41
         }
       ],
       "sector": "Consumer Cyclical",
@@ -51247,6 +51287,13 @@
           "segment": "in_depth_analysis",
           "note": "High-momentum growth basket just completed a healthy consolidation and has reignited to the upside, per technician Joe Fahmy.",
           "closing_price": 92.53
+        },
+        {
+          "date": "2026-12-11",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Cited as 'faux diversification' \u2014 a concentrated bet on high-risk growth stocks that led the market in 2020 and lagged badly by 2022.",
+          "closing_price": 69.29
         }
       ]
     },
@@ -52310,6 +52357,18 @@
           "segment": "lightning_round",
           "note": "Recent AM Best rating cut and abrupt CEO departure gave Cramer no reason to touch the name.",
           "closing_price": 268.43
+        }
+      ]
+    },
+    "UPST": {
+      "company": "Upstart",
+      "mentions": [
+        {
+          "date": "2026-12-11",
+          "sentiment": "sell_avoid",
+          "segment": "in_depth_analysis",
+          "note": "Cited as the worst damaged company in the BNPL/lending space \u2014 crashed from over $400 to the low teens after keeping loans on its balance sheet into a credit tightening cycle.",
+          "closing_price": 16.49
         }
       ]
     }
