@@ -6,10 +6,11 @@ GENERATED — rebuilt from the `ticker_reviews` table on every pipeline run. Do 
 - **Held (no match)** — not a real ticker and no confident match found; stored as `????` for review.
 - **Flagged (wrong company)** — the symbol is a *different* real company; held as `????` (never auto-remapped, since the company name could be the wrong half).
 
-_101 correction(s) recorded._
+_102 correction(s) recorded._
 
 | Episode | Model said | Company | Action | Result | Reported? |
 |---------|-----------|---------|--------|--------|-----------|
+| 2026-12-14 | `JPM` | JPMorgan | Flagged (wrong company) | is JP Morgan Chase & Co. | yes |
 | 2026-12-11 | `CMGI` | CMGI (CMG Information Services) | Held (no match) | held `????` | yes |
 | 2026-12-11 | `ZM` | Zoom Video | Flagged (wrong company) | is Zoom Communications, Inc. | yes |
 | 2026-12-10 | `BRK.B` | Berkshire Hathaway | Remapped | → `BRK-B` | yes |
