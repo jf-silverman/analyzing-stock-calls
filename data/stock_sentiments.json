@@ -1121,13 +1121,6 @@
           "closing_price": 156.67
         },
         {
-          "date": "2026-12-05",
-          "sentiment": "buy",
-          "segment": "in_depth_analysis",
-          "note": "One of six Magnificent Seven names Cramer's trust already owned before the term 'Magnificent Seven' was even coined.",
-          "closing_price": 138.81
-        },
-        {
           "date": "2026-12-09",
           "sentiment": "caution_concern",
           "segment": "closing_commentary",
@@ -1610,13 +1603,6 @@
           "segment": "caller_qa",
           "note": "Hold through the pullback from near $1,000; the quarter was better than poorly-communicated headlines suggested, with ~150 more points of upside expected.",
           "closing_price": 584.57
-        },
-        {
-          "date": "2026-12-11",
-          "sentiment": "wait_hold_neutral",
-          "segment": "in_depth_analysis",
-          "note": "Historical anecdote about buying 50,000 shares all at once early in his career as a position-sizing lesson, not a current stock call.",
-          "closing_price": 530.0
         }
       ],
       "sector": "Industrials",
@@ -2426,7 +2412,7 @@
           "sentiment": "buy",
           "segment": "in_depth_analysis",
           "note": "Cramer would rather own Micron than SK Hynix \u2014 higher quality, better share base, and a Travel Trust holding.",
-          "closing_price": 719.51
+          "closing_price": 761.1
         },
         {
           "date": "2026-12-14",
@@ -6832,13 +6818,6 @@
           "closing_price": 350.95
         },
         {
-          "date": "2026-12-05",
-          "sentiment": "strong_buy",
-          "segment": "in_depth_analysis",
-          "note": "Added to FANG to make 'FAANG'; $1,000 invested grew to $17,994 by 2024, reinforcing the obvious-growth-leader thesis.",
-          "closing_price": 345.87
-        },
-        {
           "date": "2026-12-14",
           "sentiment": "caution_concern",
           "segment": "opening_commentary",
@@ -6922,13 +6901,6 @@
           "segment": "in_depth_analysis",
           "note": "Up 127% since end-2023 but trading like speculative asset not hedge; failed protection in March inflation crisis (\u221214% while S&P \u22128%); take profits; seasonal/cycle analysis warns of 2-3 month pullback.",
           "closing_price": 429.89
-        },
-        {
-          "date": "2026-12-08",
-          "sentiment": "buy",
-          "segment": "in_depth_analysis",
-          "note": "Cited as a rare ETF exception Cramer likes as a simple way to get exposure to gold, unlike most trading-oriented ETFs.",
-          "closing_price": 346.38
         }
       ],
       "sector": "",
@@ -7467,13 +7439,6 @@
           "segment": "opening_commentary",
           "note": "Historically cheap despite AI/Gemini doubts versus Claude and ChatGPT; the Investing Club has been buying.",
           "closing_price": 291.63
-        },
-        {
-          "date": "2026-12-05",
-          "sentiment": "strong_buy",
-          "segment": "in_depth_analysis",
-          "note": "Original 2013 FANG pick (the 'G'); later became part of the Magnificent Seven under the Alphabet name.",
-          "closing_price": 285.39
         }
       ],
       "sector": "Communication Services",
@@ -8096,13 +8061,6 @@
           "segment": "caller_qa",
           "note": "No longer expensive at 17x earnings, but rising competition from Amazon and others leaves less time for Netflix to regain its former growth pace.",
           "closing_price": 61.02
-        },
-        {
-          "date": "2026-12-05",
-          "sentiment": "strong_buy",
-          "segment": "in_depth_analysis",
-          "note": "Original 2013 FANG pick highlighted as an obvious, in-your-face growth leader that compounded for years.",
-          "closing_price": 57.98
         }
       ],
       "sector": "Communication Services",
@@ -8972,13 +8930,6 @@
           "segment": "caller_qa",
           "note": "Caller bought ahead of earnings and got burned; Cramer likes Meta long-term but would wait for a cheaper entry given how large the stock is.",
           "closing_price": 628.77
-        },
-        {
-          "date": "2026-12-05",
-          "sentiment": "strong_buy",
-          "segment": "in_depth_analysis",
-          "note": "Original 2013 FANG pick; $1,000 split across the four FANG names grew to $82,655 by 2024 versus ~$19,400 for an equal S&P 500 investment, Cramer's proof that obvious growth leaders beat indexing.",
-          "closing_price": 625.7
         }
       ],
       "sector": "Communication Services",
@@ -9858,20 +9809,6 @@
           "segment": "in_depth_analysis",
           "note": "Caller asked about re-buying near $238; Cramer says buy half now and hope for a pullback to ~$258 for the rest, citing Andy Jassy's dazzling AI/entertainment presentation.",
           "closing_price": 262.47
-        },
-        {
-          "date": "2026-12-05",
-          "sentiment": "strong_buy",
-          "segment": "in_depth_analysis",
-          "note": "Original 2013 FANG pick; cited as a company that borrowed heavily early on but justified it with a massive growth opportunity ahead.",
-          "closing_price": 254.52
-        },
-        {
-          "date": "2026-12-11",
-          "sentiment": "buy",
-          "segment": "opening_commentary",
-          "note": "Historical anecdote illustrating the 'pig' rule: Cramer sold too early on discipline, missed another 50% gain, but got back in later when the stock was bashed politically.",
-          "closing_price": 252.39
         }
       ],
       "sector": "Consumer Cyclical",
@@ -10387,13 +10324,6 @@
           "segment": "interview",
           "note": "Azure's $100B+ run rate and 48% growth confirm the AI buildout thesis; Cramer calls Microsoft his charitable trust's largest position.",
           "closing_price": 508.29
-        },
-        {
-          "date": "2026-12-05",
-          "sentiment": "buy",
-          "segment": "in_depth_analysis",
-          "note": "One of six Magnificent Seven names Cramer's trust already owned before the term 'Magnificent Seven' was even coined.",
-          "closing_price": 450.0
         }
       ],
       "sector": "Technology",
@@ -14716,13 +14646,6 @@
           "closing_price": 1409.38
         },
         {
-          "date": "2026-12-08",
-          "sentiment": "buy",
-          "segment": "closing_commentary",
-          "note": "Used as an example of a high-growth pharma name where Cramer is comfortable paying a higher P/E than slower-growing peers like Bristol Myers.",
-          "closing_price": 1428.54
-        },
-        {
           "date": "2026-12-09",
           "sentiment": "buy",
           "segment": "opening_commentary",
@@ -15337,7 +15260,6 @@
           "sentiment": "strong_buy",
           "segment": "interview",
           "note": "Repeatedly raised AI revenue guidance and a merger with Lumentum create the cheapest proprietary chip multiple in the data-center space; Cramer says take management's track record as gospel.",
-          "price_level": 146,
           "closing_price": 146.79
         }
       ],
@@ -15510,7 +15432,6 @@
           "sentiment": "buy",
           "segment": "opening_commentary",
           "note": "Yield is unnaturally high (~4.7%) because the stock price is unnaturally low; Cramer says it's worth adding even if it breaks cost basis.",
-          "price_level": 4.73,
           "closing_price": 108.21
         }
       ],
@@ -17924,7 +17845,7 @@
           "sentiment": "strong_buy",
           "segment": "interview",
           "note": "Product revenue grew 45% (fastest since 2023) with raised Q4/FY27 guidance and expanding margins; Cramer says the AI payoff is 'happening right now.'",
-          "closing_price": 298.75
+          "closing_price": 283.61
         }
       ],
       "sector": "Technology",
@@ -20949,18 +20870,10 @@
           "closing_price": 358.22
         },
         {
-          "date": "2026-12-05",
-          "sentiment": "buy",
-          "segment": "in_depth_analysis",
-          "note": "The one Magnificent Seven stock Cramer's trust didn't already own when the term was coined; cited alongside Amazon as a heavy early borrower justified by a huge growth opportunity.",
-          "closing_price": 410.65
-        },
-        {
           "date": "2026-12-14",
           "sentiment": "caution_concern",
           "segment": "in_depth_analysis",
           "note": "Trading near 180x forward earnings in the low $360s, Cramer says much of the robotaxi/Optimus upside is already priced in, which is why merger talks with SpaceX collapsed.",
-          "price_level": 360,
           "closing_price": 362.57
         }
       ],
@@ -22146,13 +22059,6 @@
           "segment": "lightning_round",
           "note": "Named alongside Vertex and Amgen as one of the three major biotechs Cramer favors.",
           "closing_price": 942.24
-        },
-        {
-          "date": "2026-12-05",
-          "sentiment": "strong_buy",
-          "segment": "in_depth_analysis",
-          "note": "Cramer's favorite 'scale' example \u2014 championed the stock under $5 in a 2005 interview with CEO Len Schleifer, before its macular-degeneration drug grew to nearly $10 billion in peak annual sales.",
-          "closing_price": 1018.84
         }
       ],
       "sector": "Healthcare",
@@ -23601,7 +23507,6 @@
           "sentiment": "buy",
           "segment": "lightning_round",
           "note": "Financing overhang is resolved and the AI data-center buildout is still in its early stages; Cramer sees the stock trading back up to 60.",
-          "price_target": 60,
           "closing_price": 43.93
         }
       ],
@@ -25464,13 +25369,6 @@
           "segment": "interview",
           "note": "Holiday BNPL volume growth accelerated past guidance with low delinquencies, and only a fraction of its ~30 million users carry its card, leaving organic growth room.",
           "closing_price": 63.46
-        },
-        {
-          "date": "2026-12-11",
-          "sentiment": "mild_buy",
-          "segment": "in_depth_analysis",
-          "note": "Called 'one of the better' buy-now-pay-later names, surviving the Fed-driven sector wipeout better than peers like Upstart.",
-          "closing_price": 66.17
         }
       ],
       "sector": "Financial Services",
@@ -27774,47 +27672,18 @@
           "closing_price": null
         },
         {
-          "date": "2026-12-05",
-          "sentiment": "strong_buy",
-          "segment": "in_depth_analysis",
-          "note": "Cramer's early winning trade, bought after learning the fastener maker was hiring; later acquired by Precision Castparts and then Berkshire Hathaway \u2014 he says in retrospect he should have held it."
-        },
-        {
-          "date": "2026-12-05",
-          "sentiment": "sell_avoid",
-          "segment": "in_depth_analysis",
-          "note": "Cramer's first-ever stock buy, an orange-grove company picked solely off a magazine tip with no real edge; wiped out almost immediately by a Florida flash frost."
-        },
-        {
-          "date": "2026-12-05",
-          "sentiment": "sell_avoid",
-          "segment": "in_depth_analysis",
-          "note": "A women's apparel stock Cramer bought on a 'revenge trade' with zero knowledge of the business; went to bankruptcy shortly after."
-        },
-        {
           "date": "2026-12-09",
           "sentiment": "wait_hold_neutral",
           "segment": "lightning_round",
           "note": "Cramer gives a noncommittal, joking non-answer on the $3 stock, signaling little conviction either way.",
-          "price_level": 3
-        },
-        {
-          "date": "2026-12-11",
-          "sentiment": "sell_avoid",
-          "segment": "in_depth_analysis",
-          "note": "Cited as a genuinely damaged company \u2014 collapsed from $588 to the mid-$70s once pandemic demand faded and Microsoft, Google, and Cisco caught up."
-        },
-        {
-          "date": "2026-12-11",
-          "sentiment": "sell_avoid",
-          "segment": "in_depth_analysis",
-          "note": "Dot-com era buy-and-hold cautionary example \u2014 investors held expecting a return to prior highs, and the stock went to zero."
+          "closing_price": null
         },
         {
           "date": "2026-12-14",
           "sentiment": "wait_hold_neutral",
           "segment": "caller_qa",
-          "note": "Looks cheap but Cramer won't add money-center bank exposure with the Fed hiking, a flattening yield curve, and cyber-security risk in play."
+          "note": "Looks cheap but Cramer won't add money-center bank exposure with the Fed hiking, a flattening yield curve, and cyber-security risk in play.",
+          "closing_price": null
         }
       ],
       "sector": "",
@@ -28419,8 +28288,6 @@
           "sentiment": "caution_concern",
           "segment": "opening_commentary",
           "note": "Caller's $8B Amazon AI-data-center backup power deal thesis confirmed by Cramer as directionally correct, but he flagged it as a volatile 'trading stock' and urged trimming position size.",
-          "price_target": 300,
-          "price_level": 200,
           "closing_price": 203.26
         }
       ],
@@ -32045,7 +31912,6 @@
           "sentiment": "mild_buy",
           "segment": "in_depth_analysis",
           "note": "Clinical-stage biotech with a promising oral hair-loss drug and unanimous analyst buy ratings (avg. target $188); Cramer blesses it as a speculative position despite its already-massive run.",
-          "price_level": 129,
           "closing_price": 123.78
         }
       ],
@@ -32822,7 +32688,7 @@
           "sentiment": "caution_concern",
           "segment": "lightning_round",
           "note": "Fast-growing with room to run, but too expensive to recommend right now.",
-          "closing_price": 422.37
+          "closing_price": 400.83
         }
       ],
       "sector": "Communication Services",
@@ -40489,7 +40355,6 @@
           "sentiment": "mild_buy",
           "segment": "lightning_round",
           "note": "Power-generation equipment maker trading around $4; Cramer calls it a decent speculative position.",
-          "price_level": 4,
           "closing_price": 4.03
         }
       ],
@@ -41834,7 +41699,8 @@
           "date": "2026-12-10",
           "sentiment": "caution_concern",
           "segment": "in_depth_analysis",
-          "note": "Advanced models may have found mathematical ways to crack widely-used P-256 encryption, raising systemic cybersecurity concerns flagged by the NSA."
+          "note": "Advanced models may have found mathematical ways to crack widely-used P-256 encryption, raising systemic cybersecurity concerns flagged by the NSA.",
+          "closing_price": null
         }
       ],
       "sector": "",
@@ -45560,7 +45426,7 @@
           "sentiment": "caution_concern",
           "segment": "in_depth_analysis",
           "note": "Cramer 'doesn't care for' the stock despite Lang's bullish breakout call toward its 50-day average near $150; prefers Micron instead.",
-          "closing_price": 131.38
+          "closing_price": 140.42
         }
       ],
       "industry": "Semiconductors",
@@ -46600,13 +46466,6 @@
           "segment": "lightning_round",
           "note": "The attractive $3 share price doesn't offset a heavy debt load; this stock should be sold.",
           "closing_price": 3.08
-        },
-        {
-          "date": "2026-12-05",
-          "sentiment": "sell_avoid",
-          "segment": "in_depth_analysis",
-          "note": "Cited as a cautionary example: meme-stock 'turnaround' with a heinous balance sheet that had to borrow just to stay afloat, giving it a limited shelf life versus rate hikes.",
-          "closing_price": 3.29
         }
       ],
       "sector": "Communication Services",
@@ -48294,13 +48153,6 @@
           "segment": "opening_commentary",
           "note": "Beat expectations despite Wall Street expecting dismal report; benefiting from strategic store closures and CEO operational improvements.",
           "closing_price": 22.46
-        },
-        {
-          "date": "2026-12-11",
-          "sentiment": "sell_avoid",
-          "segment": "opening_commentary",
-          "note": "Cautionary tale on tax aversion \u2014 investors who refused to sell to avoid capital gains taxes watched the stock get cut in half.",
-          "closing_price": 18.41
         }
       ],
       "sector": "Consumer Cyclical",
@@ -50402,7 +50254,6 @@
           "sentiment": "caution_concern",
           "segment": "lightning_round",
           "note": "A high-risk, money-losing spec near $5 a share \u2014 only for those willing to lose it all.",
-          "price_level": 5,
           "closing_price": 5.2
         }
       ],
@@ -50464,7 +50315,8 @@
           "date": "2026-12-14",
           "sentiment": "sell_avoid",
           "segment": "lightning_round",
-          "note": "Heavy debt load makes it unattractive while the Fed is raising rates, despite a recent speculative run."
+          "note": "Heavy debt load makes it unattractive while the Fed is raising rates, despite a recent speculative run.",
+          "closing_price": null
         }
       ],
       "sector": "Communication Services",
@@ -51406,13 +51258,6 @@
           "segment": "in_depth_analysis",
           "note": "High-momentum growth basket just completed a healthy consolidation and has reignited to the upside, per technician Joe Fahmy.",
           "closing_price": 92.53
-        },
-        {
-          "date": "2026-12-11",
-          "sentiment": "caution_concern",
-          "segment": "in_depth_analysis",
-          "note": "Cited as 'faux diversification' \u2014 a concentrated bet on high-risk growth stocks that led the market in 2020 and lagged badly by 2022.",
-          "closing_price": 69.29
         }
       ]
     },
@@ -52490,18 +52335,6 @@
           "segment": "lightning_round",
           "note": "Recent AM Best rating cut and abrupt CEO departure gave Cramer no reason to touch the name.",
           "closing_price": 268.43
-        }
-      ]
-    },
-    "UPST": {
-      "company": "Upstart",
-      "mentions": [
-        {
-          "date": "2026-12-11",
-          "sentiment": "sell_avoid",
-          "segment": "in_depth_analysis",
-          "note": "Cited as the worst damaged company in the BNPL/lending space \u2014 crashed from over $400 to the low teens after keeping loans on its balance sheet into a credit tightening cycle.",
-          "closing_price": 16.49
         }
       ]
     },
