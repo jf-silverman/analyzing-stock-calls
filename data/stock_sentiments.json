@@ -1133,6 +1133,13 @@
           "segment": "opening_commentary",
           "note": "Rock-bottom multiple reflects distrust of leadership/CEO uncertainty rather than fundamentals; a change at the top could unlock a major re-rating, but no catalyst yet.",
           "closing_price": 123.62
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "closing_commentary",
+          "note": "Shares down significantly on new China chip curbs; Cramer calls owning it here a 'personal decision.'",
+          "closing_price": 134.93
         }
       ],
       "sector": "Technology",
@@ -2420,6 +2427,13 @@
           "segment": "opening_commentary",
           "note": "Trading near 4x forward earnings ahead of Thursday's report despite a strong balance sheet and buyback potential; Cramer owns it for the Club and thinks the market's distrust of the memory cycle is wrong.",
           "closing_price": 739.65
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "strong_buy",
+          "segment": "in_depth_analysis",
+          "note": "Up 171%; Cramer still prefers it over SanDisk for its high-bandwidth memory business already sold out through 2027.",
+          "closing_price": 773.91
         }
       ],
       "sector": "Technology",
@@ -2816,6 +2830,13 @@
           "segment": "caller_qa",
           "note": "Beaten down enough that AI should eventually help, but Cramer wants to wait until year-end tax-loss selling pressure clears before buying.",
           "closing_price": 164.5
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "opening_commentary",
+          "note": "Down 42% amid enterprise software malaise; potential snapback candidate.",
+          "closing_price": 154.69
         }
       ],
       "sector": "Technology",
@@ -2974,6 +2995,13 @@
           "segment": "closing_commentary",
           "note": "HR/corporate-finance SaaS business is 'smoking hot' per the CEO; Cramer is itching to add it to the Charitable Trust after a ServiceNow-driven selloff.",
           "closing_price": 195.46
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "opening_commentary",
+          "note": "Down 23%, least damaged of the SAS apocalypse group.",
+          "closing_price": 165.3
         }
       ],
       "sector": "Technology",
@@ -3080,6 +3108,20 @@
           "segment": "in_depth_analysis",
           "note": "Competitive moats destroyed; athleisure out of favor, intense competition, China weakness, leadership vacuum. Too risky to short, can't recommend buying. Wait for new CEO clarity on turnaround.",
           "closing_price": 96.88
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Best thing Cramer can say is that it got out of the footwear business entirely.",
+          "closing_price": 91.71
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Down 56% for the year amid changing styles and intense athleisure competition.",
+          "closing_price": 91.71
         }
       ],
       "sector": "Consumer Cyclical",
@@ -4684,6 +4726,13 @@
           "segment": "opening_commentary",
           "note": "Sees the $94 stock running into the 100s; would buy it for the Travel Trust on any dip, though it rarely pulls back.",
           "closing_price": 94.58
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "opening_commentary",
+          "note": "Under scrutiny but still performing much better than the rest of the food group.",
+          "closing_price": 93.28
         }
       ],
       "sector": "Consumer Defensive",
@@ -5051,6 +5100,13 @@
           "segment": "in_depth_analysis",
           "note": "Cramer's preferred off-price name and CNBC Investing Club holding, having reported a much better quarter than Burlington.",
           "closing_price": 143.86
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "opening_commentary",
+          "note": "Down 10% but Cramer's charitable trust is holding the long-standing position on hopes for a comeback.",
+          "closing_price": 137.51
         }
       ],
       "sector": "Consumer Cyclical",
@@ -5283,6 +5339,13 @@
           "segment": "lightning_round",
           "note": "Cramer agrees competition is withering the sports-betting space and says he can no longer recommend any gambling stocks.",
           "closing_price": 19.64
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "sell_avoid",
+          "segment": "opening_commentary",
+          "note": "Down nearly 50% YTD, facing a California AG lawsuit; Cramer sees no bounce as sports-betting backlash grows.",
+          "closing_price": 17.25
         }
       ],
       "sector": "Consumer Cyclical",
@@ -6823,6 +6886,13 @@
           "segment": "opening_commentary",
           "note": "Near-perfect execution and lucrative Google search payments can't overcome a 35x multiple that's rich for a hardware company, three times what Buffett paid in 2016.",
           "closing_price": 332.67
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "'Own it, don't trade it' on ecosystem stickiness, the foldable iPhone, and a potential DRAM-price tailwind to profits.",
+          "closing_price": 341.54
         }
       ],
       "sector": "Technology",
@@ -8380,6 +8450,13 @@
           "segment": "opening_commentary",
           "note": "Great company that the Trust sold purely to cut data-center overweight risk, not due to fundamentals; fine to hold a non-overweight position.",
           "closing_price": 293.69
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "closing_commentary",
+          "note": "Cramer urges investors not to sell despite new China semiconductor export restrictions.",
+          "closing_price": 388.94
         }
       ],
       "sector": "Technology",
@@ -9251,6 +9328,13 @@
           "segment": "opening_commentary",
           "note": "Another big neocloud winner that Cramer likens to unprofitable dot-com era companies despite its share-price strength.",
           "closing_price": 103.64
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Up only 11% YTD but still down 69% from its all-time high.",
+          "closing_price": 93.03
         }
       ],
       "sector": "Communication Services",
@@ -9809,6 +9893,13 @@
           "segment": "in_depth_analysis",
           "note": "Caller asked about re-buying near $238; Cramer says buy half now and hope for a pullback to ~$258 for the rest, citing Andy Jassy's dazzling AI/entertainment presentation.",
           "closing_price": 262.47
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "strong_buy",
+          "segment": "in_depth_analysis",
+          "note": "One of the cheapest stocks in the market at 21x earnings, with AWS driving the bulk of profits and a ~$300B Anthropic stake.",
+          "closing_price": 272.83
         }
       ],
       "sector": "Consumer Cyclical",
@@ -10657,6 +10748,13 @@
           "segment": "caller_qa",
           "note": "Same tax-loss-selling dynamic as Salesforce \u2014 oversold but Cramer wants to wait for year-end selling to clear.",
           "closing_price": 77.99
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "opening_commentary",
+          "note": "Part of the 'SAS apocalypse' down 48%, but Cramer thinks one or two names in the group could snap back.",
+          "closing_price": 78.9
         }
       ],
       "sector": "Technology",
@@ -10763,6 +10861,13 @@
           "segment": "lightning_round",
           "note": "Called the best performer of the off-price retail trio right now.",
           "closing_price": 231.09
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "mild_buy",
+          "segment": "opening_commentary",
+          "note": "Lone bright spot in off-price retail under new CEO Jim Conroy, up 8% for the year.",
+          "closing_price": 194.58
         }
       ],
       "sector": "Consumer Cyclical",
@@ -11378,6 +11483,13 @@
           "segment": "in_depth_analysis",
           "note": "Cut its dividend by 36% this month despite Cramer once thinking the payout was sacrosanct.",
           "closing_price": 20.04
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Down 29%; Cramer questions who would even want to acquire it despite past takeover speculation.",
+          "closing_price": 19.9
         }
       ],
       "sector": "Consumer Defensive",
@@ -11681,6 +11793,13 @@
           "segment": "opening_commentary",
           "note": "Stock finished up 1.3% despite early weakness; returning growth makes it a candidate for a short squeeze.",
           "closing_price": 252.23
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "opening_commentary",
+          "note": "Down 41%; grouped with other SAS names that have been given up on but could recover.",
+          "closing_price": 205.89
         }
       ],
       "sector": "Technology",
@@ -12191,6 +12310,20 @@
           "segment": "in_depth_analysis",
           "note": "Analyst meeting disappointed and failed to show enough progress under CEO Elliott Hill; Cramer has lost conviction after being burned previously and needs more work before calling a bottom.",
           "closing_price": 35.85
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "sell_avoid",
+          "segment": "opening_commentary",
+          "note": "Split with Kevin Durant over a rival youth league plus a lopsided Fanatics royalty deal show a deteriorating brand franchise.",
+          "closing_price": 32.62
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "sell_avoid",
+          "segment": "in_depth_analysis",
+          "note": "Down 49% after an 11% sales decline, 29% drop in China, and the Kevin Durant fallout.",
+          "closing_price": 32.62
         }
       ],
       "sector": "Consumer Cyclical",
@@ -12490,6 +12623,13 @@
           "segment": "opening_commentary",
           "note": "Stock hurt by a change in how it receives traffic from Google, not a broad market issue.",
           "closing_price": 94.48
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Down 50% as Google's AI Overviews reduce click-through traffic, hitting digital ad revenue.",
+          "closing_price": 114.23
         }
       ],
       "sector": "Communication Services",
@@ -12722,6 +12862,13 @@
           "segment": "lightning_round",
           "note": "Worth owning if CEO Rene Haas can secure extra foundry capacity from TSMC to beat estimates.",
           "closing_price": 182.76
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "closing_commentary",
+          "note": "Don't sell despite China chip curbs; demand for chips remains strong across AI use cases.",
+          "closing_price": 187.13
         }
       ],
       "sector": "Technology",
@@ -13469,6 +13616,13 @@
           "segment": "interview",
           "note": "Best quarter in company history, expanding AI-agent protection with Nvidia, pending $44B Zscaler deal; Cramer reassured by robust demand.",
           "closing_price": 239.25
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "mild_buy",
+          "segment": "in_depth_analysis",
+          "note": "Up 161%, part of the strong cybersecurity cohort among 2026's biggest winners.",
+          "closing_price": 253.46
         }
       ],
       "sector": "Technology",
@@ -14651,6 +14805,13 @@
           "segment": "opening_commentary",
           "note": "Cramer prefers Lilly over Novo Nordisk in the GLP-1 space.",
           "closing_price": 1424.1
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "GLP-1 sales up 59% with only ~10% of eligible U.S. patients treated, implying a long growth runway for Mounjaro/Zepbound.",
+          "closing_price": 1321.72
         }
       ],
       "sector": "Healthcare",
@@ -15261,6 +15422,14 @@
           "segment": "interview",
           "note": "Repeatedly raised AI revenue guidance and a merger with Lumentum create the cheapest proprietary chip multiple in the data-center space; Cramer says take management's track record as gospel.",
           "closing_price": 146.79
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy_on_pullback",
+          "segment": "caller_qa",
+          "note": "Recommends buying half a position now after the China-fear selloff and waiting for a further pullback for the rest.",
+          "price_level": 157,
+          "closing_price": 161.53
         }
       ],
       "sector": "Technology",
@@ -15602,6 +15771,13 @@
           "segment": "interview",
           "note": "New CEO is reinvesting heavily and innovating around core brands rather than splitting the company, giving Cramer confidence in a multi-year turnaround similar to his prior Kellogg call.",
           "closing_price": 24.48
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "opening_commentary",
+          "note": "Cramer sees Kraft Heinz as the likely leader of a food-sector takeover wave he thinks is overdue.",
+          "closing_price": 23.64
         }
       ],
       "sector": "Consumer Defensive",
@@ -15872,6 +16048,13 @@
           "segment": "in_depth_analysis",
           "note": "CEO Nikesh Arora quoted comparing the coming cryptography overhaul to a 'Y2K event' for enterprise IT; no explicit rating given by Cramer.",
           "closing_price": 439.12
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "mild_buy",
+          "segment": "in_depth_analysis",
+          "note": "Up 168% as cybersecurity demand remained strong despite AI disruption fears.",
+          "closing_price": 492.88
         }
       ],
       "sector": "Technology",
@@ -16509,6 +16692,13 @@
           "segment": "interview",
           "note": "Server, storage and networking revenue grew 198% year-over-year with EPS up 265%, backlog over $130B, and the stock is up more than 180% in 2026 on AI infrastructure demand.",
           "closing_price": 353.01
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "Up 177% as AI server sales jumped 291% to $22 billion, now bigger than its PC business.",
+          "closing_price": 348.72
         }
       ],
       "sector": "Technology",
@@ -16664,6 +16854,13 @@
           "segment": "opening_commentary",
           "note": "Caller Nick at 102; one of worst misses; healthcare equipment sector under pressure; wait two quarters before buying.",
           "closing_price": 42.63
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Down 52% after a cyberattack cost ~$150 million in sales and Watchman implant sales shrank 6%.",
+          "closing_price": 45.85
         }
       ],
       "sector": "Healthcare",
@@ -19230,6 +19427,13 @@
           "segment": "in_depth_analysis",
           "note": "Fell 38% on memory-glut fears despite 378% revenue growth; current numbers still look terrific and it remains one of 2026's best S&P performers.",
           "closing_price": 89.83
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "Up 191% as data-center customers quadrupled storage purchases and price per gigabyte.",
+          "closing_price": 86.34
         }
       ],
       "sector": "Technology",
@@ -21537,6 +21741,13 @@
           "segment": "opening_commentary",
           "note": "Just reported a 'spectacular' quarter with a trillion-dollar data-center TAM per CEO Lisa Su, but the stock's huge run since March makes valuation 'awfully high' \u2014 may be the real problem.",
           "closing_price": 404.4
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy",
+          "segment": "closing_commentary",
+          "note": "Minimal China data-center GPU exposure means it benefits from new export restrictions rather than suffers.",
+          "closing_price": 475.64
         }
       ],
       "sector": "Technology",
@@ -21653,6 +21864,13 @@
           "segment": "interview",
           "note": "Light Q2 guide is a deliberate tax-season pricing strategy rather than weakness; Mailchimp sale proceeds fund an accelerated buyback, which Cramer likes.",
           "closing_price": 310.02
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "in_depth_analysis",
+          "note": "Down 58% on AI-displacement fears Cramer views as overblown given its partnerships with leading AI platforms.",
+          "closing_price": 278.02
         }
       ],
       "sector": "Technology",
@@ -23508,6 +23726,13 @@
           "segment": "lightning_round",
           "note": "Financing overhang is resolved and the AI data-center buildout is still in its early stages; Cramer sees the stock trading back up to 60.",
           "closing_price": 43.93
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Neocloud name down 27% despite recent improvement.",
+          "closing_price": 52.27
         }
       ],
       "sector": "Technology",
@@ -23918,6 +24143,13 @@
           "segment": "opening_commentary",
           "note": "Previously shunned over GLP-1 snacking fears, now benefiting from the staples rally.",
           "closing_price": 140.42
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "wait_hold_neutral",
+          "segment": "opening_commentary",
+          "note": "Relatively resilient, down only 3% despite negative sentiment around the stock.",
+          "closing_price": 139.21
         }
       ],
       "sector": "Consumer Defensive",
@@ -23943,6 +24175,13 @@
           "segment": "opening_commentary",
           "note": "Hit new lows with 5.8% dividend yield; elevated yield on quality food company signals market fears dividend sustainability; situation unfathomable for this caliber business.",
           "closing_price": 20.16
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Down 23% as the food group's drip-drip pain continues.",
+          "closing_price": 18.26
         }
       ],
       "sector": "Consumer Defensive",
@@ -24024,6 +24263,13 @@
           "segment": "in_depth_analysis",
           "note": "7.3% yield undermined by declining sales/earnings, high input costs, and GLP-1 demand concerns; stock down 28% YTD.",
           "closing_price": 33.6
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Packaged food group remains the market's worst; General Mills off 35% for the year.",
+          "closing_price": 30.32
         }
       ],
       "sector": "Consumer Defensive",
@@ -24105,6 +24351,13 @@
           "segment": "caller_qa",
           "note": "Defensive spice maker near its 52-week low with a secure 4% yield and an already-compressed multiple; Cramer says stick with it despite an overpriced Unilever-related deal.",
           "closing_price": 46.06
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Former top grower now down 32% as food group struggles.",
+          "closing_price": 46.62
         }
       ],
       "sector": "Consumer Defensive",
@@ -24652,6 +24905,13 @@
           "segment": "opening_commentary",
           "note": "Not ready yet. Nike, On, and Hoka all struggling; athletic retail sector too weak even with Kevin Plank's return.",
           "closing_price": 5.12
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Footwear business down 11% last quarter.",
+          "closing_price": 4.06
         }
       ],
       "sector": "Consumer Cyclical",
@@ -25179,6 +25439,13 @@
           "segment": "lightning_round",
           "note": "'Day has come and gone' after a terrific trade; Cramer would ring the register tomorrow.",
           "closing_price": 350.71
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Up ~125% alongside Marathon Petroleum, with Cramer flagging the best gains may have already happened.",
+          "closing_price": 365.69
         }
       ],
       "sector": "Energy",
@@ -25697,6 +25964,13 @@
           "segment": "caller_qa",
           "note": "Likes the fuel-cell technology long-term, but the stock is giving back a huge post-earnings pop as part of the broader 'great repeal.'",
           "closing_price": 196.25
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "Up nearly 138% as data center builders adopt its fuel cells for onsite power generation after years of slow progress.",
+          "closing_price": 207.01
         }
       ],
       "sector": "Industrials",
@@ -27684,6 +27958,18 @@
           "segment": "caller_qa",
           "note": "Looks cheap but Cramer won't add money-center bank exposure with the Fed hiking, a flattening yield curve, and cyber-security risk in play.",
           "closing_price": null
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Shares down 27% this year as Hoka/UGG momentum cools."
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "strong_buy",
+          "segment": "lightning_round",
+          "note": "Cramer defers to Josh Brown's bullish case made earlier in the day."
         }
       ],
       "sector": "",
@@ -28521,6 +28807,13 @@
           "segment": "lightning_round",
           "note": "Cramer dismissed the fintech-versus-banks trade, saying he doesn't want to own the stock despite its persistent run higher.",
           "closing_price": 12.65
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "sell_avoid",
+          "segment": "lightning_round",
+          "note": "Now trades like any other bank stock; down 50%, not buyable at current levels.",
+          "closing_price": 12.98
         }
       ],
       "sector": "Financial Services",
@@ -29094,6 +29387,13 @@
           "segment": "lightning_round",
           "note": "Discount retailer missing quarters consistently; weak execution. Caller Will bought at 94, 88, now 70; stock broke down. TJX owns the segment and executes better; stick with TJX instead (though even TJX struggling).",
           "closing_price": 66.0
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Off-price group pain extends to Ollie's, down over 12%.",
+          "closing_price": 95.99
         }
       ],
       "sector": "Consumer Defensive",
@@ -30055,6 +30355,13 @@
           "segment": "lightning_round",
           "note": "Biggest decliner in healthcare group; still too expensive; GOP healthcare threat existential to stock.",
           "closing_price": 192.21
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Down 51% as GLP-1 drugs shrink the diabetes-device opportunity.",
+          "closing_price": 138.73
         }
       ],
       "sector": "Healthcare",
@@ -31012,6 +31319,13 @@
           "segment": "opening_commentary",
           "note": "Down 50% as the FHFA pushes for cheaper credit-scoring competition, even though banks still trust and rely on FICO.",
           "closing_price": 661.75
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Down 63%, hurt by weak housing market and Washington's push toward alternative credit scoring models.",
+          "closing_price": 626.79
         }
       ],
       "sector": "Technology",
@@ -33350,6 +33664,13 @@
           "segment": "lightning_round",
           "note": "Cramer recommends just buying Bitcoin instead; don't complicate with RIOT. Keep it simple.",
           "closing_price": 16.11
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "mild_buy",
+          "segment": "opening_commentary",
+          "note": "Bitcoin miner turned neocloud is the lone group winner, up 36% in 2026.",
+          "closing_price": 17.24
         }
       ],
       "sector": "Financial Services",
@@ -33456,6 +33777,13 @@
           "segment": "in_depth_analysis",
           "note": "Yielded over 10% before cutting its dividend in half in July \u2014 a classic double-digit-yield red flag.",
           "closing_price": 14.16
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Down 26% alongside Post Holdings in the beaten-down food group.",
+          "closing_price": 12.88
         }
       ],
       "sector": "Consumer Defensive",
@@ -34200,6 +34528,13 @@
           "segment": "in_depth_analysis",
           "note": "Down 40% Q1; commercial real estate data aggregator easily duplicated by big AI platforms\u2014AI displacement fears validated.",
           "closing_price": 39.63
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "sell_avoid",
+          "segment": "in_depth_analysis",
+          "note": "Down 52%; Cramer likens it to the Zillow of commercial real estate and says to forget about it amid a terrible commercial real estate environment.",
+          "closing_price": 32.15
         }
       ],
       "sector": "Real Estate",
@@ -34377,6 +34712,13 @@
           "segment": "interview",
           "note": "Personalized melanoma cancer vaccine paired with Keytruda showed a 42% efficacy improvement with durability growing over time, plus a reformulated lower-side-effect COVID vaccine and FDA filing targeted by year-end.",
           "closing_price": 231.35
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "Top S&P performer of 2026, up 745%, on breakthrough melanoma cancer vaccine data with Merck.",
+          "closing_price": 249.31
         }
       ],
       "sector": "Healthcare",
@@ -34643,6 +34985,13 @@
           "segment": "interview",
           "note": "PEO/HR-outsourcing growth accelerating well beyond expectations, with new agentic AI tools and a tax-penalty guarantee widening its competitive moat.",
           "closing_price": 110.75
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy",
+          "segment": "interview",
+          "note": "Earnings beat and raised guidance floor on accelerating full-service HR outsourcing growth and new AI compliance/recruiting agents.",
+          "closing_price": 109.5
         }
       ],
       "sector": "Technology",
@@ -36600,6 +36949,13 @@
           "segment": "caller_qa",
           "note": "Too risky compared with money-center banks even amid broader financial-sector weakness; Cramer steers the caller away.",
           "closing_price": 94.69
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Down 57% amid crypto apathy and emerging AI-driven security concerns in the space.",
+          "closing_price": 97.08
         }
       ],
       "sector": "Financial Services",
@@ -37213,6 +37569,13 @@
           "segment": "opening_commentary",
           "note": "Down 66% from Aug 2025 peak ($313); Q4 guidance collapsed (revenue $17.75-19.05B vs $19.3B; EBITDA $200M+ miss); confirmed market share loss to prediction markets; customer churn on boring playoff content; management denial on prediction market threat.",
           "closing_price": 106.14
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "sell_avoid",
+          "segment": "opening_commentary",
+          "note": "FanDuel parent down 67% YTD; Cramer doesn't want to mess with gambling names amid regulatory/social backlash.",
+          "closing_price": 71.72
         }
       ],
       "sector": "Consumer Cyclical",
@@ -38971,6 +39334,13 @@
           "segment": "opening_commentary",
           "note": "Refiner benefiting from Iran-US tensions and elevated oil; pair with Valero for refiner sector exposure.",
           "closing_price": 397.77
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Up ~125% on exploding refining margins, but Cramer thinks the biggest gains may be behind it.",
+          "closing_price": 367.24
         }
       ],
       "sector": "Energy",
@@ -41137,6 +41507,13 @@
           "segment": "in_depth_analysis",
           "note": "Better growth (sales up ~7x, EPS up 23x by 2028) and cheaper multiple than Tesla; Cramer prefers owning SpaceX outright over paying a takeover premium for Tesla.",
           "closing_price": 146.95
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "strong_buy",
+          "segment": "in_depth_analysis",
+          "note": "Rocket-reuse cost advantage, Starlink, and a fast-growing hyperscaler GPU-rental business make it a top long-term pick.",
+          "closing_price": 150.35
         }
       ],
       "sector": "Industrials",
@@ -42075,6 +42452,13 @@
           "segment": "in_depth_analysis",
           "note": "Missed comps and merely matched EPS estimates; shares popped only because expectations were low and prior guidance was maintained \u2014 a distant third to TJX.",
           "closing_price": 244.34
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Off-price apparel group turned lower; Burlington down 23% for the year.",
+          "closing_price": 221.91
         }
       ],
       "industry": "Apparel Retail",
@@ -42204,6 +42588,13 @@
           "segment": "in_depth_analysis",
           "note": "Neocloud data-center builder cut more than in half from its 52-week high.",
           "closing_price": 13.73
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Neocloud/bitcoin miner down 25% for the year.",
+          "closing_price": 10.92
         }
       ],
       "industry": "Software - Infrastructure",
@@ -42529,6 +42920,13 @@
           "segment": "opening_commentary",
           "note": "One of today's big stock winners, but like dot-com era names it is losing a huge amount of money, making Cramer prefer cheaper, profitable AI plays.",
           "closing_price": 15.78
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Neocloud group remains a world of hurt; down 67% for the year.",
+          "closing_price": 12.34
         }
       ],
       "industry": "Capital Markets",
@@ -45809,6 +46207,13 @@
           "segment": "opening_commentary",
           "note": "Athletic footwear category feels too crowded despite a market-multiple valuation; taking a pass.",
           "closing_price": 37.36
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Down 40% for the year with a leadership change that hasn't yet helped.",
+          "closing_price": 27.85
         }
       ],
       "industry": "Footwear & Accessories",
@@ -46982,6 +47387,13 @@
           "segment": "closing_commentary",
           "note": "Limited, legacy-firewall-only offering fell 20% on a disappointing quarter and is losing share to more complete platforms \u2014 a share donor, sell.",
           "closing_price": 139.1
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "mild_buy",
+          "segment": "in_depth_analysis",
+          "note": "Up 148% as cybersecurity demand held up despite AI disruption worries.",
+          "closing_price": 196.73
         }
       ],
       "sector": "Technology",
@@ -48023,6 +48435,14 @@
           "segment": "caller_qa",
           "note": "Caller's five-year hold had a monster quarter; Cramer expects more good news at the January JPM Healthcare Conference.",
           "closing_price": 310.63
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy",
+          "segment": "caller_qa",
+          "note": "SAS name that avoided the broader software selloff; Cramer sees shares running through $300.",
+          "price_target": 300,
+          "closing_price": 273.02
         }
       ],
       "sector": "Healthcare",
@@ -51893,6 +52313,13 @@
           "segment": "lightning_round",
           "note": "Cheap at ~4x earnings with a 7%+ yield, but cut guidance and rising leverage make it a name to sell into any bounce, not a value trap to hold.",
           "closing_price": 23.0
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "in_depth_analysis",
+          "note": "Worst S&P performer, down 63%, after cutting its earnings forecast and announcing its CFO's departure same morning.",
+          "closing_price": 24.55
         }
       ],
       "sector": "Technology",
@@ -52295,6 +52722,13 @@
           "segment": "in_depth_analysis",
           "note": "Cramer would like exposure for his charitable trust but hesitates because it's a high-flying name that doesn't fit the trust's mandate, even though gains could be substantial.",
           "closing_price": 123.21
+        },
+        {
+          "date": "2026-12-22",
+          "sentiment": "buy",
+          "segment": "in_depth_analysis",
+          "note": "Potential AI duopoly/monopoly with OpenAI and sticky enterprise revenue, though lockup expirations could bring volatility.",
+          "closing_price": 137.85
         }
       ],
       "industry": "Software - Application",
@@ -52347,6 +52781,30 @@
           "segment": "lightning_round",
           "note": "In an undervalued rehab-care niche trading at 20x earnings; Cramer likes it.",
           "closing_price": 130.01
+        }
+      ]
+    },
+    "POST": {
+      "company": "Post Holdings",
+      "mentions": [
+        {
+          "date": "2026-12-22",
+          "sentiment": "caution_concern",
+          "segment": "opening_commentary",
+          "note": "Down 26% along with the rest of the packaged food complex.",
+          "closing_price": 72.98
+        }
+      ]
+    },
+    "BRC": {
+      "company": "Brady Corp",
+      "mentions": [
+        {
+          "date": "2026-12-22",
+          "sentiment": "strong_buy",
+          "segment": "lightning_round",
+          "note": "Boring labels and materials business Cramer likes as a buy.",
+          "closing_price": 77.18
         }
       ]
     }
